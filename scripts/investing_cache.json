@@ -262,6 +262,13 @@
   "state": "POSTPOST",
   "news": [
    {
+    "t": "BP sells stake in Norway's Aker BP at 12% discount",
+    "l": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSmg3WmE2UWpNamgtN0w4cFo3VHFjRnphUjFheWlnelZ0U3FXNWJMYWpnOEpUTWVrd1BVdmE3MmZ4Q19tbnBjM0gyakNackxBSU9lOTNUckxTNVJweG00QURscFc2NEZEWVA0V1VnTmU5ZkNTRmNKTVZFcEFWTmdUSFdqRUlTbVF4alpLa2NrVElRRFUydlp3ZHNMeFlrTkE?oc=5",
+    "d": "04 Nov",
+    "nl": false,
+    "s": ""
+   },
+   {
     "t": "Aker ASA reports third quarter results 2026",
     "l": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbW5RYjBLd0piR3Rya0huT05qcy13Zjc0ang3R2ZfRDlTWjl6ZnBMaWk0NG4xU0ItbDlJNm1XMmppeElJQ21uQllHZUxTVmxIc2Yzb0NjNkl2N3hjclpMRkp4Q1V2a29uYlRldVg2NDF4NkJsYTV4RVRBQ2l4VkxfSjFkSE5oTHh2NU01dkRnTnZzZ2RCSlRaMWdPQndfY0lraXJqdS1xTkVDZHNwSUE?oc=5",
     "d": "03 Nov",
@@ -274,20 +281,13 @@
     "d": "05 Nov",
     "nl": false,
     "s": ""
-   },
-   {
-    "t": "The Hundred Aker Wood",
-    "l": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOC1tcTFhY01BSGZlMW5PTkVxT1dOQzFQTkMxSjdRTDRxamtuazQ4Z1R1WkpGOUtYNkpheElZM1ZzSjE5TmlLLW41WlRnWUFBM0pWbXN0b25PWDMzUF90Qk9qZEdFZkU4RkQ4bzI3NGdvbkYtSzI3TGRSWVdmeVNZVW1Kaw?oc=5",
-    "d": "27 Nov",
-    "nl": false,
-    "s": ""
    }
   ],
-  "when": "30 Nov 2026, 19:51 UTC",
+  "when": "30 Nov 2026, 19:58 UTC",
   "stale": false,
   "usdeur": 1.0890874,
-  "nokeur": 10.70475,
-  "hkdeur": 8.52735
+  "nokeur": 10.705,
+  "hkdeur": 8.52671
  },
  "ASCE.BR": {
   "price": 54.2,
@@ -555,12 +555,20 @@
   ],
   "qtime": 1796056509,
   "state": "POSTPOST",
-  "news": [],
-  "when": "30 Nov 2026, 19:51 UTC",
+  "news": [
+   {
+    "t": "Ascencio reaches a new milestone : Acquisition of a first retail park in Spain",
+    "l": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcXdwS3JsRnU0Nmk1bHd1b3ZoOE5kQjB2eWVrOVhTS2NKSGRLOE9kd1pfa1VrNGdldmZnUHA1Wm1LOERNMWJQR2l1d1hvdXRFbWJXMjN1NGNTQkRsUmZqX28yaDVFdnh3NDdEYUQ4S2hydWc0SGY2ZnVNUlk4Nm1QTVBrZ0JSd0xBQ3lDalN2Qjl3Y1FMdlgzbkNfMmlXNUJaOTdHX25hWWZmUQ?oc=5",
+    "d": "30 Nov",
+    "nl": false,
+    "s": ""
+   }
+  ],
+  "when": "30 Nov 2026, 19:58 UTC",
   "stale": false,
   "usdeur": 1.0890874,
-  "nokeur": 10.70475,
-  "hkdeur": 8.52735
+  "nokeur": 10.705,
+  "hkdeur": 8.52671
  },
  "BPOST.BR": {
   "price": 0.815,
@@ -837,33 +845,33 @@
     "s": "De Tijd"
    },
    {
+    "t": "Nicolas Baise nieuwe CEO van Bpost, Chris Peeters blijft Bnode leiden",
+    "l": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWHZOUzBOSGpiZ05NRG1zOHlxbmpHOGFSbHBlb3BsM1c3X1hHdW5FcXVRNG4yZm5SQTk1Z29qMlFBOWhkOVFzNzlwZjRQbUxzd3dXMkxBQ0dMX0J1X25FcEJxcHBVWjIzMW1UdW93aU9rS2Zfd19mbWNFLTRKVm1ZMWZjcWw3TDllTGZkbnhYZVgtOUt4ZV9VQk9GQm5zZWdaWjFxX2JmSHNhUGU1YWVmSkRNVEYxaHJzaFE?oc=5",
+    "d": "25 Nov",
+    "nl": true,
+    "s": "De Tijd"
+   },
+   {
     "t": "bpost Q3 2026 Earnings Call Is Live",
     "l": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOb0h1UDJMSUdrbnZDcXRGXy04aERhY1pEc1JNRUsyNEh2NXdJRVpvaXR3c2FuMlc2bWJqOV9ReUJiR2tiNm1oVjZPQVd0cXJueGVqM2JhRVI4QzlLdHFLWHZuSDctN21EY0lXTlpOR3FkTk4tdTduTC1RS3MwOXRRcWtIT0Vmb2ZoSl9GaWozZXBGTjJiU2hwZl9ZbFo3aS1Nd2luMGdObw?oc=5",
     "d": "06 Nov",
     "nl": false,
     "s": ""
-   },
-   {
-    "t": "Bpost / : and National Lottery strengthen their partnership with 260,000 additional parcels per year",
-    "l": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbTc2UU5hNGdnazhxeFdTM000Sy1GeUhqZUhBQmx6U2R6MEM2VTVoUEg2SjVvVk9NLW9LTU0wSXJCRHFhLWdncVhjTnZlTXh4THA0b0VOaEp2QXFZdURiOThBUW5mSGNPcVo1RnE1amR6ZDhOTnVsV29sMVZjUzh0TXNFYXhCUjVDUDFzWWVKOUlsZnZ5cTN0SjNQZmRiYUg4Y2QtZC02dUEtMElEOUliZ0tkMVUxUks4WFlTX2dLQ2Vua0NjclFYLVd4ZVUzOHNjU1pwQ0p3SElTV1VzeEliRkUxcw?oc=5",
-    "d": "12 Nov",
-    "nl": false,
-    "s": ""
    }
   ],
-  "when": "30 Nov 2026, 19:51 UTC",
+  "when": "30 Nov 2026, 19:58 UTC",
   "stale": false,
   "usdeur": 1.0890874,
-  "nokeur": 10.70475,
-  "hkdeur": 8.52735
+  "nokeur": 10.705,
+  "hkdeur": 8.52671
  },
  "BRK-B": {
-  "price": 576.75,
+  "price": 576.62,
   "currency": "USD",
-  "day": -0.6956042631588,
-  "wk": 1.1666709498355354,
-  "mo": 6.400841581476735,
-  "ma200": 504.46810012817383,
+  "day": -0.7179875686564752,
+  "wk": 1.159646552905702,
+  "mo": 6.393453755645173,
+  "ma200": 504.4678999328613,
   "closes": [
    508.54998779296875,
    506.6499938964844,
@@ -1115,9 +1123,9 @@
    577.2100219726562,
    579.3200073242188,
    580.7899780273438,
-   576.6500244140625
+   576.6099853515625
   ],
-  "qtime": 1796068289,
+  "qtime": 1796068706,
   "state": "REGULAR",
   "news": [
    {
@@ -1135,18 +1143,18 @@
     "s": "De Tijd"
    },
    {
-    "t": "Billions on the line for Berkshire utility as Oregon's high court reviews wildfire claims",
-    "l": "https://news.google.com/rss/articles/CBMiekFVX3lxTE16Mlh5aXNhTWpQY0xCMkNYUGJteGRzckUzNFFIdldYVjdROGE0NURGWllRdEdSNmlGN2FwOGpxUHMzS2FKVTMxZWhSb1pFWUVydXVNZ0ZFaDlyU2xIanJRZjlVYXQtM0tscElDVzllT1B5NHRWTjR6QVFB0gF_QVVfeXFMTTl3VGlYNTVBQlFhRUU4ZkFlZ1dTYmNVbDBkTEd4bmFlOURBSjBfZU1lc2htMDQxTGVHajVHcHB5V2ljODVMMk1zSzdBODRnVDBqUk1CR3hqSWpoMm84OGVTQy1uVkpjWlU2Ry11TW1OZWl2VXpYMzJQWC1SQnFMOA?oc=5",
-    "d": "28 Nov",
+    "t": "The Dividend Stocks Berkshire Hathaway Owns, Ranked by Yield",
+    "l": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUk81N1dlMEdZam4teG83YjJnUW91c0VZUWpRNEVZNU1leHI3U281Q0N0Z1hmeUoydXRZR0MtRER6V0NzNmREN0plWlZOUXhmQU5icUYxY2F1bWUtTUFlekV4VjlUOUlEanBoUXBFaGR6aEdtNXJSbTdTSTZGQ1hWbDJpNUtMQm0tdWJ6a0FBODhnV1VMclpVcUpfTG1XY3FtYnluZlQyMA?oc=5",
+    "d": "30 Nov",
     "nl": false,
     "s": ""
    }
   ],
-  "when": "30 Nov 2026, 19:51 UTC",
+  "when": "30 Nov 2026, 19:58 UTC",
   "stale": false,
   "usdeur": 1.0890874,
-  "nokeur": 10.70475,
-  "hkdeur": 8.52735
+  "nokeur": 10.705,
+  "hkdeur": 8.52671
  },
  "1211.HK": {
   "price": 59.6,
@@ -1406,40 +1414,40 @@
   "state": "PREPRE",
   "news": [
    {
-    "t": "Verkoop van goedkope Land Rover-kloon van BYD in EU verboden",
-    "l": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLVdxSGVkaXZtRVZOWUthR09raXF4UDZKMXRGR29pVG1sbXQ0MDZ6bGx0djlRcHB3YjlCTGh1TDlxWWRwQ1BXS3FkSHZQY3hmNGJIb0dMQ0VUdmdUSnc0a2VCbnlHaVBfRElVZ3U4dzFJVjhhVjl1NEpMUHZWY1dIMlFxRU5xMzdTcVpDVFVqVExFdVlPdWFZUFVrd05ENHJycXB2Mm5MWldld21oMDZv?oc=5",
-    "d": "23 Nov",
+    "t": "Land Rover laat Europees hoofdkantoor BYD doorzoeken in strijd tegen Defender-kloon",
+    "l": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSnFkbWhZLTBmLUNuYlZ2cUpPelBlT3FVeTJZLVkxLWF0V2JILWF1eXUwUUlfNTFfWEpyMFVBQ1pnRWRGakpjbTFmNkJIZVNSTjFqRlA3R1RZOXRHY2g3LUhfUjRhNFk0YW1xMzZZN1g1bXZPY3J6UzVjSzZDNFk3RTNNaTE2Q3NtdjVqdUlVM3YzdjczWkJ5R3hBV0lHdGlUQ1RLNGpoTGxCMkxrRVdUUXJjMXNlMVFCU3BuU0FNbF9rZjJoSzEzb2NWZWhUUQ?oc=5",
+    "d": "09 Nov",
     "nl": true,
     "s": "De Tijd"
    },
    {
-    "t": "BYD Is The World's Biggest EV Maker. So Why Can't You Buy One In The US?",
-    "l": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9qOHZiSHRlTHh4YkV3Y2tfbmNRTkFuTjh1R3FCXzVGbnlCaGVqMm9YSUtOTjM4RUF3NjNFVnMybHk5eldsOVVVR01JYXpwWkdGTW1aeW9MY0dOMTlaNHdMYV9JSi1jenl3TWVrMmdVTm5Ub3pveEZITlc5ODQydw?oc=5",
-    "d": "29 Nov",
+    "t": "How China's BYD laid groundwork for first European car plant deal",
+    "l": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPXzk0b2xWbWtZWW1OZ2RSQndqNUd5a3lBbGFEVFpRcWEwWEVCSmhORWxWWHFha1RUbTR6QU9FQzVJQndzUFpaeW1EMFBqcC1qZUlUQUpnMDc0RVRBUzNwZkpQY2ktWnh4UG4wRUZVZ2ZCdURDRW5fUG94U2Y0WE9GcWR0c190T3hLRzZ5cnVuc1BIbGFQbVdMRTRtY2M1d3BWZHRGZHg0VHljaDI1?oc=5",
+    "d": "30 Nov",
     "nl": false,
     "s": ""
    },
    {
-    "t": "China's BYD in talks to buy French car factory from Ineos Automotive",
-    "l": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMTVFdHUtZkhnUVF2LW9BQW1HWXUtSnFvUmFaOFN0TkY1RWtqZUx3bTBjY2p2ck5wNGpLT003cnF5dW9zQWRhX0lmcjBMS2dUc2ctdU44YW8wazA3NzkyX1M4SUhkdy1LNlc0bnJRVm1ySTVtUlRnMFJqaEJvR0tqX0w5T0dmdEdadDNfNW91dW16REg2R1BTaHhxODZET2hoSEhVemJRWGdkd0U4OW40QXJxbzRYc1ByX0RHZHpjWQ?oc=5",
-    "d": "24 Nov",
+    "t": "BYD Slashes Prices Nearly 40% in Germany on Europe Sales Push",
+    "l": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQREtuYWhpaGpSRzRKM0pfTV9DVmkxYjMzbEZ2YTJHUE9ZMVBRZld4X1RQSzBMeXhtdFVoQkJVQXdXN1E1UUMxNXBUZzkwdWNHSXp5Uy1sX1FNdl95bEhtUXVxLXczTF85MS1zQXpROTRKQUFoVFJ5YWh0MkdkWFVWSFFZUDBGWnRpWER6dFlteWRHVndrSGNzQzFEWWVqVjhYSTFLeWdLOWNSZVVnZzM2OQ?oc=5",
+    "d": "30 Nov",
     "nl": false,
     "s": ""
    }
   ],
-  "when": "30 Nov 2026, 19:51 UTC",
+  "when": "30 Nov 2026, 19:58 UTC",
   "stale": false,
   "usdeur": 1.0890874,
-  "nokeur": 10.70475,
-  "hkdeur": 8.52735
+  "nokeur": 10.705,
+  "hkdeur": 8.52671
  },
  "AI": {
-  "price": 10.525,
+  "price": 10.5558,
   "currency": "USD",
-  "day": 2.984344422700591,
-  "wk": 15.279293391057958,
-  "mo": -13.51684837675542,
-  "ma200": 9.940274982452392,
+  "day": 3.2857142857142696,
+  "wk": 15.618082792926602,
+  "mo": -13.262686728567996,
+  "ma200": 9.940429639816283,
   "closes": [
    14.09000015258789,
    14.369999885559082,
@@ -1691,9 +1699,9 @@
    9.84000015258789,
    10.0,
    10.220000267028809,
-   10.524999618530273
+   10.555931091308594
   ],
-  "qtime": 1796068284,
+  "qtime": 1796068698,
   "state": "REGULAR",
   "news": [
    {
@@ -1711,18 +1719,18 @@
     "s": ""
    },
    {
-    "t": "Delaware court cuts C3.AI verdict against Cummins from $23 million to $1.5 million",
-    "l": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOM3hxQ0VYeXBQSWtHamFLaUNNWmhrVzVtajU3OTBLTTY1V2ZTVWxJS0MyTlFNVGFkS0xSeGRaaG5jcXBjRXJkU2dJQWg4S0JGOFJDblFIc2dZTmpyTkJ3V0trdTFyV0FrVnlyZmZXT0pVcER6TE5KQVlFZ2ZPRjRFT21YWE5lVGc2eDhmdlE0WE1XbFpmSUpGRmpIRlYzVnBERmNBVXkyRFdjeFVxQ1pnR3RmU3VZMEdDeFBRMXhLMkx4WlQzR1FxQkVMX2FZMGx4RVdiMXhzQjJCSlZIeXd1clljdVZCRFRqRmw3bGpqMA?oc=5",
-    "d": "27 Nov",
+    "t": "C3.ai Inc. stock outperforms competitors on strong trading day",
+    "l": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORzJfNF96QmlISTAzWWl4aGpaaHNHTW1BMmR3amliUjMxTVYxQ0RXYldPQjlCOHZfSTdFX05MLVhoLWIxN3d1UjhhOGVCRVVXVGRJV0MxX2hCampIbFpTNk40Qm11Vm9MNlVxczkyaldZQUcya2cyYmtxczIzT3JfTTZXUzdVeDJTZGJTeHd0ekl2MVNpU1FsM3pNcDBsNTh6S25UMHhGd2tjN0p6V3RXbF9rRzZfZXZMLUxNQXRVZ05oQW1acWp4d1JSSFY2eTFYZVE2Xy1xc2RmQQ?oc=5",
+    "d": "25 Nov",
     "nl": false,
     "s": ""
    }
   ],
-  "when": "30 Nov 2026, 19:51 UTC",
+  "when": "30 Nov 2026, 19:58 UTC",
   "stale": false,
   "usdeur": 1.0890874,
-  "nokeur": 10.70475,
-  "hkdeur": 8.52735
+  "nokeur": 10.705,
+  "hkdeur": 8.52671
  },
  "CPINV.BR": {
   "price": 13.28,
@@ -2006,11 +2014,11 @@
     "s": ""
    }
   ],
-  "when": "30 Nov 2026, 19:51 UTC",
+  "when": "30 Nov 2026, 19:58 UTC",
   "stale": false,
   "usdeur": 1.0890874,
-  "nokeur": 10.70475,
-  "hkdeur": 8.52735
+  "nokeur": 10.705,
+  "hkdeur": 8.52671
  },
  "GTT.PA": {
   "price": 189.1,
@@ -2280,32 +2288,32 @@
   "state": "POSTPOST",
   "news": [
    {
+    "t": "Gaztransport Technigaz A (9TG.DE) Q4 FY2025 earnings call transcript",
+    "l": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcnlIazFmeFlIb2psTHU2VnQ2T1l2R1VOUkpGeE40WG9CU1ZmbGt4Nlh3SklSWmh2UzR4UlRoa3JWN3JUYUk5N2d0cUNxX29QenRVWENxa3NmTXdRUFQ2TTR0eHFGOHh3blExQTJFZlZGQlc3NFU4NzVHMHRCemJDejRMYVlIVV9LRTlVeGktcWlXZw?oc=5",
+    "d": "29 Nov",
+    "nl": false,
+    "s": ""
+   },
+   {
+    "t": "9TG.DE Interactive Stock Chart | Gaztransport Technigaz A Stock",
+    "l": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Oay14cFQ2M3NJbklwUU9OVF9BZ2Z6ZGtFd2EtUENJbjNjcXZ1cDBxNkZtaEhxYWNBWDVkUmtVNk9SbTlhWlBOclZ1Ql9FN2M?oc=5",
+    "d": "27 Nov",
+    "nl": false,
+    "s": ""
+   },
+   {
     "t": "Gaztransport & Technigaz (ENXTPA:GTT) Stock Forecast & Analyst Predictions",
     "l": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbjJyc28xcEptSUtNWnA1Z2VqdjVjNU5YVGo0U3B2RlpaSmJ4ZnkwdHdEQmgzNjh1YjBUYmRGbHlYNjFrMHp1V3lUMW9qWTVCd0dXQUptb3BNaklzak1zZDVsTTZRSlVkSUI2clRhbkR0Z2cwenA1dlMwUVpCZzhlSnI4c0NBSnJnYWg4?oc=5",
     "d": "10 Nov",
     "nl": false,
     "s": ""
-   },
-   {
-    "t": "GTT Energy receives tank design order from Hudong-Zhonghua Shipbuilding shipyard",
-    "l": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNM3pMSnQ3TldZWllpVlNfSFNITk10Y1dYRUZ4NFBCZmI0OElmSHdRdHBkcXFoQVdTY1lqeUM1X2RidHhtNHdXMFZheVFpaXppeGVZcExpb19OcGRiUWs5WWhCWDRtOXlNUW81dm1DbGZ2el9aSW01THl5TDdLVGlEcGY1VmpoVXVWMWV1Z25HQVdFck9QQ0c0N3JlanAydElia3JvbV9kTHpNRWRZQUctNkhVazgtbTZPaFZaSXNSLXpLNlFIbjM1dkpPRQ?oc=5",
-    "d": "18 Nov",
-    "nl": false,
-    "s": ""
-   },
-   {
-    "t": "GTT receives tank order from Samsung Heavy Industries",
-    "l": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa1I4WEFlZVl5ZDloY2hRNHRVM3lZbl8xXzQ5dU9fYkdTcXF0bHZueVZleVE4RTRVZC1HT2lTeUh1c29oc3ZKZEE4d0s4YkZVMmJHdUhDNHotOWM1WUFKamFQYmlsNUdMMVhrdF93MXFFVjhFRWtYVktNX1d0RlE1VlhaTHJKQ2poMnRWT0ZQeXMyX0dBaTU3RUtTVFZVcDN6b0FXYmhDaw?oc=5",
-    "d": "07 Nov",
-    "nl": false,
-    "s": ""
    }
   ],
-  "when": "30 Nov 2026, 19:51 UTC",
+  "when": "30 Nov 2026, 19:58 UTC",
   "stale": false,
   "usdeur": 1.0890874,
-  "nokeur": 10.70475,
-  "hkdeur": 8.52735
+  "nokeur": 10.705,
+  "hkdeur": 8.52671
  },
  "GBLB.BR": {
   "price": 80.15,
@@ -2583,24 +2591,24 @@
    },
    {
     "t": "GBL krijgt zijn grootste investering ooit rond: Italiaanse farmareus Recordati ingelijfd",
-    "l": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRGNLaFhWcFVSdXN1NGY0MWdvN3hoRkdGTzJYYVBGdkNFbm0xdzhBeDZWY0ptQ1hLX3k5YUk0YTJiaG9vSlVheGdCaEVsaDlpN2NBNU9QYUJUc1h4Q1A1N0lVNWpTSVFEYnpTTXBDLWl0alBsTGdubGlUNV9PU054STI0c1R1dVV6OEZRTlNoemc1Z3VZOGtSVWhsU0ZuckFHNE45VmgxTmhXN0VMMjVCUG1wdGpxZ1ZhQkNUZUo5TDY2NFVoUFVtTlc2eDlQbE41LWpHS0ZPd3E?oc=5",
+    "l": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWXFJQmdSRE9SblRPMFBXSFpiVG80azRRUzliTEJjSHFCU2o0LVMyNndCcGt4VThHMkFjYlFWUWFZRUYycHRwbDlHRWxQQ3ZNRWk4WEEwS3RqdjlNQ2otSnByUUpRcW9adFNiMFBSM0dBMk1UTFJCTDY4Y2RYZVY4LXllZnQ0YmdzMXZyRUYzZHE2eVB1MXZPVzRqd1RhX0FwRnBrblNwUWpjNmREWHhyNHAwSDB5QVR5Z0lNWXl6UTdQNW1MVHJNWEtuSlpUUTgyZ0tqd1F6MTIzWHlGelZJ?oc=5",
     "d": "25 Nov",
     "nl": true,
     "s": "De Tijd"
    },
    {
     "t": "Groupe Bruxelles Lambert (ENXTBR:GBLB) Stock May Trade At A Discount After A Recordati Deal",
-    "l": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZFdEWllQRWpNY0NOZGo2emtfREFEMTgyazF0Tzh6UzFHZ05qcXUxWVRGcGE0ZHVMajYtR0pKaDdONXNvc0RYc0hfOUJPclJYeGwtTE93aDVZVDhIemQ2RldEc29tSjZIaWZ1OS1UQzNXaVlObGRWSlZpbTdUeHc2ZEZ6RkVJdFZoUlFhNUVR?oc=5",
+    "l": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQamNydGpFekwxbDFrU2dnUHUzLW9aRi1RN0JLV0FPZG5LbGRDVmZ3Q0xKdWlkMFZvU2hid0RFWlZ0dzVTUFFkTFAzN1Y5ZnZMWDQ2NTU2Z00wLW1IbDh5SjZQcThNUnRTTlBJOTJVYXNGVEhWNi1yNHdQVHRDeUhOaVN1Q2U5clZyWUNBZGxn?oc=5",
     "d": "27 Nov",
     "nl": false,
     "s": ""
    }
   ],
-  "when": "30 Nov 2026, 19:51 UTC",
+  "when": "30 Nov 2026, 19:58 UTC",
   "stale": false,
   "usdeur": 1.0890874,
-  "nokeur": 10.70475,
-  "hkdeur": 8.52735
+  "nokeur": 10.705,
+  "hkdeur": 8.52671
  },
  "INRG.MI": {
   "price": 7.816,
@@ -2872,27 +2880,13 @@
     "d": "20 Nov",
     "nl": true,
     "s": "De Belegger"
-   },
-   {
-    "t": "Which Business Screens Does the iShares Global Clean Energy ETF (NASDAQ:ICLN) Apply to Its 102 Holdings?",
-    "l": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRUFFa1FwWng5X011V2hHU3NISjhTcnhlREtlTDNfNjBHQW10S3NaMDVpVFlaT3VXR1ZfeEtXblptdTdZaENxMWdTaXJGY0VpeV83VTUwc1JsN2dpNnpkM1ZiMjhyd1BuOGY3dDJBbmJZM0dhdTdSSWZWTnppeFRnRjV5RGIyVnU5WFQzRlFmOU9vaUJKOC1BMHJERWVKb0wwOUlUZjZPcE9lejBKSUlsTENXTS00dmZzUVdzOHRua0ZicUZOazNvaGZ6NFAwaC15?oc=5",
-    "d": "26 Nov",
-    "nl": false,
-    "s": ""
-   },
-   {
-    "t": "Alerian MLP ETF vs. iShares Global Clean Energy ETF: Alerian MLP ETF vs. iShares Global Clean Energy ETF: Oil Prices Are Rising, but Which Energy ETF Offers More Upside?",
-    "l": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPVGlma1R1b3VHcnJ3QmV1YjkxNHZ6ZEZ2RGdsUHBXVHpNcjlTZnNNa3NvcUM1bi02QjNkLU5sQ1liSTd2RHRHWDhzOGNKUjlKeHVLTjJQYUVuRzA0dWhkNUc0UnFGRDVZeWJYMko2b3RoY0JkWFVHS1A4YnVMY1Z0YUg3azJxa3VaVTBSbjVzOWZDMldCMTlkVWlobmI0bWhneWpMa29sd3lsd1o5LTR6dXRUVFNQbndwRXBpR05odUVsNmE2TG4tb1prS0lON09kVGVVUThEX0c4RFF2c0JEQThBYUhGYWlUNWhpejdRQ2VOX2pQYzU4eDZiZTJsMmtYRjZURUNsV3UwSV9BQ3ZKNjZTZU1PY2U2YmRhTHo3WGxnelRuZndfSVQxTDctQUFmcnpLSQ?oc=5",
-    "d": "02 Nov",
-    "nl": false,
-    "s": ""
    }
   ],
-  "when": "30 Nov 2026, 19:51 UTC",
+  "when": "30 Nov 2026, 19:58 UTC",
   "stale": false,
   "usdeur": 1.0890874,
-  "nokeur": 10.70475,
-  "hkdeur": 8.52735
+  "nokeur": 10.705,
+  "hkdeur": 8.52671
  },
  "KBCA.BR": {
   "price": 90.6,
@@ -3183,11 +3177,11 @@
     "s": ""
    }
   ],
-  "when": "30 Nov 2026, 19:51 UTC",
+  "when": "30 Nov 2026, 19:58 UTC",
   "stale": false,
   "usdeur": 1.0890874,
-  "nokeur": 10.70475,
-  "hkdeur": 8.52735
+  "nokeur": 10.705,
+  "hkdeur": 8.52671
  },
  "NN.AS": {
   "price": 79.86,
@@ -3478,11 +3472,11 @@
     "s": ""
    }
   ],
-  "when": "30 Nov 2026, 19:51 UTC",
+  "when": "30 Nov 2026, 19:58 UTC",
   "stale": false,
   "usdeur": 1.0890874,
-  "nokeur": 10.70475,
-  "hkdeur": 8.52735
+  "nokeur": 10.705,
+  "hkdeur": 8.52671
  },
  "PNL.AS": {
   "price": 0.8145,
@@ -3766,11 +3760,11 @@
     "s": ""
    }
   ],
-  "when": "30 Nov 2026, 19:51 UTC",
+  "when": "30 Nov 2026, 19:58 UTC",
   "stale": false,
   "usdeur": 1.0890874,
-  "nokeur": 10.70475,
-  "hkdeur": 8.52735
+  "nokeur": 10.705,
+  "hkdeur": 8.52671
  },
  "SHELL.AS": {
   "price": 44.24,
@@ -4054,18 +4048,18 @@
     "s": "De Tijd"
    },
    {
-    "t": "Shell starts gas production from Egypt's Mina West field",
-    "l": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONFpPcFd2Y19laU1VYmh0dTYtVjRYQUhBQ2F4YTVZbE9UX1l6TWRfNjAyWnZXY2tKell3NDYzTHZYa2RIUnlfQ0tld2MwY24wSDBKYWZLUnl2cWpJcExYaTRLTW8waWxLS3cxWmxNX2ZFMGw5ay1HR3ZJLW5qVTlSejVoR09QeVdtMl8yUnp0UWhqMjRqbGs5TDF0SW5lUHR2bmE2Rw?oc=5",
-    "d": "15 Nov",
+    "t": "THE SHELL LEAKS FILES — 30 NOVEMBER 2026",
+    "l": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVjVXeWk4c2E2czdoVmhhLTFZZjZ6YjR6UHo2aGZDNXY3eGk3RUVXV1pOb1ctMzJZSVZDOUdpdFU4cFVYU2tCOU1CZlQyQkNPUnVHVWY4Q2loTENxalF1RW1QakViSURGenBUdFVOYTZfamkzeXhDWnh0R0hZM09Wa1A4aDJuSU1s?oc=5",
+    "d": "30 Nov",
     "nl": false,
     "s": ""
    }
   ],
-  "when": "30 Nov 2026, 19:51 UTC",
+  "when": "30 Nov 2026, 19:58 UTC",
   "stale": false,
   "usdeur": 1.0890874,
-  "nokeur": 10.70475,
-  "hkdeur": 8.52735
+  "nokeur": 10.705,
+  "hkdeur": 8.52671
  },
  "SOF.BR": {
   "price": 277.6,
@@ -4347,13 +4341,20 @@
     "d": "03 Nov",
     "nl": true,
     "s": "De Belegger"
+   },
+   {
+    "t": "Sofina Société Anonyme (ENXTBR:SOF) - Stock Analysis",
+    "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMm5Zb3RTYS1NVVVuSzlIaHpmOHI3WHRMU0ZuTjZNMHdkYWlfVUtiYlI0MU05UjJXOUt4d2oxeUZLMFVndWNud3V3QUxsNVZpTl9VUzVOc0pKa2c0N3dac2ZoRzhMM21CSUlZOEZBYXhMVjAyX1FLQzdVS1A4bDRUOUJTNlJZUktLX0tpYktlWFlaYUxuTFUw?oc=5",
+    "d": "27 Nov",
+    "nl": false,
+    "s": ""
    }
   ],
-  "when": "30 Nov 2026, 19:51 UTC",
+  "when": "30 Nov 2026, 19:58 UTC",
   "stale": false,
   "usdeur": 1.0890874,
-  "nokeur": 10.70475,
-  "hkdeur": 8.52735
+  "nokeur": 10.705,
+  "hkdeur": 8.52671
  },
  "WEB.BR": {
   "price": 37.6,
@@ -4630,11 +4631,11 @@
     "s": ""
    }
   ],
-  "when": "30 Nov 2026, 19:51 UTC",
+  "when": "30 Nov 2026, 19:58 UTC",
   "stale": false,
   "usdeur": 1.0890874,
-  "nokeur": 10.70475,
-  "hkdeur": 8.52735
+  "nokeur": 10.705,
+  "hkdeur": 8.52671
  },
  "1810.HK": {
   "price": 26.72,
@@ -4901,25 +4902,25 @@
     "s": ""
    },
    {
+    "t": "Xiaomi’s 5C charging pile spotted as young automaker aims to create its own network",
+    "l": "https://news.google.com/rss/articles/CBMieEFVX3lxTE10cV9ENDR0RXc3dW92YTY0YUNyQXBzREk2cDNVQzcxeHJBNTdOMHpxYXMybnBTVUJITlpBMllWLTE3VDdOSU9ESE8tVEl1YnpjczBhMDlJcEtMNGZyVVFJTHNEdHA4NkJlTWRobjVFdXpqMUJhSkoxZg?oc=5",
+    "d": "30 Nov",
+    "nl": false,
+    "s": ""
+   },
+   {
     "t": "Xiaomi reportedly working on a compact OLED tablet to rival the new Apple iPad Mini (2026)",
     "l": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYzV0RXNnNEpialhuWl9UQWRZRkU1RHc2cGRidkJXdHVhT0xmYWVObU5Zb21VV3hzM19fbk1YaFcyX3BNMlBzNHBQSTVNS2p2RXo5V3hnTzJXRmpMcjE0aEFZNy1NYzlzRllxSVowREZhLWQzV3hxSWxIMmNPeHNsWGlIVVFoaDZlRFhmSHB0dTBsVGY2S1pyVTIwUFZzWnJlWF9zd01zTXEyMXpZd0ZVMHV3OVNoT0JLNDd4cVE5azVnRDVKMHgyUWtCZi05dw?oc=5",
     "d": "29 Nov",
     "nl": false,
     "s": ""
-   },
-   {
-    "t": "The Xiaomi 18 Pro Max has a built-in Privacy Display — and it's borderline useless compared to the Galaxy S26 Ultra",
-    "l": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPYXlYLTR0V3RmbHR3VFpmQklXQ2ZsTDBxRXZVOXhnMkZaLVhwOFM0azdfU2N1bjF6UzBvYjVVZ3R1UTlHcGc1OVFPVUNhY3YwblVsNmxPekRLXzg5MGxHN1lBSzJEMUpMZWpPS1FSdFMxcTA3SF9IRl82YUgtT25xVk9vZWR2Mmx3WkVabDdwb01nYkhQcUd6a3F6eUpkQzV6a1RIV1h2MUdKWDA2M0JJQ01HYi1Pekd3ekJxLV80ZjNGSk1FXzZvcnU2VzFxRkpNRkhybVg4X1NkODdKTTFtMHJlX2dLeEFZVXRBbkl1TUl1QQ?oc=5",
-    "d": "28 Nov",
-    "nl": false,
-    "s": ""
    }
   ],
-  "when": "30 Nov 2026, 19:51 UTC",
+  "when": "30 Nov 2026, 19:58 UTC",
   "stale": false,
   "usdeur": 1.0890874,
-  "nokeur": 10.70475,
-  "hkdeur": 8.52735
+  "nokeur": 10.705,
+  "hkdeur": 8.52671
  },
  "XIOR.BR": {
   "price": 25.2,
@@ -5189,16 +5190,16 @@
   "state": "POSTPOST",
   "news": [
    {
-    "t": "Vastgoedanalist vervangt grootaandeelhouder als CFO van kotmadam Xior",
-    "l": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOR3picHNLYnd3aHZ2eHQtTUozTm1mQ0JfX2RhSGxieFFpcEk3U2N4SW5keWtVS2xxc21Tc01PQXpEX3FQdkEzRkNubVZPcmdUbHRyTnAteE5CeDVBQjI5enB5eWZPWTF4SWxTUmlKaEtubGxDWTBIb3oxeFZ1RHVSMzhjRS1QZFRudEd2VDQzSHNnRnZyaTZKWnFvb2xtQlNnRVJhWHJGSFdBRFlUZ0UxTFhIaHJfRHJOVnc?oc=5",
-    "d": "25 Nov",
+    "t": "CEO Teunissen en oud-CFO splitsen belang in kotmadam Xior",
+    "l": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSHB3RFh2aUhoYjN4VnZtR2xEZkxNcTN5dEtKckRyVmdvb3UyVTdNZnhWbjI5U0t2Si1jRWo3MlVZc0Y4MTJGaVZkTFloYU1UU2NHekdyYUdwOFBlSWRlSnptV21GQ25DeV9aX3A3SGx0TEJ5OGZXdDFMMkVjMmpxeUZoY2ZIU3lGOU1wVjdpakg3bHpQRVhRd28zMk5od2xPQ0RjX0tDc2lsdw?oc=5",
+    "d": "30 Nov",
     "nl": true,
     "s": "De Tijd"
    },
    {
-    "t": "'Kotmadam' Xior blijft worstelen met hoge schuldgraad",
-    "l": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNU94UHdMeVlIaEtrTVdJbkIweUFIUXpyb0xTa2kwcFZocWRxSnA5MkwwSGdNaFp4S3JBczdqeDVab1kzbmVsamlTcVUwRjI3ci1admpyc3hvZHpQa1J0R0RlT0g3R1pldGtSOHRXMDZPdi04YlBOcDZmUEQ0UHpUaTFsWFRpWEx2WTUtYWZaczk4cnFpeDJ5NXpTdkFmQkFxalE?oc=5",
-    "d": "24 Nov",
+    "t": "Vastgoedanalist vervangt grootaandeelhouder als CFO van kotmadam Xior",
+    "l": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOR3picHNLYnd3aHZ2eHQtTUozTm1mQ0JfX2RhSGxieFFpcEk3U2N4SW5keWtVS2xxc21Tc01PQXpEX3FQdkEzRkNubVZPcmdUbHRyTnAteE5CeDVBQjI5enB5eWZPWTF4SWxTUmlKaEtubGxDWTBIb3oxeFZ1RHVSMzhjRS1QZFRudEd2VDQzSHNnRnZyaTZKWnFvb2xtQlNnRVJhWHJGSFdBRFlUZ0UxTFhIaHJfRHJOVnc?oc=5",
+    "d": "25 Nov",
     "nl": true,
     "s": "De Tijd"
    },
@@ -5210,11 +5211,11 @@
     "s": ""
    }
   ],
-  "when": "30 Nov 2026, 19:51 UTC",
+  "when": "30 Nov 2026, 19:58 UTC",
   "stale": false,
   "usdeur": 1.0890874,
-  "nokeur": 10.70475,
-  "hkdeur": 8.52735
+  "nokeur": 10.705,
+  "hkdeur": 8.52671
  },
  "~buffett": {
   "daily": [
@@ -6278,7 +6279,7 @@
    ]
   ],
   "cur": 220.52574368568588,
-  "when": "30 Nov 2026, 01:08 UTC",
+  "when": "30 Nov 2026, 19:59 UTC",
   "stale": false
  }
 }
