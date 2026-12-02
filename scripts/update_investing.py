@@ -35,6 +35,7 @@ import calendar
 import html
 import http.cookiejar
 import json
+import os
 import re
 import sys
 import time
@@ -114,16 +115,21 @@ def title_matches(title, query):
 # and De Aandeelhouder, tried before the English ones]). List order = page
 # order = alphabetical by name.
 STOCKS = [
+    ("AED.BR", "Aedifica SA", "Belgian healthcare real-estate investor: care homes, senior housing and other healthcare property across Belgium, the Netherlands, Germany and Scandinavia.", ["Aedifica"], ["+Aedifica site:tijd.be", "+Aedifica site:deaandeelhouder.nl"]),
     ("AKER.OL", "Aker ASA", "Norwegian industrial investment group with holdings in energy, offshore services and marine industries.", ["Aker ASA", "Aker"], ["+Aker site:tijd.be", "+Aker site:deaandeelhouder.nl"]),
+    ("ARM", "Arm Holdings plc", "British chip designer: licences the ARM architecture found in nearly every smartphone and in most modern processors.", ["Arm Holdings", "Arm chip"], ["+Arm Holdings site:tijd.be", "+Arm Holdings site:deaandeelhouder.nl"]),
     ("ASCE.BR", "Ascencio SA", "Belgian real-estate investment trust (SIR) focused on out-of-town retail: retail parks and supermarkets in Belgium and France.", ["+Ascencio shopping centres"], ["+Ascencio site:tijd.be", "+Ascencio site:deaandeelhouder.nl"]),
     ("BPOST.BR", "bpost NV/SA", "Belgian postal operator: mail, parcels and e-commerce logistics in Belgium and abroad.", ["bpost", "bpost Belgium"], ["+bpost site:tijd.be", "+bpost site:deaandeelhouder.nl"]),
     ("BRK-B", "Berkshire Hathaway Inc.", "Warren Buffett's US holding company: insurance, railroads, energy and a large portfolio of listed companies.", ["Berkshire Hathaway", "Warren Buffett"], ["+Berkshire Hathaway site:tijd.be", "+Berkshire Hathaway site:deaandeelhouder.nl"]),
     ("1211.HK", "BYD Company Limited", "Chinese maker of electric vehicles and batteries, among the world's largest EV producers.", ["BYD", "BYD Company"], ["+BYD site:tijd.be", "+BYD site:deaandeelhouder.nl"]),
     ("AI", "C3.ai", "US enterprise software company offering AI applications for industry and government.", ["C3.ai", "C3 AI"], ["+C3.ai site:tijd.be", "+C3.ai site:deaandeelhouder.nl"]),
     ("CPINV.BR", "Care Property Invest NV", "Belgian healthcare real-estate investor: care homes and housing with care in Belgium, the Netherlands, Spain and Ireland.", ["Care Property Invest"], ["+Care Property Invest site:tijd.be", "+Care Property Invest site:deaandeelhouder.nl"]),
+    ("DIDIY", "Didi Global Inc.", "Chinese ride-hailing and mobility platform; delisted from the NYSE in 2022 and now trading over the counter.", ["Didi Global", "Didi Chuxing"], ["+Didi site:tijd.be", "+Didi site:deaandeelhouder.nl"]),
+    ("FLXC.AS", "Franklin FTSE China UCITS ETF", "Exchange-traded fund tracking the FTSE China index: large and mid-sized Chinese companies, traded in euros on Euronext Amsterdam.", ["Franklin FTSE China"], ["+Franklin FTSE China site:tijd.be", "+Franklin FTSE China site:deaandeelhouder.nl"]),
     ("GTT.PA", "Gaztransport & Technigaz SA", "French engineering company: cryogenic membrane containment systems for LNG carriers and tanks.", ["Gaztransport Technigaz", "+GTT LNG"], ["+GTT site:tijd.be", "+GTT site:deaandeelhouder.nl"]),
     ("GBLB.BR", "Groupe Bruxelles Lambert SA", "Belgian investment holding company with stakes in listed companies such as SGS, adidas and Pernod Ricard.", ["Groupe Bruxelles Lambert", "GBL"], ["+GBL site:tijd.be", "+GBL site:deaandeelhouder.nl"]),
     ("INRG.MI", "iShares Global Clean Energy Transition UCITS ETF", "Exchange-traded fund tracking a global index of companies active in the clean-energy transition.", ["iShares Global Clean Energy"], ["+iShares Global Clean Energy site:tijd.be", "+iShares Global Clean Energy site:deaandeelhouder.nl"]),
+    ("JEDI.DE", "VanEck Space Innovators UCITS ETF", "Exchange-traded fund investing in companies active in the space industry: launch, satellites, ground systems and space-enabled services.", ["VanEck Space Innovators", "space economy ETF"], ["+VanEck Space Innovators site:tijd.be", "+VanEck Space Innovators site:deaandeelhouder.nl"]),
     ("KBCA.BR", "KBC Ancora SA", "Belgian holding company whose core asset is its stake in KBC Group, the bank-insurer.", ["KBC Ancora", "KBC"], ["+KBC Ancora site:tijd.be", "+KBC Ancora site:deaandeelhouder.nl"]),
     ("NN.AS", "NN Group N.V.", "Dutch insurance and asset-management group, best known for the Nationale-Nederlanden brand.", ["NN Group"], ["+NN Group site:tijd.be", "+NN Group site:deaandeelhouder.nl"]),
     ("PNL.AS", "PostNL N.V.", "Dutch mail and parcel delivery company.", ["PostNL"], ["+PostNL site:tijd.be", "+PostNL site:deaandeelhouder.nl"]),
@@ -252,8 +258,8 @@ def yahoo_quote(symbols):
     return out
 
 
-def cet_hhmm(ts):
-    """Format an epoch second as HH:MM Belgian wall-clock time (CET/CEST).
+def _cet_offset(ts):
+    """Epoch second -> CET/CEST offset from UTC in seconds.
 
     GitHub runs on UTC while the reader lives in Belgium, so the EU
     daylight-saving rule (last Sundays of March/October, 01:00 UTC) is
@@ -265,7 +271,14 @@ def cet_hhmm(ts):
     in_dst = (start < (mo, d) < end
               or ((mo, d) == start and t.tm_hour >= 1)
               or ((mo, d) == end and t.tm_hour < 1))
-    return time.strftime("%H:%M", time.gmtime(ts + (7200 if in_dst else 3600)))
+    return 7200 if in_dst else 3600
+
+
+def cet_stamp(ts):
+    """Epoch second as 'Mon 01 Dec 17:35' Belgian wall-clock time. The date
+    is shown on purpose: after a weekend or a failed update, a bare time
+    like '17:35 CET' would look like today's close when it is Friday's."""
+    return time.strftime("%a %d %b %H:%M", time.gmtime(ts + _cet_offset(ts)))
 
 
 # Dutch financial press searched per stock: Google News site:-searches for
@@ -712,16 +725,17 @@ def build_card(sym, entry):
     elif ccy == "HKD" and entry.get("hkdeur"):
         eur_html = f'<span class="sc-eur">&asymp; &euro;{fmt_num(price / entry["hkdeur"])}</span>'
 
-    # Every card says when its price was actually traded (CET). When the
+    # Every card says when its price was actually traded, date included so a
+    # weekend or a failed update cannot masquerade as fresh data. When the
     # stock's own market is open but the last trade is old, that is the
     # illiquidity warning rather than a neutral stamp.
     when_html = ""
     if not stale and entry.get("qtime"):
         age_min = (time.time() - entry["qtime"]) / 60.0
         if entry.get("state") == "REGULAR" and age_min > STALE_TRADE_MIN:
-            when_html = (f'<span class="sc-old">last trade {cet_hhmm(entry["qtime"])} CET</span>')
+            when_html = (f'<span class="sc-old">last trade {cet_stamp(entry["qtime"])} CET</span>')
         else:
-            when_html = (f'<span class="sc-when">price of {cet_hhmm(entry["qtime"])} CET</span>')
+            when_html = (f'<span class="sc-when">price of {cet_stamp(entry["qtime"])} CET</span>')
 
     quote = " ".join(
         [f'<span class="sc-price">{fmt_num(price)} <span class="sc-ccy">{ccy}</span></span>',
@@ -729,6 +743,19 @@ def build_card(sym, entry):
         + ([when_html] if when_html else [])
         + ([eur_html] if eur_html else [])
     )
+
+    # Portfolio weight: the position's share of the total portfolio value.
+    # Counts never reach the repo or the page - the workflow passes them to
+    # this script through the encrypted PORTFOLIO secret - so only the
+    # resulting percentage is rendered here.
+    wt_html = ""
+    if entry.get("wt") is not None:
+        wt_html = (
+            f'<div class="sc-wt">'
+            f'<span class="sc-wt-bar"><span class="sc-wt-fill" '
+            f'style="width:{min(entry["wt"], 100.0):.1f}%"></span></span>'
+            f'<span class="sc-wt-label">{fmt_num(entry["wt"])} % van portefeuille</span></div>'
+        )
 
     spark = sparkline(entry.get("closes", []), entry["mo"])
 
@@ -761,6 +788,7 @@ def build_card(sym, entry):
       <div class="sc-quote">
         {quote}
       </div>
+      {wt_html}
       <div class="sc-trends">
         <span class="tb {wk_cls}">1W {wk_arrow} {fmt_pct(entry["wk"])}</span>
         <span class="tb {mo_cls}">1M {mo_arrow} {fmt_pct(entry["mo"])}</span>
@@ -858,6 +886,33 @@ def main():
     if not data:
         print("No data for any stock - leaving the existing page untouched.")
         sys.exit(0)
+
+    # Portfolio weights: share counts arrive through the encrypted PORTFOLIO
+    # secret (set in the workflow), never through the repo or the page. Each
+    # position's weight is its EUR value (count x live price, converted at
+    # the same rates the cards use) as a share of the total. A missing count
+    # or FX rate simply leaves that card without a weight line.
+    ccys = {"USD": "usdeur", "NOK": "nokeur", "HKD": "hkdeur"}
+    try:
+        counts = json.loads(os.environ.get("PORTFOLIO") or "{}")
+    except Exception:  # noqa: BLE001 - a malformed secret must not break the run
+        counts = {}
+    eur_val = {}
+    for sym, entry in data.items():
+        n = counts.get(sym)
+        if not n or sym.startswith("~"):
+            continue
+        ccy = entry.get("currency") or ""
+        rate = fx.get(ccys[ccy]) if ccy in ccys else (1.0 if ccy == "EUR" else None)
+        if rate is None:
+            continue
+        eur_val[sym] = entry["price"] / rate * n
+    total = sum(eur_val.values())
+    weights = {s: v / total * 100.0 for s, v in eur_val.items()} if total > 0 else {}
+    for sym in data:
+        data[sym]["wt"] = weights.get(sym)
+    if weights:
+        print(f"  portfolio weights computed for {len(weights)} positions")
 
     # Buffett indicator: market-wide gauge, cached under "~buffett" exactly
     # like a stock, so one failed fetch shows yesterday's numbers instead

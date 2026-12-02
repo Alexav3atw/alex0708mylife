@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Investing - alex0708mylife</title>
-<meta name="description" content="My portfolio watchlist: latest prices, daily and longer trends, and recent headlines for each stock, with prices updated every 15 minutes during market hours.">
+<meta name="description" content="My portfolio: latest prices, daily and longer trends, each position's weight in the portfolio, and recent headlines for every stock, with prices updated every 15 minutes during market hours.">
 <link rel="stylesheet" href="../css/style.css">
 <style>
   /* investing chapter - stock cards on the site's dark theme */
@@ -96,6 +96,12 @@
   .sc-trends { display: flex; gap: 8px; flex-wrap: wrap; }
   .tb { font-size: 0.75rem; border-radius: 6px; padding: 2px 8px; border: 1px solid var(--border); font-variant-numeric: tabular-nums; white-space: nowrap; }
 
+  /* portfolio weight bar on each card: percentage only, never amounts */
+  .sc-wt { display: flex; align-items: center; gap: 10px; font-size: 0.75rem; color: var(--ink-2); }
+  .sc-wt-bar { flex: 1; max-width: 150px; height: 6px; background: var(--border); border-radius: 999px; overflow: hidden; }
+  .sc-wt-fill { display: block; height: 100%; background: var(--blue); border-radius: 999px; }
+  .sc-wt-label { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
   .sc-spark { width: 100%; height: 36px; display: block; }
 
   .sc-news { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--border); padding-top: 8px; display: flex; flex-direction: column; gap: 5px; }
@@ -126,7 +132,7 @@
 <section class="hero">
   <p class="crumbs"><a href="../index.html">Home</a> / Investing</p>
   <h1>Investing</h1>
-  <p class="tagline">My portfolio watchlist &mdash; latest prices, trends and headlines, all on one page.</p>
+  <p class="tagline">My portfolio &mdash; latest prices, trends, allocation and headlines, all on one page.</p>
 </section>
 
   <div class="ticker" aria-label="Watchlist quotes tape">
@@ -141,7 +147,7 @@
   </div>
 
 <article class="wrap">
-  <p class="lede">This page updates itself automatically: <strong>prices every 15 minutes on trading days</strong> (09:00 to 17:30 Belgian time), with the latest headlines refreshed several times a day. A script on GitHub's servers fetches the latest price and up to three recent headlines per stock &mdash; prices from Yahoo Finance, headlines from Google News, with De Tijd and De Aandeelhouder searched first, each linking to its source. Each card shows <strong>the time of its own last trade</strong>; Brussels quotes are 15 minutes delayed (exchange licence) and foreign stocks quote their home market with a euro indication. Each card also shows the <strong>200-day moving average</strong>, and the <strong>Buffett indicator</strong> below tracks the overall US market's valuation. A separate <a href="advice.html">recent advice page</a> reviews each stock twice a month. Last update: <strong>{{STAMP}}</strong>.</p>
+  <p class="lede">This page updates itself automatically: <strong>prices every 15 minutes on trading days</strong> (09:00 to 17:30 Belgian time), with the latest headlines refreshed several times a day. A script on GitHub's servers fetches the latest price and up to three recent headlines per stock &mdash; prices from Yahoo Finance, headlines from Google News, with De Tijd and De Aandeelhouder searched first, each linking to its source. Each card shows <strong>the time of its own last trade, with the date</strong>; Brussels quotes are 15 minutes delayed (exchange licence) and foreign stocks quote their home market with a euro indication. Each card also shows its <strong>weight in my portfolio</strong> (a percentage of the total value, nothing more), the <strong>200-day moving average</strong>, and the <strong>Buffett indicator</strong> below tracks the overall US market's valuation. A separate <a href="advice.html">recent advice page</a> reviews each stock twice a month. Last update: <strong>{{STAMP}}</strong>.</p>
 
   <div class="summary">
 {{SUMMARY}}
@@ -159,7 +165,7 @@
 
   <div class="callout">
     <span class="title">How this works</span>
-    <p>The page is rebuilt automatically by a script in the repository (<code>scripts/update_investing.py</code>, scheduled in <code>.github/workflows/investing.yml</code>), the same pattern as the Space news page. If a data source fails, the last known values stay on the page. Colours show the daily change and the one-week / one-month trend: green up, red down, grey unchanged &mdash; the arrow and sign always carry the meaning too. Nothing here is financial advice; it is a personal watchlist.</p>
+    <p>The page is rebuilt automatically by a script in the repository (<code>scripts/update_investing.py</code>, scheduled in <code>.github/workflows/investing.yml</code>), the same pattern as the Space news page. If a data source fails, the last known values stay on the page. Colours show the daily change and the one-week / one-month trend: green up, red down, grey unchanged &mdash; the arrow and sign always carry the meaning too. Portfolio weights are computed from the share counts, which are kept in an encrypted secret and never appear on this page or in the repository. Nothing here is financial advice; it is my personal portfolio page.</p>
   </div>
 
   <a class="back-top" href="../index.html">&larr; Back to home</a>
@@ -168,7 +174,7 @@
 <footer class="site">
   <div class="wrap">
     <div>&copy; 2026 alex0708mylife <img class="visit-counter" src="https://api.visitorbadge.io/api/visitors?path=alexav3atw-alex0708mylife&amp;label=visits&amp;labelColor=%23222220&amp;countColor=%231a1a19" alt="Site visitor counter" title="Site visits" loading="lazy"></div>
-    <div class="credits">Prices and index data from Yahoo Finance (Brussels quotes 15 minutes delayed; foreign stocks at their home market), headlines from Google News, US GDP from FRED (St. Louis Fed). A personal watchlist, not investment advice. Prices updated every 15 minutes on trading days, headlines several times a day, by GitHub Actions.</div>
+    <div class="credits">Prices and index data from Yahoo Finance (Brussels quotes 15 minutes delayed; foreign stocks at their home market), headlines from Google News, US GDP from FRED (St. Louis Fed). A personal portfolio page, not investment advice. Prices updated every 15 minutes on trading days, headlines several times a day, by GitHub Actions.</div>
   </div>
 </footer>
 

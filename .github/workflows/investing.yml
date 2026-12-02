@@ -12,10 +12,24 @@ on:
     # winter, 09:00-18:45 CEST in summer - covers Euronext Brussels
     # 09:00-17:30 Belgian time with a little slack on either side.
     - cron: "*/15 7-16 * * 1-5"
+  # GitHub's cron scheduler is unreliable (runs fire hours late or not at
+  # all), so cron-job.org also dispatches this workflow at the same times
+  # via the REST API. The schedules above stay as a fallback; the
+  # concurrency group below keeps a simultaneous double trigger from
+  # racing itself on git push.
   workflow_dispatch:
+    inputs:
+      mode:
+        description: "Which run: quick (prices only) or full (prices + news + Buffett indicator)"
+        required: false
+        default: "full"
 
 permissions:
   contents: write
+
+concurrency:
+  group: investing-update
+  cancel-in-progress: false
 
 jobs:
   update-investing:
@@ -30,8 +44,13 @@ jobs:
           python-version: "3.12"
 
       - name: Fetch data and rebuild the investing page
+        env:
+          # Share counts for the portfolio weights, as JSON like
+          # {"WEB.BR": 2500, ...}. Encrypted secret - never in the repo,
+          # never rendered on the page (only percentages are shown).
+          PORTFOLIO: ${{ secrets.PORTFOLIO }}
         run: |
-          if [ "${{ github.event.schedule }}" = "*/15 7-16 * * 1-5" ]; then
+          if [ "${{ inputs.mode }}" = "quick" ] || [ "${{ github.event.schedule }}" = "*/15 7-16 * * 1-5" ]; then
             echo "Quick run (prices only)"
             python scripts/update_investing.py --quick
           else
