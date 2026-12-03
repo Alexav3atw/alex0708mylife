@@ -14,10 +14,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Check out the site
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
@@ -36,5 +36,13 @@ jobs:
             echo "No changes - nothing to push."
           else
             git commit -m "Daily space news update (automated)"
-            git push
+            for i in 1 2 3; do
+              if git pull --rebase && git push; then
+                exit 0
+              fi
+              echo "push attempt $i failed - retrying in 5s"
+              sleep 5
+            done
+            echo "push failed after 3 attempts"
+            exit 1
           fi
