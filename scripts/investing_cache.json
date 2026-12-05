@@ -282,7 +282,7 @@
     "s": "De Belegger"
    }
   ],
-  "when": "05 Dec 2026, 19:01 UTC",
+  "when": "05 Dec 2026, 21:01 UTC",
   "stale": false,
   "usdeur": 1.0829543,
   "nokeur": 10.739,
@@ -551,8 +551,30 @@
   ],
   "qtime": 1796398065,
   "state": "CLOSED",
-  "news": [],
-  "when": "05 Dec 2026, 19:01 UTC",
+  "news": [
+   {
+    "t": "Aker ASA: Mandatory Notification of Trade",
+    "l": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMXJzbUtodkdnR2lfMzBSeG5NcU01UUVfc3JPeFAyT3BnTWxvZ1MweUhiRTZ4TWEtWEhfaUZXV3lxZWwteWw0V0tkT3dMOGVkSW9hdE1tcUVFTjJTU3JYR0J3VDl0a3N5TkpxS2RLQXVnOVFqeXdzMnpOLVkyaHNiOTBDTFVFamNPMDZuaC1Tem9NOTd3RW1HNlVlZmZRUDFUcHJJWXpPZEhFUQ?oc=5",
+    "d": "01 Dec",
+    "nl": false,
+    "s": ""
+   },
+   {
+    "t": "Aker Asa Stock Price Forecast. Should You Buy AKER.OL?",
+    "l": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE53XzZUNWgzQVBHbVFNdU5fM2YzdGw4eVFKdGM4ZWZaTmdQdmplcDRMQncxb1FNRG4zejhiSG42X3paeHpVNG1uTjNFbWo?oc=5",
+    "d": "27 Nov",
+    "nl": false,
+    "s": ""
+   },
+   {
+    "t": "Theater Review - Cape Rep’s ‘The Hundred Aker Wood:’ A Winnie-the-Pooh Musical As Sweet As Honey",
+    "l": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOLTdiMnh2WDVxNzl1b3AwLUJtaFR5R3ZqaE45Rm9VTE5YeWJKbHJWb0ppcDF4T1ZCN0l4c3lOaXhvRUtSM3RLYVZmSWY3QUQxb01XYWxBUVUwLXVMWlFnZGtpUlQxOUUwUzQwZ1EwcmxBT2VPUFFMRkM5Tldic1JUVG5RQzhtQm1rUWprcVFLS0lvRFItUUw0Ymp0VGJnamZDMGY4bzFsM1hEaG1aM3JtRzNsMk5hOXZveGJBR3J3aUdHeVhTbU9xX3JDY3YtM1dWbGp6NzFCVE0wTTQ?oc=5",
+    "d": "17 Nov",
+    "nl": false,
+    "s": ""
+   }
+  ],
+  "when": "05 Dec 2026, 21:01 UTC",
   "stale": false,
   "usdeur": 1.0829543,
   "nokeur": 10.739,
@@ -823,6 +845,13 @@
   "state": "CLOSED",
   "news": [
    {
+    "t": "Arm Holdings (ARM) Draws Fresh SoftBank Scrutiny After AI Revenue Miss",
+    "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMFNrTGtFbmJCMVpxdXVyV2duaUtKQnJFUlNJQ0N2Z2NDaS1adVZOdGtzT19YTG96dms0emtlcTlxSkxMUWkxbV9Qa0lPc093Z2tvSHdNZnA3Ym0tTm9NZFZnOFczQjI2XzhFQmZHdWJ2M2c0OXRTdkZJNnA1ektlWGtuOUZOa3o3TDROa1ZkMEZjUXphd3JV?oc=5",
+    "d": "05 Dec",
+    "nl": false,
+    "s": ""
+   },
+   {
     "t": "Far From Arm’s Length: How SoftBank Props Up Wall Street Darling Arm to Fund Its AI Empire",
     "l": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1lYUFlajhsLUhEeDJqSW9kd1Y0WEI5SVBJclJZcE95OEdMaWxTNk5WREVIRDFQamJoSWtZWTV3NlliTmhiS1FhVlNjdTI2X0k?oc=5",
     "d": "03 Dec",
@@ -835,16 +864,9 @@
     "d": "04 Dec",
     "nl": false,
     "s": ""
-   },
-   {
-    "t": "Hunterbrook and Bear Cave allege SoftBank props up Arm amid AI debt strain",
-    "l": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNmpVbjNWcmt4N052bkdTa3ZjWm0yU3d1UzlnaHpDZ1ZBX1FSb2xkVEVJYUU4QkFEQUxyTGJxa2gzTFVpWkFlLVlzUDJ1NGlPRnlzWUxDWmp1cFR1NjhYSXNpbjBiTHBhSUx0bDlDSVQ3R3VSQnBvRU1IaFo4U3A3Uy1jRDBiUklRRGxlZmtwS0JMb1pxSFQ4STdRMUdwRWd5YjRvcWl0LVdBWFNaLUJyUkMxUU9YTU1iMUJsNWNGS3VtWDN0b01Oay1GYw?oc=5",
-    "d": "03 Dec",
-    "nl": false,
-    "s": ""
    }
   ],
-  "when": "05 Dec 2026, 19:01 UTC",
+  "when": "05 Dec 2026, 21:01 UTC",
   "stale": false,
   "usdeur": 1.0829543,
   "nokeur": 10.739,
@@ -1127,7 +1149,7 @@
     "s": ""
    }
   ],
-  "when": "05 Dec 2026, 19:01 UTC",
+  "when": "05 Dec 2026, 21:01 UTC",
   "stale": false,
   "usdeur": 1.0829543,
   "nokeur": 10.739,
@@ -1410,21 +1432,21 @@
     "s": ""
    },
    {
+    "t": "BPOST (BPOST.BR) Q3 FY2026 earnings call transcript",
+    "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRUUtSjlVLUJ2M0t5Nm82M1FZR0lSUUwwM1RYelJqN0JMc2JpcnUxU2NoQTA2YU9xZFA4VGNTaFpFSnNzR1RKZmdVczlhVnJMb082amc0TXNZOVJoVXAwWmFqNkNUbWJOU1FnSExDTG0yM1lEa2JseFhobkNnS0k0cXMya2tJWkZWRTl2aHVKbHdSZmVBeE9B?oc=5",
+    "d": "06 Nov",
+    "nl": false,
+    "s": ""
+   },
+   {
     "t": "Bpost / : and National Lottery strengthen their partnership with 260,000 additional parcels per year",
     "l": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbTc2UU5hNGdnazhxeFdTM000Sy1GeUhqZUhBQmx6U2R6MEM2VTVoUEg2SjVvVk9NLW9LTU0wSXJCRHFhLWdncVhjTnZlTXh4THA0b0VOaEp2QXFZdURiOThBUW5mSGNPcVo1RnE1amR6ZDhOTnVsV29sMVZjUzh0TXNFYXhCUjVDUDFzWWVKOUlsZnZ5cTN0SjNQZmRiYUg4Y2QtZC02dUEtMElEOUliZ0tkMVUxUks4WFlTX2dLQ2Vua0NjclFYLVd4ZVUzOHNjU1pwQ0p3SElTV1VzeEliRkUxcw?oc=5",
     "d": "12 Nov",
     "nl": false,
     "s": ""
-   },
-   {
-    "t": "BPOST: Mail declines and regulatory headwinds drove a sharp FY26 EBIT guidance cut",
-    "l": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPYjhFejdoWUozOFppdXRxU0R2R1lCTUk4SjNNbXBxems0dzdrV2hCXzRLZ0tjckVCeFJBS3RwUW1IU3JQa1gtUG9QQXZhTFhBZm1Rb01MQ19XdVJzTXdadm5mWlJjVHY1N2FjYlV0WTJHdHpXbGxaZExGaDRnenlpdUtYWTU3eHhxYkg5RURPSTFQWEhmV3dWcjFQZmx5SEJ3OHF5dXRRc0pLcjhNTGpYaGZRZ2p3NnY4TnJyZElvT1JpQnRXT01MSlp5M1NySXhyU3FhWVhVREdibjZLSHpVX0tKUnBSaVBReGU1MGp3WXF1SGFRTE4w?oc=5",
-    "d": "06 Nov",
-    "nl": false,
-    "s": ""
    }
   ],
-  "when": "05 Dec 2026, 19:01 UTC",
+  "when": "05 Dec 2026, 21:01 UTC",
   "stale": false,
   "usdeur": 1.0829543,
   "nokeur": 10.739,
@@ -1702,9 +1724,9 @@
     "s": "De AandeelHouder"
    },
    {
-    "t": "Exclusive | Buffett Kept Activists at Bay. Now Berkshire’s Board Is Bracing for New Threats.",
-    "l": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb2ZpbTNUemxWd1NMUFo5OU5QNDFkMHQ4eHp5Y2IxanZrVlRSaEFZc2pFeVBvS1pwUWdYNGM4TllNdHA4MzZEc0FzV3l1N29Kb3RvbmhsS1VzbjNqTE9ZeWhJTEwzRHBndkRSYzVFMVBFX3psNHB0bVZDVWJlbkFjVWVhYll2R2JBNW9ZaHA5TEY?oc=5",
-    "d": "04 Dec",
+    "t": "Warren Buffett Said He Didn't Understand Tech. Here's How Apple Became Berkshire Hathaway's Biggest Winner of All Time.",
+    "l": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNklISEhoaWM1TVEtd3NTM2VxTXNnMVFiVXVWVG11ZnN3akM0U0hFN21paDJkMlV3eVhlTXlxUThxdWdWNjVjMnItQXZVekVBRUNPQmRxZEdOb3I2Y3N6MzZRNzNNZUVjQ2lmZEJoNjg4eWVwWTN3dThiLV9yZWl1T3BqWkxvQWdrT3dBVnBmMUVwQmNGczIyZ1dkakxzRzRIazNn?oc=5",
+    "d": "05 Dec",
     "nl": false,
     "s": ""
    },
@@ -1716,7 +1738,7 @@
     "s": ""
    }
   ],
-  "when": "05 Dec 2026, 19:01 UTC",
+  "when": "05 Dec 2026, 21:01 UTC",
   "stale": false,
   "usdeur": 1.0829543,
   "nokeur": 10.739,
@@ -1983,11 +2005,11 @@
   "state": "CLOSED",
   "news": [
    {
-    "t": "Chinese EV Maker BYD to Begin Production at Hungarian Plant Next Year",
-    "l": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNkEzb0ZCcjhuUm5jQXoxMVQzM2JtU0dXbXBpQnpLajJwQ0FraDNUeEpYYzF6bnZHc2MxcjFHSXNjRWxTXzJSWlN2eE5HRzBORm5TcVAxM0wtSW9ST3FQRVIwMXhobHNEN25oRUZFdkZQY3FVWEVaOHZ3NTBrQmI1eUIzMGZVaEhDdTJoc3BIMVo5dldCVmlHZ3dxdDQ1bU5zUnFwT2xkQlU4S3ZUNXZGakp6bw?oc=5",
-    "d": "03 Dec",
-    "nl": false,
-    "s": ""
+    "t": "Land Rover laat Europees hoofdkantoor BYD doorzoeken in strijd tegen Defender-kloon",
+    "l": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSnFkbWhZLTBmLUNuYlZ2cUpPelBlT3FVeTJZLVkxLWF0V2JILWF1eXUwUUlfNTFfWEpyMFVBQ1pnRWRGakpjbTFmNkJIZVNSTjFqRlA3R1RZOXRHY2g3LUhfUjRhNFk0YW1xMzZZN1g1bXZPY3J6UzVjSzZDNFk3RTNNaTE2Q3NtdjVqdUlVM3YzdjczWkJ5R3hBV0lHdGlUQ1RLNGpoTGxCMkxrRVdUUXJjMXNlMVFCU3BuU0FNbF9rZjJoSzEzb2NWZWhUUQ?oc=5",
+    "d": "09 Nov",
+    "nl": true,
+    "s": "De Tijd"
    },
    {
     "t": "China's BYD to increase investment in Hungary, expand bus factory",
@@ -1997,14 +2019,14 @@
     "s": ""
    },
    {
-    "t": "BYD CEO Meets Prime Minister Magyar After EV Backlash in Hungary",
-    "l": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYnAzUUdEbk80QTIyRUhENTE3TGwtdjU4ZGtBZnIybW9uMmVWYUliQnhjNThEdHJCS1RJMUN2YmM3NDJkME0tcU96YnNsSTBCbi1SejFpbkw5SFlza0h6VDhTZV90WmhaekkxLWFWNzRqU0Z5cGRGZ2tGWWwtUW8zZDZVaEludVE3dHFJT01tdkcxMVdITEhvdDhENWtzUzhERjFGTlcwWW9OcTcydDF6bWpYYlRyZw?oc=5",
+    "t": "Chinese EV Maker BYD to Begin Production at Hungarian Plant Next Year",
+    "l": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNkEzb0ZCcjhuUm5jQXoxMVQzM2JtU0dXbXBpQnpLajJwQ0FraDNUeEpYYzF6bnZHc2MxcjFHSXNjRWxTXzJSWlN2eE5HRzBORm5TcVAxM0wtSW9ST3FQRVIwMXhobHNEN25oRUZFdkZQY3FVWEVaOHZ3NTBrQmI1eUIzMGZVaEhDdTJoc3BIMVo5dldCVmlHZ3dxdDQ1bU5zUnFwT2xkQlU4S3ZUNXZGakp6bw?oc=5",
     "d": "03 Dec",
     "nl": false,
     "s": ""
    }
   ],
-  "when": "05 Dec 2026, 19:01 UTC",
+  "when": "05 Dec 2026, 21:01 UTC",
   "stale": false,
   "usdeur": 1.0829543,
   "nokeur": 10.739,
@@ -2275,28 +2297,28 @@
   "state": "CLOSED",
   "news": [
    {
-    "t": "C3.ai stock plummets after AI software maker pulls revenue guidance",
-    "l": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdE1ZR3JqR2dqNDUwZVBPai1zNm5tR1hMVFJBUFA4VHhiREpYbVFDQ1JkRERiRnV3V2dKU2NkREhyV1JNMU03bE95WmpxYjhGU1ZrcE90bE4zWFo5ZzJxb19MS1lrTF9DUGhsQ2J6SGlEenFnb2FndEpsM1JGYXY3d2tkSU9pUlZwbmVMOVBHLWFrYWpwVGdZd1VkMjhkdGRkc21iT1JPTVpBMnlhaG9aTl9QR0NKUzluZlEyRks4VmU2V2xhNDVNaThn?oc=5",
+    "t": "C3.ai Stock Plunges After Pulling Guidance—and That’s Not the Only Red Flag in Its Earnings Report",
+    "l": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1HT2Y4a0t5T3REbC1wNGFJT3dtNWc2QktmNm1OOE1IZTJHVWdaamEwLS1BcWlJVEtOb09TWDlVdVR6QjNtY0dWZHlnT0VRMkpWOEJMNWFZV3V4SGYzcnV5YjFqWEU1bmtVMXVIVTZMaUJ5MGcwMUlj?oc=5",
     "d": "03 Dec",
     "nl": false,
     "s": ""
    },
    {
-    "t": "AI SHAREHOLDER INVESTIGATION: SueWallSt Notifies Investors of Potential Securities Claims Involving C3.ai, Inc.",
-    "l": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPZUU2V0Y5NnhzWUZURVJTMV9aVERsRnBPaTJJM3lUMnYzTGhSS3JZdThJV19yaVRJQWRZNWNOZDJJTjZ4TGpaM1dZaXNqQV9VUF9MTHFSS1lhWmZ4VjZXZnV2M0ZYRF8xQWR1SlZRV3pPZDN1ak82N1JsZjhwX1VpMUw2Tm9sR3E4SWw4MkI2cnRyQ3JwcW93RXBNTHJocVlnRHVPNFlnTk5IRXBlRlZ4VmtoREluaE45UEhpeHYzWGxYNzd3UkltNk1lSnhyWkw2ZmJKaXp1WXl5bE5qYmFCUUZUMXJqSUNjeHhuZmdqTm54Q2NXZjJtOHhYOUs?oc=5",
+    "t": "What’s Making Investors Abandon C3.ai (AI)?",
+    "l": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOY2xJXzZtWURpYUp2b3lmRjdYc3Z3ZXVDeV9aclFtN2RSSFZkZ196VnJXeENoa2pHMFJTT1RENnZGZ2ZNRDByZzhXZm1MdE9nR0RSVGhrQ0pFS2NJWDJxTjVKT0ZYa1M3ZGx6bm5td2xYSE1kel9OOTROeUFkWDNBakM5ak5pSUtYR3d2Q1pCYkF2MFNUbDJJRko2RQ?oc=5",
     "d": "04 Dec",
     "nl": false,
     "s": ""
    },
    {
-    "t": "Why C3.ai Stock Is Down Today",
-    "l": "https://news.google.com/rss/articles/CBMifEFVX3lxTE45d3pncTRBNGdwV3BmemFPT0FWSkdVZWVpYVA5Ym9yN0dGSlcwODNLbnlRM0VpdzlKUzJyNXluMGNwbnozMkNVRlYzc01jRHNMenNNYjZLU0tlSXdTdUxselEzcHA0Qy1tNFJlLXRHa21ORXE0UjFVUWNBa0g?oc=5",
-    "d": "03 Dec",
+    "t": "C3.ai withdraws full-year forecast as it shifts to new C3 Code business model",
+    "l": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVjR3ZVgyWGhBSXgzUHRkaTUwOXdVTVNEVWxBTDd0Q3k5R2VkSldZSnZuSkZXcGV5MjNJeG8zWC1OT1I0Z0p1a3ptTVFob21pZzhrVGpyVHBFcHJqZGpVZGRhUFczeHJGSVJ0SVhRdFpvUlZYVFJvc0RCcGVjamUtVWxORlh0WjRqa01EXzBYNUM5SHNWRkN2TEdJUGF5bFBQSGotNVRaX3ZSZDFXcTV6QVVCRUt4aW1G?oc=5",
+    "d": "02 Dec",
     "nl": false,
     "s": ""
    }
   ],
-  "when": "05 Dec 2026, 19:01 UTC",
+  "when": "05 Dec 2026, 21:01 UTC",
   "stale": false,
   "usdeur": 1.0829543,
   "nokeur": 10.739,
@@ -2571,7 +2593,7 @@
   "qtime": 1796402112,
   "state": "CLOSED",
   "news": [],
-  "when": "05 Dec 2026, 19:01 UTC",
+  "when": "05 Dec 2026, 21:01 UTC",
   "stale": false,
   "usdeur": 1.0829543,
   "nokeur": 10.739,
@@ -2840,30 +2862,8 @@
   ],
   "qtime": 1796418000,
   "state": "CLOSED",
-  "news": [
-   {
-    "t": "DiDi Global Inc. ADR Research & Ratings | DIDIY",
-    "l": "https://news.google.com/rss/articles/CBMic0FVX3lxTE84RXI1aGdJSjRkeFhtSUNoZzd2MzdDYmI3R3Y0NHVqRktNSHBOZjE1U3dJMmxWSGNvNlhoSG1fMVBfSUxFall4UHMtTkFESzQ2a2dxakFJNk4xcGk2Vk1sdU80WmFobGxOMTQ0UWhrQjQyRXc?oc=5",
-    "d": "01 Dec",
-    "nl": false,
-    "s": ""
-   },
-   {
-    "t": "DiDi Global: The 20% Sell-Off Makes Our Strong Buy Case More Interesting (OTCMKTS:DIDIY)",
-    "l": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWWxLR2xmUEtkd0I3SjdvWEJpb3pDTUd0dW5kUHdxcHBUaWxKT0RLOWlkdTF4QVptSVZVaFhkelE3WjlveTNpZVZfeWEya0E2dWdUMDU2dUtYbFdkbmdCNHRCa3BmWEI5NTZlNnF3X2J2b0d5SkoxYmdnVUpUMjFsVElfSTZOeW9IV0hadHdQbWt1N2p6cDc2YkY0dnBwYjZkcEZlSm0wd3FwQVJNbHdRVldNbDZFb3hsMjNJcVlR?oc=5",
-    "d": "01 Dec",
-    "nl": false,
-    "s": ""
-   },
-   {
-    "t": "Didi circles Wall Street valuation cul-de-sac",
-    "l": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc2RuaTRsVTdkdld6X2o2TDFWUmdRNDVSODJMUEEzdkhySTVNNEV3SU11NEMzQUJVVnJYUjVzb0ZLNVNpTGFUZWI0cFpnWk9sb2hDYVF5UUpEQWcwcGoyNUNiRC1ObWdYSHhKemtKLXVJYWptYzhranB6VHh2TUZuNHV3QzVCMDQ3MFhGb1RBYnB1NUhUdEtoUTZJc3NvbTNadEdWWk1wMlNsX2xmdnh5VA?oc=5",
-    "d": "01 Dec",
-    "nl": false,
-    "s": ""
-   }
-  ],
-  "when": "05 Dec 2026, 19:01 UTC",
+  "news": [],
+  "when": "05 Dec 2026, 21:01 UTC",
   "stale": false,
   "usdeur": 1.0829543,
   "nokeur": 10.739,
@@ -3137,7 +3137,7 @@
   "qtime": 1796401171,
   "state": "CLOSED",
   "news": [],
-  "when": "05 Dec 2026, 19:01 UTC",
+  "when": "05 Dec 2026, 21:01 UTC",
   "stale": false,
   "usdeur": 1.0829543,
   "nokeur": 10.739,
@@ -3434,7 +3434,7 @@
     "s": ""
    }
   ],
-  "when": "05 Dec 2026, 19:01 UTC",
+  "when": "05 Dec 2026, 21:01 UTC",
   "stale": false,
   "usdeur": 1.0829543,
   "nokeur": 10.739,
@@ -3710,28 +3710,28 @@
   "state": "CLOSED",
   "news": [
    {
-    "t": "CVC, GBL secure over 90% of Recordati, clear path to delisting",
-    "l": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ2JrU3RhakItem1NNlMwOWZtbjRWUG12bUZVQnpmSVNvYTVfdXBsZkRERWJQV3FtYTJqNlZEenRHRjB3ckwwS0Y5TFpMaU53TmlPZHRGVW8xOU5lV21zVHB6VHpCMzNhYXQ5SGctMTJsdkpMNGF4TzE5U1Jja3l2NmJqNWlzS2RkXzdVbzBKLUZmRXdCLXhJWUk4S1ZUWDNuZkJQRHBRLVJxMUw1b2c?oc=5",
-    "d": "09 Nov",
-    "nl": false,
-    "s": ""
+    "t": "Beursgenoteerde belangen wegen op intrinsieke waarde GBL",
+    "l": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPalJTTFpjTk16cDhaeWVJTy1oNG9BWElEbUZyQ2plc1lkbGdib1d0X1JLZE1ZUldoamhVZ3RLZVduXzA1OWlBVlM0T19qUW9KbnU3NU1vQ19MX3h4eGFBZEpfd3Z6Y1oyeVBMRjI2U0JzYzBSOW9mZHRDbXRxQTBjTVV3a2RmZFpIUFdGMGQyQm1WVkhSVzZieTBOTmdad1N6ZWZtQ0hTTnl3SlZQbm1aUVREMC1kcE5oNjNNSWFjYw?oc=5",
+    "d": "27 Nov",
+    "nl": true,
+    "s": "De Tijd"
    },
    {
-    "t": "Kfar Saba woman indicted for smuggling 25 liters of GBL via Ben-Gurion Airport",
-    "l": "https://news.google.com/rss/articles/CBMickFVX3lxTFBDVjA3amF1UWFEdkpJUmxiWl9GdU1ZWDRYbzJUZlJxSHFiMmFwUXJ1d0VvRWIyNWlZUUN2RWRiYTFiU0xITFhqWjJaeXp4d3dZd3lLMWFrT1haNU51VW8xbV9LUl9WSDBVS2N6dWJsQ0xVdw?oc=5",
+    "t": "Holding GBL en CVC nemen het Italiaanse farmabedrijf Recordati over – we behouden ons advies",
+    "l": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSlRxQUVhVmU3a05tSVowZVdrX2hyVTA0TFpKUTRVMVRmck8yaUxwc3NsVFpualBHSkxobmdmMHhBYjNsNDZfR0E5X1BQMkgzb2xNWHUxV1pjWl83MmlaUllaVFgyWEQ1RXdIVXEzd1J3aVRwdHdhbjFGNU9XLWRzOTZnSzZtV0NMOG1YU3lMVUEzOXF5LTVjSWpGNng0ZG9IZzg0Y0YyVWlTSzJ3a1puUzdOMzJyal96VUdIWWFIa0tkRnR2T3VZNTAwbGJaQmRnOHFUQkJTT2dzVGo0MzM1UA?oc=5",
     "d": "25 Nov",
-    "nl": false,
-    "s": ""
+    "nl": true,
+    "s": "De Belegger"
    },
    {
-    "t": "Adonis Arms game log — 2026-27 / GBL",
-    "l": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBDUm1oYzlWeFV6azRyZXp5azVBM3hwZ21ic29xZlZmSkRyamNjOHVhSkVSeWJhdVZyV0xoWjRHOHduU3ppUXMzcWZjMjBaQkp1SzE4ZDNQMlFwajNwRElTQUhOVjBtNGtSTWJKT0xhWDJ5bW9FbEIyQVktdGg?oc=5",
-    "d": "01 Dec",
+    "t": "Groupe Bruxelles Lambert (ENXTBR:GBLB) Stock May Trade At A Discount After A Recordati Deal",
+    "l": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbmIyUnBFVVpCYzBocWJqZk00OHgyenk4cXZoeUdjdnpUWk5oRWJwNW40LVlBVUNvUGpkQzZ5d09XZ2l0WHpoUV9jUEpoeVpZY1RQTS10cm05YTBWM1NJVERaVFlPbzJrem1LWjY1MThVelRpclI2OTNaZkZSVHR4MHp2NmtTbmRpMHlVMU1EQ3RXY1A3ZXN0MHZnWDhEMTFlMmdJ?oc=5",
+    "d": "27 Nov",
     "nl": false,
     "s": ""
    }
   ],
-  "when": "05 Dec 2026, 19:01 UTC",
+  "when": "05 Dec 2026, 21:01 UTC",
   "stale": false,
   "usdeur": 1.0829543,
   "nokeur": 10.739,
@@ -4011,7 +4011,7 @@
     "s": ""
    }
   ],
-  "when": "05 Dec 2026, 19:01 UTC",
+  "when": "05 Dec 2026, 21:01 UTC",
   "stale": false,
   "usdeur": 1.0829543,
   "nokeur": 10.739,
@@ -4282,16 +4282,8 @@
   ],
   "qtime": 1796402164,
   "state": "CLOSED",
-  "news": [
-   {
-    "t": "The Big Interview: Seraphim Space CEO Mark Boggett on 'new space' and what ETF providers get wrong",
-    "l": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZnllX25IMklTU1V1X2lMVVI1dkhTalVHSE9yMmZhNkpkUWVrNHNfbThFb3hrdG5RbDFhc29Xa3VDVnVGcVRoR1plUmlGYktJVGFuWGdMdXpJVDNpOW9sTmJ5RkpjSUJqT2NtLV9XbHFSRXp2TkJnc2lpdjZQUnNMZlo4dXNWZFFOSzNRY0NFMDlyNDhlamRreEFTbnVlbmhvN2VEbDF0UlV3aXprY3ViQVBFWkNQcXVvY29Wcm54OA?oc=5",
-    "d": "30 Nov",
-    "nl": false,
-    "s": ""
-   }
-  ],
-  "when": "05 Dec 2026, 19:01 UTC",
+  "news": [],
+  "when": "05 Dec 2026, 21:01 UTC",
   "stale": false,
   "usdeur": 1.0829543,
   "nokeur": 10.739,
@@ -4567,13 +4559,6 @@
   "state": "CLOSED",
   "news": [
    {
-    "t": "KBC Ancora (ENXTBR:KBCA) Stock Could Be Overvalued After Its 202% Five Year Run",
-    "l": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLTdfdHJNd0U1UnRXZFUzdDktTkI4aFB3WWttNk5aRVhEcjVSVWVteXhJOXVaT2NtS19fT0JkekZubVliN1RTVXNVVFRKYUliVEZuMzhmUXRWazhxNHVPUjNzbWtRS0pXc2ZpMW4yOVA0cHMtb1YxNTZWc0NEeDJQS1ZqUHkyVE5PRjV2Z3A0VWljY01LQTFWYw?oc=5",
-    "d": "28 Nov",
-    "nl": false,
-    "s": ""
-   },
-   {
     "t": "Investors show up in droves for KBC year-end senior holdco",
     "l": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUHJxV2JqdklCOG0xbmtlWk1oNUIyd291MGRmaEtOZ1drcHEtazQ1RDJJQmZMV1RoS2F0TUItLTN0OXVZNWtUQi1faW5RanF4U1FEM2RGWXBLN1Vja1laQnNUVUFoWlE1MV9LLVdacXFBMnFicl9raDNoTzdBS2dLbkcyRFJCeXcyeGZmeVhvT2lnOVBWbFAzaA?oc=5",
     "d": "04 Dec",
@@ -4586,9 +4571,16 @@
     "d": "23 Nov",
     "nl": false,
     "s": ""
+   },
+   {
+    "t": "KBC president names new slate of committee chairs",
+    "l": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSlZ2UmZtOHQwQXlYVktNRkJlei1Qdkp3akNaSWQ2aXVZd1M4SC0xN1FmVUpmWnhLTWR0VVhrdGU5NHhlekJ2d080dk9JMk52bGt5NkpSWkVzYVYwaEphU0xBbmt1dlYzaWU3VHFCTk5xRzhMa2NneWlzQUVRUVBsSVZJek56VWNHOVQtS1VjUVo3ckVEaUItM0dydmpxd091NUJ3c1V0dXB3VGVPQjFVSE5QcXVQTmRzVlJrQXhrNElLNkdaRmhSenNPTXhCWktYNUY5ZkJwNjlaZw?oc=5",
+    "d": "21 Nov",
+    "nl": false,
+    "s": ""
    }
   ],
-  "when": "05 Dec 2026, 19:01 UTC",
+  "when": "05 Dec 2026, 21:01 UTC",
   "stale": false,
   "usdeur": 1.0829543,
   "nokeur": 10.739,
@@ -4885,7 +4877,7 @@
     "s": ""
    }
   ],
-  "when": "05 Dec 2026, 19:01 UTC",
+  "when": "05 Dec 2026, 21:01 UTC",
   "stale": false,
   "usdeur": 1.0829543,
   "nokeur": 10.739,
@@ -5159,30 +5151,8 @@
   ],
   "qtime": 1796402107,
   "state": "CLOSED",
-  "news": [
-   {
-    "t": "First Picnic PostNL & Jayco AlUla, now another WorldTour team is facing licensing issues for 2027",
-    "l": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNOXg0Y3QwbXQ4Q01SS2N6Y0tlNFBNWEJleFJBOVNjUU00ZjBJbHJnMGRBUVFUeTJ0SFY1OWdDUS1HU2RjTS1IQWhhbjFZREp0OFlMT1dvNnZsRjhYRS1PeUJKajk4UWlSQ1lfc1k4YVV0NWQ5UWFFVmdJUURtZ1hoRmxnazM4ZFBHLVJGZ0ZmWmc0LUZhdE5taXlvWjVJdWs3RDQtWWVDRVo5eW5PQVo5TmJscERVVDh5WXJ5S2ZVQUNIRFE0YnVOMnJCd25IVjg?oc=5",
-    "d": "05 Dec",
-    "nl": false,
-    "s": ""
-   },
-   {
-    "t": "Picnic-PostNL is auctioning off its Lapierre race bikes in an online sale",
-    "l": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeXBiOUJMTUhmNld0SlY5QlpVd2VISTVhWjJJQ0F1YV8tdHpsOGhwSlI5VU9QRkJCT1VOUHpBZFE2OVpUNnU4MHVqWVhBOV9pem5IOV9pQURVc3NZeTM5aUVvTWg5SEZLeXMwQmZYWXZPSm1KM1hmSTJMam40RDRoRHlLYnFoSnJkRmx0Q2FVR25VbzZ5VWFkTWx4dnp2ZU5rcmFB?oc=5",
-    "d": "04 Dec",
-    "nl": false,
-    "s": ""
-   },
-   {
-    "t": "PostNL N.V. A (TNTC.DE) Q1 FY2026 earnings call transcript",
-    "l": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZWl6bk9raU5uOTVuRmRJUTBnai1hamxoLVJ4VHJ5TTA0ckItY0gycFh6eFdnWmJmR0hoeTZUdFYxeDU5X0pHSnRWV2w2SHR6enZNVDFCZzFrYkkzTTBuVU5XcGlpR1k5VF80TmkwNWhPazZIZndwTl9BUmdjQ01vM1lmVy1fdFNpRERRUzlvTGJJRGI1?oc=5",
-    "d": "02 Dec",
-    "nl": false,
-    "s": ""
-   }
-  ],
-  "when": "05 Dec 2026, 19:01 UTC",
+  "news": [],
+  "when": "05 Dec 2026, 21:01 UTC",
   "stale": false,
   "usdeur": 1.0829543,
   "nokeur": 10.739,
@@ -5472,14 +5442,14 @@
     "s": "De Tijd"
    },
    {
-    "t": "THE SHELL LEAKS FILES — 4 DECEMBER 2026",
-    "l": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWmtIcVRoVHZCU0lpdXdIWGpFNHo3SWNIZmxQcm4ybmJJaktvYjB0YWJLSFc4WHRULUtXRUlhLTZCY2RJQjVFTTdKYVl2UFEtNF9Pdk1oYS1xQ3BadmVQUUhnYVVVdm9rZk9INENjQ2JwYlAyWWxkZUlkWkhMV1JMWjZqckZHdm8?oc=5",
-    "d": "04 Dec",
+    "t": "Shell’s ARC Deal Seen as Win for Mark Carney’s Pro-Oil Pivot",
+    "l": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSWR2UUUyM1BNNmdwdDB1T1VicDRyVkhTdEFtRVNtbUpicW9JRU5iZW9OQ3pCR0YxZE14M2dqWUJPM2wycEFWY291UFdXNG9qZkdXSkNGbUJtbnZROExraFlOYlY3TWZkeUtJVjdNWEdEVEM1dGZ2T3JVQjFXMWFLREhQOWhyeW1FR2dXcE44aVlvZDA?oc=5",
+    "d": "05 Dec",
     "nl": false,
     "s": ""
    }
   ],
-  "when": "05 Dec 2026, 19:01 UTC",
+  "when": "05 Dec 2026, 21:01 UTC",
   "stale": false,
   "usdeur": 1.0829543,
   "nokeur": 10.739,
@@ -5755,28 +5725,14 @@
   "state": "CLOSED",
   "news": [
    {
-    "t": "‘Belang Sofina in TikTok-moeder ByteDance is 600 miljoen euro waard’",
-    "l": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSjdCTUZBaFRLSjlid05wZnVBZ1dVbU1OSWVKS0FkZzlxT3FBdDdKajhIbW9vOFlIX0VfekFZYUZlcnBIaFR6eXdWeVFHMzBFNDg5OU44M085aXFrT1ZuWFJiMmVzVUV1ZkVjVWtHMXo1SkY2QkhPcW91LWozMWMtRHZpdGs4bnZhbTYxdTJaV1hYbEJRZVdROTFtakZsTFZIZFNaUW1UeDlfbVBnY3hUY1pNdDFGU25jZlJpcXhYVzk?oc=5",
-    "d": "13 Nov",
-    "nl": true,
-    "s": "De Tijd"
-   },
-   {
     "t": "Sofina emerges as likely frontrunner to pick up minority stake in ice cream maker Hocco",
     "l": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNktFTlZNalBvTE5iQUthQjRiei1FdVFzNlNqaEU5WlRSVElNQkdWTlg4VV9uOThoR2RqdVROaFktN0JQX1RaWHdPV09lSDgwSnRGSmJtV25oMzdMUzR0RGgwN3VkNlEtTDIwMnk4c25Uc25LcVNXUHowYXZEVGl3bDA1STFUTkEwY1UyNU41N1l1S3VFM21ITEV6V2VIUjk0VkdMbGFIM0lySVpjSjFZay11MHUtczlHRWxPZGZZaF8zaW15dnlrUkFzODBNeERXZWJvdzZYQ1o3R19sd09MWNIB5gFBVV95cUxQeFM3SGpxZ1RKR0F6Z2ZNSTBrNmZ0dnBxMUJHX012QkNOUl8yczY3UlU0b0J5Qy1PdEdOYlFuU3JmN0FQVW9DZHJnMGRRSUI3ckZaWUc5UFdKX0JZRWlyaFpjSGl3Q3VSaEZYQzdKdEpuZTU5UFZNclJJWVdCMFJGSC1yVXFNNkk2QXV3YWxINGNMMDNhX1Nlbm9EOVRYaUtPX2FqZ0lFb3dPZ2RtV3JjTGxEM3B4NjdINkowaG11aUxpdmtBT3NwdVlHNXFNVHREenZkc2g5N05Da3dSV2JIajdaeGNZUQ?oc=5",
     "d": "01 Dec",
     "nl": false,
     "s": ""
-   },
-   {
-    "t": "Sofina, Investcorp, ChrysCap in final race for Hocco Ice Cream",
-    "l": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZHNfRDNqY0d0ekZVbzM0Njh4bW9tRXpWQkhSN2JudXJEZkhVbFR6SUI1a0h4cWxiaFc1SURnbHBoLTFmcExQUE1NSGNFdFFiSU5jV1ktVGJWamlubkpya3dDajZTcGNXUXZ2VElUQ3ZCaVBkNGRRZzhhdW1SSWZidVQtQ1c1M0cwZE1MaG03bDBkN1hBMVlScUJwSlQwM1pYc2lnYnBTVWJ3Z0x3UnVSbjVtUll5SGhLVlZ3S0dBbjMwUXdNWER5ZDdsWHVVSDFiWUN0UWVDNFNaS1lOZVBXSTV2bVktZk1ZQ2ZEWEd3ZVlRaERrUGxpQnN30gH_AUFVX3lxTE03RHhfNXZZLVdzcFBaUXZwVTlzYUVadlh5aDZfNWxZYTJNTVhqdEZta05sVXJneDA2eWkxbEI3QW1UeFFpeW1neS0yTDlJUkFLUnRKNVVOczBEOVJIUFFFYldieU91ZGJHMmt4eG9pRVNsUk9uSmtPaFMxMk1SN19jYV9ZVXdOZlNYOHhCR0VTZmFBSWE1bmZZUjZfZUhyNVRqSlJXbjkycWc3cXNWUDdvX0RaMnVBMk1MTXBjY0xCT2w5bV9LT0lyekRZT2hQbEVEektTMm1kYU1IeTZSbTdzcGlsRTNSV3JJM1luVnJybm5NdmRTRnNzT0RHSzN5Yw?oc=5",
-    "d": "20 Nov",
-    "nl": false,
-    "s": ""
    }
   ],
-  "when": "05 Dec 2026, 19:01 UTC",
+  "when": "05 Dec 2026, 21:01 UTC",
   "stale": false,
   "usdeur": 1.0829543,
   "nokeur": 10.739,
@@ -6066,7 +6022,7 @@
     "s": ""
    }
   ],
-  "when": "05 Dec 2026, 19:01 UTC",
+  "when": "05 Dec 2026, 21:01 UTC",
   "stale": false,
   "usdeur": 1.0829543,
   "nokeur": 10.739,
@@ -6340,21 +6296,21 @@
     "s": ""
    },
    {
-    "t": "Xiaomi Smart Band 11 review: The cheap fitness tracker to buy if you don't need a smartwatch's bells and whistles",
-    "l": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNTUhvZXFXcmtaN2R4WlFlMS1TcmdkS0JUMVR0NHUzdXgxbXRDUnB1bnAtVldPVzIyb05GRDd6aUhvMVh2Nm95MW5GeklWVlZKWHVLOVMyLVRxcF9ldlZvM1lzMlBQaGt1cV9OUWxRN0NWRC1ma0lRanhqazY5WDlpQ1V3djVZajRUczZjdjBROUJ0RFprVlVDUFZoOXppcVVnSk1UX0dydDUwS25lX0dyR3BzWlkxMjBrdUl1a0RPYVZXZ1ZJWjB5NmNEUjE3TU90T0lNN1JzTEpDc2luZVVOQ0syUUxpME5CN2l6a29MQ2lSRmdHbjdzVDN1cDE?oc=5",
-    "d": "04 Dec",
-    "nl": false,
-    "s": ""
-   },
-   {
     "t": "I tested the Samsung Galaxy S26 Ultra vs Xiaomi 18 Pro Max in an 11-round camera shootout — here's the winner",
     "l": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOYjJfeFpWZWIza2tEYlIzR0xxTk9PZF9wMWRUVWRhSGxpd0pkQklmOV8yU2RRbXVBUmFBbDdwbXBSNnRxb3NSQ1VTalR3eWVKUkREaXY2NlBlZUxldWNPZjF4WmVmWDdMR18xMk0zNlJlWWNkdldZN253cXh0UDF0UlBpZkJZSjdwYTNpMksxcjhQNkYzTG55T1J0RFZfYWR3RkwzZjN2bmxYbHFCRjZMckdaVmZZOEI3Qm5RMW9IeWlFS3dvQkxXYXN0UW45Y2VKbEhTUW1xcDZEdWdGaUh2TEFOeXo0Q1pYU3c?oc=5",
     "d": "05 Dec",
     "nl": false,
     "s": ""
+   },
+   {
+    "t": "Xiaomi Smart Band 11 review: The cheap fitness tracker to buy if you don't need a smartwatch's bells and whistles",
+    "l": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNTUhvZXFXcmtaN2R4WlFlMS1TcmdkS0JUMVR0NHUzdXgxbXRDUnB1bnAtVldPVzIyb05GRDd6aUhvMVh2Nm95MW5GeklWVlZKWHVLOVMyLVRxcF9ldlZvM1lzMlBQaGt1cV9OUWxRN0NWRC1ma0lRanhqazY5WDlpQ1V3djVZajRUczZjdjBROUJ0RFprVlVDUFZoOXppcVVnSk1UX0dydDUwS25lX0dyR3BzWlkxMjBrdUl1a0RPYVZXZ1ZJWjB5NmNEUjE3TU90T0lNN1JzTEpDc2luZVVOQ0syUUxpME5CN2l6a29MQ2lSRmdHbjdzVDN1cDE?oc=5",
+    "d": "04 Dec",
+    "nl": false,
+    "s": ""
    }
   ],
-  "when": "05 Dec 2026, 19:01 UTC",
+  "when": "05 Dec 2026, 21:01 UTC",
   "stale": false,
   "usdeur": 1.0829543,
   "nokeur": 10.739,
@@ -6651,7 +6607,7 @@
     "s": ""
    }
   ],
-  "when": "05 Dec 2026, 19:01 UTC",
+  "when": "05 Dec 2026, 21:01 UTC",
   "stale": false,
   "usdeur": 1.0829543,
   "nokeur": 10.739,
@@ -7720,7 +7676,7 @@
    ]
   ],
   "cur": 221.01078408037367,
-  "when": "05 Dec 2026, 19:01 UTC",
+  "when": "05 Dec 2026, 21:01 UTC",
   "stale": false
  }
 }
