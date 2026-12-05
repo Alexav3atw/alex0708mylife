@@ -280,16 +280,9 @@
     "d": "20 Nov",
     "nl": true,
     "s": "De Belegger"
-   },
-   {
-    "t": "Aedifica S.A. Financials | AED",
-    "l": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQR0tfc2JtelVjY2hxQjl5eklzZjRVVm01SE00di1rbkFRbTdwenZKanBweG5yODY3RXR3Q1lkY1dWWE9QTjZQZE80c0lHTnBYQ21hdC14eVJjbTV4T2tseGVwWEw4S2JTaUc5SVQ4b3hNejI3bHFYRHVvXzQ3OGlYa0N2eFQ1MEQ0Z0tR?oc=5",
-    "d": "05 Dec",
-    "nl": false,
-    "s": ""
    }
   ],
-  "when": "05 Dec 2026, 16:07 UTC",
+  "when": "05 Dec 2026, 19:01 UTC",
   "stale": false,
   "usdeur": 1.0829543,
   "nokeur": 10.739,
@@ -558,30 +551,8 @@
   ],
   "qtime": 1796398065,
   "state": "CLOSED",
-  "news": [
-   {
-    "t": "Aker ASA: Mandatory Notification of Trade",
-    "l": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMXJzbUtodkdnR2lfMzBSeG5NcU01UUVfc3JPeFAyT3BnTWxvZ1MweUhiRTZ4TWEtWEhfaUZXV3lxZWwteWw0V0tkT3dMOGVkSW9hdE1tcUVFTjJTU3JYR0J3VDl0a3N5TkpxS2RLQXVnOVFqeXdzMnpOLVkyaHNiOTBDTFVFamNPMDZuaC1Tem9NOTd3RW1HNlVlZmZRUDFUcHJJWXpPZEhFUQ?oc=5",
-    "d": "01 Dec",
-    "nl": false,
-    "s": ""
-   },
-   {
-    "t": "Aker Asa Stock Price Forecast. Should You Buy AKER.OL?",
-    "l": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE53XzZUNWgzQVBHbVFNdU5fM2YzdGw4eVFKdGM4ZWZaTmdQdmplcDRMQncxb1FNRG4zejhiSG42X3paeHpVNG1uTjNFbWo?oc=5",
-    "d": "27 Nov",
-    "nl": false,
-    "s": ""
-   },
-   {
-    "t": "Theater Review - Cape Rep’s ‘The Hundred Aker Wood:’ A Winnie-the-Pooh Musical As Sweet As Honey",
-    "l": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOLTdiMnh2WDVxNzl1b3AwLUJtaFR5R3ZqaE45Rm9VTE5YeWJKbHJWb0ppcDF4T1ZCN0l4c3lOaXhvRUtSM3RLYVZmSWY3QUQxb01XYWxBUVUwLXVMWlFnZGtpUlQxOUUwUzQwZ1EwcmxBT2VPUFFMRkM5Tldic1JUVG5RQzhtQm1rUWprcVFLS0lvRFItUUw0Ymp0VGJnamZDMGY4bzFsM1hEaG1aM3JtRzNsMk5hOXZveGJBR3J3aUdHeVhTbU9xX3JDY3YtM1dWbGp6NzFCVE0wTTQ?oc=5",
-    "d": "17 Nov",
-    "nl": false,
-    "s": ""
-   }
-  ],
-  "when": "05 Dec 2026, 16:07 UTC",
+  "news": [],
+  "when": "05 Dec 2026, 19:01 UTC",
   "stale": false,
   "usdeur": 1.0829543,
   "nokeur": 10.739,
@@ -852,13 +823,6 @@
   "state": "CLOSED",
   "news": [
    {
-    "t": "'Nvidia polst topman Arm als opvolger voor Huang'",
-    "l": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUzVuenFaWWpkSi1TMFM4bHhGTkRGaEJZMXkxLXd6bE5zcGttY2tWSksyREVzTXRDMnpJWE9CcEtjWjhLaEI4RU0zclRPbUhtQTJIMFozQTFJWURtcmNUOGJ1ckd3UEs4MVZBVFVDci1xaVdDV3U4MGZmSTdrVzlWaHo2bzN0UVlGeVpORlozM25MSk5VTkdzeng4VElZZw?oc=5",
-    "d": "13 Nov",
-    "nl": true,
-    "s": "De Tijd"
-   },
-   {
     "t": "Far From Arm’s Length: How SoftBank Props Up Wall Street Darling Arm to Fund Its AI Empire",
     "l": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1lYUFlajhsLUhEeDJqSW9kd1Y0WEI5SVBJclJZcE95OEdMaWxTNk5WREVIRDFQamJoSWtZWTV3NlliTmhiS1FhVlNjdTI2X0k?oc=5",
     "d": "03 Dec",
@@ -866,14 +830,21 @@
     "s": ""
    },
    {
-    "t": "Arm Holdings drops 11% as chip stocks come under pressure (ARM:NASDAQ)",
-    "l": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNXVVaUM1Y29tV3ZmZXU3XzdKRkZ1VzlmSFJ4Ti1tQURadm4wU3cwamlld0Z3YXp4WVN0aEtUV3BKdFo1ckVsSzdpUVhxMHQ3SDFMTm95YUxVWjlEYUdFRkpwMUN3d2pzdF9xaG5hZGV4Q3RSYlFrdksxbHZnd0JuTWNBT3lSTzZtT2lXejJUOEFJaFY2bzdOY253?oc=5",
+    "t": "Why Arm Holdings Stock Was Falling Today",
+    "l": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPb2FHZC1PTnk2Qjd4MkNIRDFBYlktOFEzUXZCbmtlbWJfUUQ4aHdyRTdfb0FBbmczTlJaaGpmQk1WYVhLX01DQ0lseG5rZmoxNnMzOWtNRDRrSVVHN0R2TXltMXZRNEtKTVk1dVF6amwzUHY0RU5WcDlralVlWmdCRWhmcE5tQkJidHNF?oc=5",
     "d": "04 Dec",
+    "nl": false,
+    "s": ""
+   },
+   {
+    "t": "Hunterbrook and Bear Cave allege SoftBank props up Arm amid AI debt strain",
+    "l": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNmpVbjNWcmt4N052bkdTa3ZjWm0yU3d1UzlnaHpDZ1ZBX1FSb2xkVEVJYUU4QkFEQUxyTGJxa2gzTFVpWkFlLVlzUDJ1NGlPRnlzWUxDWmp1cFR1NjhYSXNpbjBiTHBhSUx0bDlDSVQ3R3VSQnBvRU1IaFo4U3A3Uy1jRDBiUklRRGxlZmtwS0JMb1pxSFQ4STdRMUdwRWd5YjRvcWl0LVdBWFNaLUJyUkMxUU9YTU1iMUJsNWNGS3VtWDN0b01Oay1GYw?oc=5",
+    "d": "03 Dec",
     "nl": false,
     "s": ""
    }
   ],
-  "when": "05 Dec 2026, 16:07 UTC",
+  "when": "05 Dec 2026, 19:01 UTC",
   "stale": false,
   "usdeur": 1.0829543,
   "nokeur": 10.739,
@@ -1156,7 +1127,7 @@
     "s": ""
    }
   ],
-  "when": "05 Dec 2026, 16:07 UTC",
+  "when": "05 Dec 2026, 19:01 UTC",
   "stale": false,
   "usdeur": 1.0829543,
   "nokeur": 10.739,
@@ -1453,7 +1424,7 @@
     "s": ""
    }
   ],
-  "when": "05 Dec 2026, 16:07 UTC",
+  "when": "05 Dec 2026, 19:01 UTC",
   "stale": false,
   "usdeur": 1.0829543,
   "nokeur": 10.739,
@@ -1724,18 +1695,11 @@
   "state": "CLOSED",
   "news": [
    {
-    "t": "Aandeel Berkshire Hathaway quasi stabiel na overlijden Buffett",
-    "l": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbEFsZ0hhaU94WS1aNHd4VnNtRmN1Z0t1QzdHbmoyR1lxX1hCLXIwNEx2b0NKaVhaY3g3dTVoOExsc3NOOU9SZmlGWERaU20zeDlidkdYQ2RQYjJPSVdycnl5cUtrdGFFNnFULU9wWFJNclpiZkNxRk1SeFlJZ2ctVjlDcEZvS0hub044djE2NVRWZXl2Ukp2R2JHaEJzLTgzY3c1NGpyV3l6anA1d3NEUHJYdWREaGtaMUI0dg?oc=5",
-    "d": "03 Dec",
+    "t": "Minder winst voor Berkshire Hathaway",
+    "l": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdG5XemhCVkh0emNQbkJ4X3RzSERaa2tyalR6bnpndWRpVldxeXJneUVTbnduc1N2dl9NcjFkTWpKcWRhMVdsR2E3SHRQakRWd3NyRFNZak9pcTE3NHVSanBoV0gzMExnYm9tWXM0aDVLeDQtbHZUdi16dXNNamdqNEVvbFhTaEFOdkg3aWhBcnJtQQ?oc=5",
+    "d": "07 Nov",
     "nl": true,
-    "s": "De Tijd"
-   },
-   {
-    "t": "Aandeel Berkshire Hathaway opent licht lager",
-    "l": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWmRKVEhDM2Jkd2FpRl9DSURIMXdCSHJHbmd2Z2NRazJmVy13MHRrSmM0UVpkdkxrNjFxTExBUlhGTTJwbjUtRW1NTHA4UTk0UjBmRDlURFJEOExKYlVuWnFNMmxWUHRIMmRWeEh2a2FGT3JIVnBPcTU2NWIxcUtZaVBYWW9oMk9xYUVqUFJZYktuMWQ3Z2NCQkFuTHdHX2YwRHN0UA?oc=5",
-    "d": "03 Dec",
-    "nl": true,
-    "s": "De Tijd"
+    "s": "De AandeelHouder"
    },
    {
     "t": "Exclusive | Buffett Kept Activists at Bay. Now Berkshire’s Board Is Bracing for New Threats.",
@@ -1743,9 +1707,16 @@
     "d": "04 Dec",
     "nl": false,
     "s": ""
+   },
+   {
+    "t": "Warren Buffett: Berkshire Hathaway chairman once gifted family $10,000 each in cash",
+    "l": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZUVidjJnSVRDNkJYb0d0NFA5MHppZ3RRWmxKVWNnZ19DcnhpM0pNS0VnVnN5SnRaYk9XU0NxTWYwUnZaaUE5dW5NWHRIR0xQQkdMVVNCMnhJYzVlVjl2aDlJQVpndlMzSWhCMWtLa0RfbDBYb0NHaW5lTEhkamJyY0plZUs?oc=5",
+    "d": "05 Dec",
+    "nl": false,
+    "s": ""
    }
   ],
-  "when": "05 Dec 2026, 16:07 UTC",
+  "when": "05 Dec 2026, 19:01 UTC",
   "stale": false,
   "usdeur": 1.0829543,
   "nokeur": 10.739,
@@ -2012,13 +1983,6 @@
   "state": "CLOSED",
   "news": [
    {
-    "t": "Land Rover laat Europees hoofdkantoor BYD doorzoeken in strijd tegen Defender-kloon",
-    "l": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSnFkbWhZLTBmLUNuYlZ2cUpPelBlT3FVeTJZLVkxLWF0V2JILWF1eXUwUUlfNTFfWEpyMFVBQ1pnRWRGakpjbTFmNkJIZVNSTjFqRlA3R1RZOXRHY2g3LUhfUjRhNFk0YW1xMzZZN1g1bXZPY3J6UzVjSzZDNFk3RTNNaTE2Q3NtdjVqdUlVM3YzdjczWkJ5R3hBV0lHdGlUQ1RLNGpoTGxCMkxrRVdUUXJjMXNlMVFCU3BuU0FNbF9rZjJoSzEzb2NWZWhUUQ?oc=5",
-    "d": "09 Nov",
-    "nl": true,
-    "s": "De Tijd"
-   },
-   {
     "t": "Chinese EV Maker BYD to Begin Production at Hungarian Plant Next Year",
     "l": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNkEzb0ZCcjhuUm5jQXoxMVQzM2JtU0dXbXBpQnpLajJwQ0FraDNUeEpYYzF6bnZHc2MxcjFHSXNjRWxTXzJSWlN2eE5HRzBORm5TcVAxM0wtSW9ST3FQRVIwMXhobHNEN25oRUZFdkZQY3FVWEVaOHZ3NTBrQmI1eUIzMGZVaEhDdTJoc3BIMVo5dldCVmlHZ3dxdDQ1bU5zUnFwT2xkQlU4S3ZUNXZGakp6bw?oc=5",
     "d": "03 Dec",
@@ -2031,9 +1995,16 @@
     "d": "03 Dec",
     "nl": false,
     "s": ""
+   },
+   {
+    "t": "BYD CEO Meets Prime Minister Magyar After EV Backlash in Hungary",
+    "l": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYnAzUUdEbk80QTIyRUhENTE3TGwtdjU4ZGtBZnIybW9uMmVWYUliQnhjNThEdHJCS1RJMUN2YmM3NDJkME0tcU96YnNsSTBCbi1SejFpbkw5SFlza0h6VDhTZV90WmhaekkxLWFWNzRqU0Z5cGRGZ2tGWWwtUW8zZDZVaEludVE3dHFJT01tdkcxMVdITEhvdDhENWtzUzhERjFGTlcwWW9OcTcydDF6bWpYYlRyZw?oc=5",
+    "d": "03 Dec",
+    "nl": false,
+    "s": ""
    }
   ],
-  "when": "05 Dec 2026, 16:07 UTC",
+  "when": "05 Dec 2026, 19:01 UTC",
   "stale": false,
   "usdeur": 1.0829543,
   "nokeur": 10.739,
@@ -2325,7 +2296,7 @@
     "s": ""
    }
   ],
-  "when": "05 Dec 2026, 16:07 UTC",
+  "when": "05 Dec 2026, 19:01 UTC",
   "stale": false,
   "usdeur": 1.0829543,
   "nokeur": 10.739,
@@ -2600,7 +2571,7 @@
   "qtime": 1796402112,
   "state": "CLOSED",
   "news": [],
-  "when": "05 Dec 2026, 16:07 UTC",
+  "when": "05 Dec 2026, 19:01 UTC",
   "stale": false,
   "usdeur": 1.0829543,
   "nokeur": 10.739,
@@ -2892,7 +2863,7 @@
     "s": ""
    }
   ],
-  "when": "05 Dec 2026, 16:07 UTC",
+  "when": "05 Dec 2026, 19:01 UTC",
   "stale": false,
   "usdeur": 1.0829543,
   "nokeur": 10.739,
@@ -3166,7 +3137,7 @@
   "qtime": 1796401171,
   "state": "CLOSED",
   "news": [],
-  "when": "05 Dec 2026, 16:07 UTC",
+  "when": "05 Dec 2026, 19:01 UTC",
   "stale": false,
   "usdeur": 1.0829543,
   "nokeur": 10.739,
@@ -3449,21 +3420,21 @@
     "s": ""
    },
    {
+    "t": "9TG.DE interactive stock chart | Gaztransport Technigaz A stock",
+    "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9jWUJSS3duV3V6ZGhKeGhkemJpZWRlSzhVVGwzRWRHNm1NSVpVYUVzWHNqOWV0N3p0ZzFYOUMwTGhaQV9ZZ1JJdDNQM09STmRNbWdN?oc=5",
+    "d": "04 Dec",
+    "nl": false,
+    "s": ""
+   },
+   {
     "t": "Gaztransport & Technigaz (ENXTPA:GTT) Stock Forecast & Analyst Predictions",
     "l": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbjJyc28xcEptSUtNWnA1Z2VqdjVjNU5YVGo0U3B2RlpaSmJ4ZnkwdHdEQmgzNjh1YjBUYmRGbHlYNjFrMHp1V3lUMW9qWTVCd0dXQUptb3BNaklzak1zZDVsTTZRSlVkSUI2clRhbkR0Z2cwenA1dlMwUVpCZzhlSnI4c0NBSnJnYWg4?oc=5",
     "d": "10 Nov",
     "nl": false,
     "s": ""
-   },
-   {
-    "t": "9TG.DE interactive stock chart | Gaztransport Technigaz A stock - Yahoo Finance",
-    "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8tQm9HSWZGS2JocFdjTTVsUHYwWjdfVEgtcVVlcWppeHJVQzFiMy14WkViT3IycE1rbV9iMkFSX0dwT0RKSFEzcUYtVm9QdUJ6c3RIVw?oc=5",
-    "d": "01 Dec",
-    "nl": false,
-    "s": ""
    }
   ],
-  "when": "05 Dec 2026, 16:07 UTC",
+  "when": "05 Dec 2026, 19:01 UTC",
   "stale": false,
   "usdeur": 1.0829543,
   "nokeur": 10.739,
@@ -3739,28 +3710,28 @@
   "state": "CLOSED",
   "news": [
    {
-    "t": "Beursgenoteerde belangen wegen op intrinsieke waarde GBL",
-    "l": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPalJTTFpjTk16cDhaeWVJTy1oNG9BWElEbUZyQ2plc1lkbGdib1d0X1JLZE1ZUldoamhVZ3RLZVduXzA1OWlBVlM0T19qUW9KbnU3NU1vQ19MX3h4eGFBZEpfd3Z6Y1oyeVBMRjI2U0JzYzBSOW9mZHRDbXRxQTBjTVV3a2RmZFpIUFdGMGQyQm1WVkhSVzZieTBOTmdad1N6ZWZtQ0hTTnl3SlZQbm1aUVREMC1kcE5oNjNNSWFjYw?oc=5",
-    "d": "27 Nov",
-    "nl": true,
-    "s": "De Tijd"
+    "t": "CVC, GBL secure over 90% of Recordati, clear path to delisting",
+    "l": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ2JrU3RhakItem1NNlMwOWZtbjRWUG12bUZVQnpmSVNvYTVfdXBsZkRERWJQV3FtYTJqNlZEenRHRjB3ckwwS0Y5TFpMaU53TmlPZHRGVW8xOU5lV21zVHB6VHpCMzNhYXQ5SGctMTJsdkpMNGF4TzE5U1Jja3l2NmJqNWlzS2RkXzdVbzBKLUZmRXdCLXhJWUk4S1ZUWDNuZkJQRHBRLVJxMUw1b2c?oc=5",
+    "d": "09 Nov",
+    "nl": false,
+    "s": ""
    },
    {
-    "t": "Holding GBL en CVC nemen het Italiaanse farmabedrijf Recordati over – we behouden ons advies",
-    "l": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSlRxQUVhVmU3a05tSVowZVdrX2hyVTA0TFpKUTRVMVRmck8yaUxwc3NsVFpualBHSkxobmdmMHhBYjNsNDZfR0E5X1BQMkgzb2xNWHUxV1pjWl83MmlaUllaVFgyWEQ1RXdIVXEzd1J3aVRwdHdhbjFGNU9XLWRzOTZnSzZtV0NMOG1YU3lMVUEzOXF5LTVjSWpGNng0ZG9IZzg0Y0YyVWlTSzJ3a1puUzdOMzJyal96VUdIWWFIa0tkRnR2T3VZNTAwbGJaQmRnOHFUQkJTT2dzVGo0MzM1UA?oc=5",
+    "t": "Kfar Saba woman indicted for smuggling 25 liters of GBL via Ben-Gurion Airport",
+    "l": "https://news.google.com/rss/articles/CBMickFVX3lxTFBDVjA3amF1UWFEdkpJUmxiWl9GdU1ZWDRYbzJUZlJxSHFiMmFwUXJ1d0VvRWIyNWlZUUN2RWRiYTFiU0xITFhqWjJaeXp4d3dZd3lLMWFrT1haNU51VW8xbV9LUl9WSDBVS2N6dWJsQ0xVdw?oc=5",
     "d": "25 Nov",
-    "nl": true,
-    "s": "De Belegger"
+    "nl": false,
+    "s": ""
    },
    {
-    "t": "Groupe Bruxelles Lambert (ENXTBR:GBLB) Stock May Trade At A Discount After A Recordati Deal",
-    "l": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbmIyUnBFVVpCYzBocWJqZk00OHgyenk4cXZoeUdjdnpUWk5oRWJwNW40LVlBVUNvUGpkQzZ5d09XZ2l0WHpoUV9jUEpoeVpZY1RQTS10cm05YTBWM1NJVERaVFlPbzJrem1LWjY1MThVelRpclI2OTNaZkZSVHR4MHp2NmtTbmRpMHlVMU1EQ3RXY1A3ZXN0MHZnWDhEMTFlMmdJ?oc=5",
-    "d": "27 Nov",
+    "t": "Adonis Arms game log — 2026-27 / GBL",
+    "l": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBDUm1oYzlWeFV6azRyZXp5azVBM3hwZ21ic29xZlZmSkRyamNjOHVhSkVSeWJhdVZyV0xoWjRHOHduU3ppUXMzcWZjMjBaQkp1SzE4ZDNQMlFwajNwRElTQUhOVjBtNGtSTWJKT0xhWDJ5bW9FbEIyQVktdGg?oc=5",
+    "d": "01 Dec",
     "nl": false,
     "s": ""
    }
   ],
-  "when": "05 Dec 2026, 16:07 UTC",
+  "when": "05 Dec 2026, 19:01 UTC",
   "stale": false,
   "usdeur": 1.0829543,
   "nokeur": 10.739,
@@ -4040,7 +4011,7 @@
     "s": ""
    }
   ],
-  "when": "05 Dec 2026, 16:07 UTC",
+  "when": "05 Dec 2026, 19:01 UTC",
   "stale": false,
   "usdeur": 1.0829543,
   "nokeur": 10.739,
@@ -4320,7 +4291,7 @@
     "s": ""
    }
   ],
-  "when": "05 Dec 2026, 16:07 UTC",
+  "when": "05 Dec 2026, 19:01 UTC",
   "stale": false,
   "usdeur": 1.0829543,
   "nokeur": 10.739,
@@ -4617,7 +4588,7 @@
     "s": ""
    }
   ],
-  "when": "05 Dec 2026, 16:07 UTC",
+  "when": "05 Dec 2026, 19:01 UTC",
   "stale": false,
   "usdeur": 1.0829543,
   "nokeur": 10.739,
@@ -4914,7 +4885,7 @@
     "s": ""
    }
   ],
-  "when": "05 Dec 2026, 16:07 UTC",
+  "when": "05 Dec 2026, 19:01 UTC",
   "stale": false,
   "usdeur": 1.0829543,
   "nokeur": 10.739,
@@ -5190,6 +5161,13 @@
   "state": "CLOSED",
   "news": [
    {
+    "t": "First Picnic PostNL & Jayco AlUla, now another WorldTour team is facing licensing issues for 2027",
+    "l": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNOXg0Y3QwbXQ4Q01SS2N6Y0tlNFBNWEJleFJBOVNjUU00ZjBJbHJnMGRBUVFUeTJ0SFY1OWdDUS1HU2RjTS1IQWhhbjFZREp0OFlMT1dvNnZsRjhYRS1PeUJKajk4UWlSQ1lfc1k4YVV0NWQ5UWFFVmdJUURtZ1hoRmxnazM4ZFBHLVJGZ0ZmWmc0LUZhdE5taXlvWjVJdWs3RDQtWWVDRVo5eW5PQVo5TmJscERVVDh5WXJ5S2ZVQUNIRFE0YnVOMnJCd25IVjg?oc=5",
+    "d": "05 Dec",
+    "nl": false,
+    "s": ""
+   },
+   {
     "t": "Picnic-PostNL is auctioning off its Lapierre race bikes in an online sale",
     "l": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeXBiOUJMTUhmNld0SlY5QlpVd2VISTVhWjJJQ0F1YV8tdHpsOGhwSlI5VU9QRkJCT1VOUHpBZFE2OVpUNnU4MHVqWVhBOV9pem5IOV9pQURVc3NZeTM5aUVvTWg5SEZLeXMwQmZYWXZPSm1KM1hmSTJMam40RDRoRHlLYnFoSnJkRmx0Q2FVR25VbzZ5VWFkTWx4dnp2ZU5rcmFB?oc=5",
     "d": "04 Dec",
@@ -5202,16 +5180,9 @@
     "d": "02 Dec",
     "nl": false,
     "s": ""
-   },
-   {
-    "t": "PostNL leaves fans out in the cold: ‘Track & trace still shows a delay’",
-    "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5GOHp5Q3VncEltOWtFLUFqdkhFVEQtUERlRDlCd3pHYVZVUXdOU0ZZc2t6a0daem5heUwzRk5Nd3hodlhtVW1jOTBUXzlYc0p1RHBV?oc=5",
-    "d": "02 Dec",
-    "nl": false,
-    "s": ""
    }
   ],
-  "when": "05 Dec 2026, 16:07 UTC",
+  "when": "05 Dec 2026, 19:01 UTC",
   "stale": false,
   "usdeur": 1.0829543,
   "nokeur": 10.739,
@@ -5508,7 +5479,7 @@
     "s": ""
    }
   ],
-  "when": "05 Dec 2026, 16:07 UTC",
+  "when": "05 Dec 2026, 19:01 UTC",
   "stale": false,
   "usdeur": 1.0829543,
   "nokeur": 10.739,
@@ -5796,9 +5767,16 @@
     "d": "01 Dec",
     "nl": false,
     "s": ""
+   },
+   {
+    "t": "Sofina, Investcorp, ChrysCap in final race for Hocco Ice Cream",
+    "l": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZHNfRDNqY0d0ekZVbzM0Njh4bW9tRXpWQkhSN2JudXJEZkhVbFR6SUI1a0h4cWxiaFc1SURnbHBoLTFmcExQUE1NSGNFdFFiSU5jV1ktVGJWamlubkpya3dDajZTcGNXUXZ2VElUQ3ZCaVBkNGRRZzhhdW1SSWZidVQtQ1c1M0cwZE1MaG03bDBkN1hBMVlScUJwSlQwM1pYc2lnYnBTVWJ3Z0x3UnVSbjVtUll5SGhLVlZ3S0dBbjMwUXdNWER5ZDdsWHVVSDFiWUN0UWVDNFNaS1lOZVBXSTV2bVktZk1ZQ2ZEWEd3ZVlRaERrUGxpQnN30gH_AUFVX3lxTE03RHhfNXZZLVdzcFBaUXZwVTlzYUVadlh5aDZfNWxZYTJNTVhqdEZta05sVXJneDA2eWkxbEI3QW1UeFFpeW1neS0yTDlJUkFLUnRKNVVOczBEOVJIUFFFYldieU91ZGJHMmt4eG9pRVNsUk9uSmtPaFMxMk1SN19jYV9ZVXdOZlNYOHhCR0VTZmFBSWE1bmZZUjZfZUhyNVRqSlJXbjkycWc3cXNWUDdvX0RaMnVBMk1MTXBjY0xCT2w5bV9LT0lyekRZT2hQbEVEektTMm1kYU1IeTZSbTdzcGlsRTNSV3JJM1luVnJybm5NdmRTRnNzT0RHSzN5Yw?oc=5",
+    "d": "20 Nov",
+    "nl": false,
+    "s": ""
    }
   ],
-  "when": "05 Dec 2026, 16:07 UTC",
+  "when": "05 Dec 2026, 19:01 UTC",
   "stale": false,
   "usdeur": 1.0829543,
   "nokeur": 10.739,
@@ -6088,7 +6066,7 @@
     "s": ""
    }
   ],
-  "when": "05 Dec 2026, 16:07 UTC",
+  "when": "05 Dec 2026, 19:01 UTC",
   "stale": false,
   "usdeur": 1.0829543,
   "nokeur": 10.739,
@@ -6362,21 +6340,21 @@
     "s": ""
    },
    {
-    "t": "First Pixel, now Motorola, Xiaomi, and Oppo phones also get a massive iPhone-like upgrade",
-    "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUDhyY3FQNmY3RjdKNG5MTFZZS21HWVZUNHBFUTNoWlgwZ2VQVHdqak1CMW1DMEE3dElvU3dDdS15amxDMG9SUGpuQUI1M002eE41OVBWYUlqcldDX19oSkFPV3NSTmxrSWp2RUtSVnFrVlNoUzBkNEtZNU8yMF9RdHR6aTNxWmR0bEczYkh4NWRfZTMyX0E0?oc=5",
-    "d": "03 Dec",
-    "nl": false,
-    "s": ""
-   },
-   {
     "t": "Xiaomi Smart Band 11 review: The cheap fitness tracker to buy if you don't need a smartwatch's bells and whistles",
     "l": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNTUhvZXFXcmtaN2R4WlFlMS1TcmdkS0JUMVR0NHUzdXgxbXRDUnB1bnAtVldPVzIyb05GRDd6aUhvMVh2Nm95MW5GeklWVlZKWHVLOVMyLVRxcF9ldlZvM1lzMlBQaGt1cV9OUWxRN0NWRC1ma0lRanhqazY5WDlpQ1V3djVZajRUczZjdjBROUJ0RFprVlVDUFZoOXppcVVnSk1UX0dydDUwS25lX0dyR3BzWlkxMjBrdUl1a0RPYVZXZ1ZJWjB5NmNEUjE3TU90T0lNN1JzTEpDc2luZVVOQ0syUUxpME5CN2l6a29MQ2lSRmdHbjdzVDN1cDE?oc=5",
     "d": "04 Dec",
     "nl": false,
     "s": ""
+   },
+   {
+    "t": "I tested the Samsung Galaxy S26 Ultra vs Xiaomi 18 Pro Max in an 11-round camera shootout — here's the winner",
+    "l": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOYjJfeFpWZWIza2tEYlIzR0xxTk9PZF9wMWRUVWRhSGxpd0pkQklmOV8yU2RRbXVBUmFBbDdwbXBSNnRxb3NSQ1VTalR3eWVKUkREaXY2NlBlZUxldWNPZjF4WmVmWDdMR18xMk0zNlJlWWNkdldZN253cXh0UDF0UlBpZkJZSjdwYTNpMksxcjhQNkYzTG55T1J0RFZfYWR3RkwzZjN2bmxYbHFCRjZMckdaVmZZOEI3Qm5RMW9IeWlFS3dvQkxXYXN0UW45Y2VKbEhTUW1xcDZEdWdGaUh2TEFOeXo0Q1pYU3c?oc=5",
+    "d": "05 Dec",
+    "nl": false,
+    "s": ""
    }
   ],
-  "when": "05 Dec 2026, 16:07 UTC",
+  "when": "05 Dec 2026, 19:01 UTC",
   "stale": false,
   "usdeur": 1.0829543,
   "nokeur": 10.739,
@@ -6652,16 +6630,16 @@
   "state": "CLOSED",
   "news": [
    {
-    "t": "'Kotmadam' Xior blijft worstelen met hoge schuldgraad",
-    "l": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNU94UHdMeVlIaEtrTVdJbkIweUFIUXpyb0xTa2kwcFZocWRxSnA5MkwwSGdNaFp4S3JBczdqeDVab1kzbmVsamlTcVUwRjI3ci1admpyc3hvZHpQa1J0R0RlT0g3R1pldGtSOHRXMDZPdi04YlBOcDZmUEQ0UHpUaTFsWFRpWEx2WTUtYWZaczk4cnFpeDJ5NXpTdkFmQkFxalE?oc=5",
-    "d": "04 Dec",
+    "t": "CEO Teunissen en oud-CFO splitsen belang in kotmadam Xior",
+    "l": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSHB3RFh2aUhoYjN4VnZtR2xEZkxNcTN5dEtKckRyVmdvb3UyVTdNZnhWbjI5U0t2Si1jRWo3MlVZc0Y4MTJGaVZkTFloYU1UU2NHekdyYUdwOFBlSWRlSnptV21GQ25DeV9aX3A3SGx0TEJ5OGZXdDFMMkVjMmpxeUZoY2ZIU3lGOU1wVjdpakg3bHpQRVhRd28zMk5od2xPQ0RjX0tDc2lsdw?oc=5",
+    "d": "05 Dec",
     "nl": true,
     "s": "De Tijd"
    },
    {
-    "t": "Vastgoedanalist vervangt grootaandeelhouder als CFO van kotmadam Xior",
-    "l": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOR3picHNLYnd3aHZ2eHQtTUozTm1mQ0JfX2RhSGxieFFpcEk3U2N4SW5keWtVS2xxc21Tc01PQXpEX3FQdkEzRkNubVZPcmdUbHRyTnAteE5CeDVBQjI5enB5eWZPWTF4SWxTUmlKaEtubGxDWTBIb3oxeFZ1RHVSMzhjRS1QZFRudEd2VDQzSHNnRnZyaTZKWnFvb2xtQlNnRVJhWHJGSFdBRFlUZ0UxTFhIaHJfRHJOVnc?oc=5",
-    "d": "03 Dec",
+    "t": "'Kotmadam' Xior blijft worstelen met hoge schuldgraad",
+    "l": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNU94UHdMeVlIaEtrTVdJbkIweUFIUXpyb0xTa2kwcFZocWRxSnA5MkwwSGdNaFp4S3JBczdqeDVab1kzbmVsamlTcVUwRjI3ci1admpyc3hvZHpQa1J0R0RlT0g3R1pldGtSOHRXMDZPdi04YlBOcDZmUEQ0UHpUaTFsWFRpWEx2WTUtYWZaczk4cnFpeDJ5NXpTdkFmQkFxalE?oc=5",
+    "d": "04 Dec",
     "nl": true,
     "s": "De Tijd"
    },
@@ -6673,7 +6651,7 @@
     "s": ""
    }
   ],
-  "when": "05 Dec 2026, 16:07 UTC",
+  "when": "05 Dec 2026, 19:01 UTC",
   "stale": false,
   "usdeur": 1.0829543,
   "nokeur": 10.739,
@@ -7742,7 +7720,7 @@
    ]
   ],
   "cur": 221.01078408037367,
-  "when": "05 Dec 2026, 16:08 UTC",
+  "when": "05 Dec 2026, 19:01 UTC",
   "stale": false
  }
 }
