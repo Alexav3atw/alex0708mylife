@@ -289,7 +289,7 @@
     "s": ""
    }
   ],
-  "when": "12 Dec 2026, 22:56 UTC",
+  "when": "13 Dec 2026, 07:01 UTC",
   "stale": false,
   "usdeur": 1.0790979,
   "nokeur": 10.7405,
@@ -574,14 +574,14 @@
     "s": ""
    },
    {
-    "t": "Aker Solutions signs brownfield services contract in Brunei",
-    "l": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNODl0bzd6T3ZvR2czdzRDVDEzVHVXdkZTZjFidWlzWG9RZFhoR2ZLSVEwS0FRdHdOZGx4eFJSOU5jQ3Zjb2tjUWFjWWFfdFBqN28wdFV0UVBlRDRQZXBhMkN2ZzBkTWhtUmV0azBMa2c5a3J0eG5xQU8wMHBYRTFmeUFEOHNXNjNZWF9JUDNDVW5VMlZHczJMMUY4dEcxeGRmWF9KU0xocnA?oc=5",
-    "d": "12 Dec",
+    "t": "Aker shares slide after Nscale pauses $45bn Anthropic data centre project",
+    "l": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdUhKbU4yRnk1aU9mNXpYaE1YMDE5UHlOQjM0MjNYdVhJYzdpeGUtV09XUXJpY1lxNUpobFhJUjFiRW5KSWYwcTVuNlhBaTZNdl9MX0RtczZiY3BIQmZ4b3ZGVkx1TC1fbjhBZ3JEMXJWMUw4TTVTblgxWHYtd3lNSEI5WFpya0F4NWU1QzdmN0xZbUhsUGhDaERRZw?oc=5",
+    "d": "10 Dec",
     "nl": false,
     "s": ""
    }
   ],
-  "when": "12 Dec 2026, 22:56 UTC",
+  "when": "13 Dec 2026, 07:01 UTC",
   "stale": false,
   "usdeur": 1.0790979,
   "nokeur": 10.7405,
@@ -852,13 +852,6 @@
   "state": "CLOSED",
   "news": [
    {
-    "t": "'Nvidia polst topman Arm als opvolger voor Huang'",
-    "l": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUzVuenFaWWpkSi1TMFM4bHhGTkRGaEJZMXkxLXd6bE5zcGttY2tWSksyREVzTXRDMnpJWE9CcEtjWjhLaEI4RU0zclRPbUhtQTJIMFozQTFJWURtcmNUOGJ1ckd3UEs4MVZBVFVDci1xaVdDV3U4MGZmSTdrVzlWaHo2bzN0UVlGeVpORlozM25MSk5VTkdzeng4VElZZw?oc=5",
-    "d": "13 Nov",
-    "nl": true,
-    "s": "De Tijd"
-   },
-   {
     "t": "What Arm Holdings Short Seller Report Means For Shareholders",
     "l": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeDVVQmJFUGN1R0J5cEd0VThZdy04U25vNVM4S0lDbHZxNkhRdDhzZGx3Nk0yQmVZODVSak1iNmIyQVRFcjRUZ2V4UEVjQzlmTjhTOXJwelhvNlhSVXNVamRoTXVDWnZwdHoyaVpuQVc5NnBKZTZkX1VzTGpjbHJVdUNnUTI3bmhJYUtVd2F5aWtLSUJnZWJrNVZNWktMdw?oc=5",
     "d": "07 Dec",
@@ -871,9 +864,16 @@
     "d": "10 Dec",
     "nl": false,
     "s": ""
+   },
+   {
+    "t": "Arm Holdings Gets Hit by a Short Seller. Here's What I'm Doing With My Arm Stock",
+    "l": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRVljeGQ2cHd6S1F2c3ZWSWtSMXRLSjdzZ2k4VTkwZGwya0ZrTVAxME1HZXFwSThqT1MyOHhkQnlaT1dSTFB0ZmJyemlQRmhiazJ1TDhIMUtwOW96NFVPY2g0TE1qXzFHdlFSb3lNdWJKZ3p4YnhVMVBRcjJBZkR3UkVoSTFOU3R2T1RwZ0d3VWNiS3Q4bDVtUnQxTEkzcjd3?oc=5",
+    "d": "06 Dec",
+    "nl": false,
+    "s": ""
    }
   ],
-  "when": "12 Dec 2026, 22:56 UTC",
+  "when": "13 Dec 2026, 07:01 UTC",
   "stale": false,
   "usdeur": 1.0790979,
   "nokeur": 10.7405,
@@ -1156,7 +1156,7 @@
     "s": ""
    }
   ],
-  "when": "12 Dec 2026, 22:56 UTC",
+  "when": "13 Dec 2026, 07:01 UTC",
   "stale": false,
   "usdeur": 1.0790979,
   "nokeur": 10.7405,
@@ -1430,30 +1430,8 @@
   ],
   "qtime": 1797006914,
   "state": "CLOSED",
-  "news": [
-   {
-    "t": "No one should have to face life alone: Bpost supports projects that bring people together",
-    "l": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYW5TeXdRZUljZ3hNaF9RRGxXSHlQSXk3dnp2V2NWVnJYdndva1dmYlFSc1pXeDhwY0wzWGc5VWZhdjhHcTlrT0FhWHJPamg4Yml0V2J3bFJFZjJqV1dBUF80S251UEhURWVfcTM4SjRMaUJvbHNDSmo0QW5IdGN1YkpIelZ1VXNvd25nYU9DaDVuR1VtVk5uRkhJVkVadWF2alEyc2NaazhOUENuWllTZzlB?oc=5",
-    "d": "09 Dec",
-    "nl": false,
-    "s": ""
-   },
-   {
-    "t": "Bpost Customer Service: Digitalization is Key for Improved CX",
-    "l": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcnBZS2NWaW9GcTFKQjBHMWphM1NwQ0JTVWlkczVaZXlDUjROTk03RC13OUJmc1hwWjBHZTFQSk0ycnFWMlhtSHlqVzRsNy1Nb1gzLXNVQkhmb3RLMkxLY1pFTjRBSnZpazZDMGFWWjQ0OFhfbUJ0bkk5SEotdGt4UFZCTlljU3VvMTF5aE9JNFBFbjJOc1pPdnNXZUNXMmFRY1otWlZR?oc=5",
-    "d": "30 Nov",
-    "nl": false,
-    "s": ""
-   },
-   {
-    "t": "BPOST (BPOST.BR) H2 FY2025 earnings call transcript",
-    "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcnM4aGM5U1FJNk5xREp1VHRrV3pCYTNpR0hsQnNqSFVDOVJRQzhOcy1sRzdKXzB4ZEE1LWJCckN3RTJyd2FBcC1YbnFsOGhabnZKSnRYVjhscjRXaVQ1TUc1THVwWXVITzNBVVp3SXBTeEFZQ0hyd2VvNExKM2tyU29kWExhMk51cl9SbFdURnRmYzZXaW9j?oc=5",
-    "d": "07 Dec",
-    "nl": false,
-    "s": ""
-   }
-  ],
-  "when": "12 Dec 2026, 22:56 UTC",
+  "news": [],
+  "when": "13 Dec 2026, 07:01 UTC",
   "stale": false,
   "usdeur": 1.0790979,
   "nokeur": 10.7405,
@@ -1724,16 +1702,16 @@
   "state": "CLOSED",
   "news": [
    {
-    "t": "Op zoek naar de Europese Berkshire Hathaway: 5 kandidaat-holdings doorgelicht",
-    "l": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZjZsdmVheDRObzFPZWpITC1nZUFUZWc1elk3Z3ZmYXdteThTM1Izd3N1S25rek4xQ1Jxc1dsaUF0ay15RGNhUkY4T3F0U0VxNXIyTjQ0U2o5NVJFQkY4VVh4aGFRaktLSnBvaUx5VkFPQkxoUzdydGE4RHlZSzdwdFBGVmdnWHdFNjhBeVdkSmFOXzE3SjMzdHp6ZV9ZbjMyZHZQdzVrZWd1T3ozQkEyY3VvODVYa25qUzEyU3NNa3llcHNVYjFSTmoxZUljbmFUVmZr?oc=5",
-    "d": "07 Dec",
-    "nl": true,
-    "s": "De Belegger"
-   },
-   {
     "t": "Aandeel Berkshire Hathaway quasi stabiel na overlijden Buffett",
     "l": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbEFsZ0hhaU94WS1aNHd4VnNtRmN1Z0t1QzdHbmoyR1lxX1hCLXIwNEx2b0NKaVhaY3g3dTVoOExsc3NOOU9SZmlGWERaU20zeDlidkdYQ2RQYjJPSVdycnl5cUtrdGFFNnFULU9wWFJNclpiZkNxRk1SeFlJZ2ctVjlDcEZvS0hub044djE2NVRWZXl2Ukp2R2JHaEJzLTgzY3c1NGpyV3l6anA1d3NEUHJYdWREaGtaMUI0dg?oc=5",
     "d": "03 Dec",
+    "nl": true,
+    "s": "De Tijd"
+   },
+   {
+    "t": "Aandeel Berkshire Hathaway onder druk in voorbeurshandel",
+    "l": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWFRPSENGY2ViVFQ3dXRPSFJoZmUwUWNQUUpLOTdKNHoyV0ZoRncwcTdtbW5TdUpqSTNrdFF3dWZEVGhVNnVkUURMcVBVaWNsVEdNQi0zRElqdXdud0F0REcyOTltbnZiUUxPczVMSjZGSENyNjRCeXJjdXJpWXU1YnhhcnJvVzN4WVlsTXg2NGRjQnFONjljaDBHNlczRVRMcEFHR1hNaE9MOFlTejZCaHczSjk?oc=5",
+    "d": "02 Dec",
     "nl": true,
     "s": "De Tijd"
    },
@@ -1745,7 +1723,7 @@
     "s": ""
    }
   ],
-  "when": "12 Dec 2026, 22:56 UTC",
+  "when": "13 Dec 2026, 07:01 UTC",
   "stale": false,
   "usdeur": 1.0790979,
   "nokeur": 10.7405,
@@ -2012,11 +1990,11 @@
   "state": "CLOSED",
   "news": [
    {
-    "t": "Verkoop van goedkope Land Rover-kloon van BYD in EU verboden",
-    "l": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLVdxSGVkaXZtRVZOWUthR09raXF4UDZKMXRGR29pVG1sbXQ0MDZ6bGx0djlRcHB3YjlCTGh1TDlxWWRwQ1BXS3FkSHZQY3hmNGJIb0dMQ0VUdmdUSnc0a2VCbnlHaVBfRElVZ3U4dzFJVjhhVjl1NEpMUHZWY1dIMlFxRU5xMzdTcVpDVFVqVExFdVlPdWFZUFVrd05ENHJycXB2Mm5MWldld21oMDZv?oc=5",
-    "d": "23 Nov",
-    "nl": true,
-    "s": "De Tijd"
+    "t": "BYD Approaching Record Sales Results",
+    "l": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mdFNmWVA0U1NYWXhwZEF6TDRxdm5ZSDFRdXJGRnlZbTl6QVBVMVd1OW9pT2V4N2N2UUllSUhkUHF6WWZNbldFTlpTN2owaWtCSU5oM3o4WV8xc2doMzY0ZGFiVWoxWmdXYVlwZlpNRnNJX2s4QjVqLTEzdkZOejQ?oc=5",
+    "d": "12 Dec",
+    "nl": false,
+    "s": ""
    },
    {
     "t": "China’s BYD Shark Pickup Hits Closer to Home",
@@ -2026,14 +2004,14 @@
     "s": ""
    },
    {
-    "t": "Controversial BYD Ti 7 Launches In JLR Home Market Despite EU Sales Ban",
-    "l": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPWk5xNTk2bzlOa183UE8zZ3Mzc3F0TFppRjY0TnJBZ0ZqMkl1d1pXQmJKQUsxeXh5dGZjWkZ0Q05ERXZ2cFVOcE5VcVZhWW1NS0NZdVdSVzdaa1RTcVdYWElZRXJCdw?oc=5",
-    "d": "11 Dec",
+    "t": "BYD delivers its 150,000th car in the UK, adding 50,000 in six months",
+    "l": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUkNjWjB2Nm1ZYTlSaVFKN2UzVWU0aFh6RXhmWlNwdnh5NG43U3kxbUNseTJOZm1wc3M5Yml6ajEteDVBMkFmblBYWC1kcHA2SjFZOTNJMFc3QzVIYTNoOXZkTDAwdFY1YVBvbDdkdnZ6QTRnOXhiVzdIaEtRQjNZaTlSMDV1VlpXZXdNVjNSelhBTmhYSk1QY3RYdFNqS1V0M0ZkbUVR?oc=5",
+    "d": "12 Dec",
     "nl": false,
     "s": ""
    }
   ],
-  "when": "12 Dec 2026, 22:56 UTC",
+  "when": "13 Dec 2026, 07:01 UTC",
   "stale": false,
   "usdeur": 1.0790979,
   "nokeur": 10.7405,
@@ -2325,7 +2303,7 @@
     "s": ""
    }
   ],
-  "when": "12 Dec 2026, 22:56 UTC",
+  "when": "13 Dec 2026, 07:01 UTC",
   "stale": false,
   "usdeur": 1.0790979,
   "nokeur": 10.7405,
@@ -2600,7 +2578,7 @@
   "qtime": 1797006908,
   "state": "CLOSED",
   "news": [],
-  "when": "12 Dec 2026, 22:56 UTC",
+  "when": "13 Dec 2026, 07:01 UTC",
   "stale": false,
   "usdeur": 1.0790979,
   "nokeur": 10.7405,
@@ -2871,28 +2849,14 @@
   "state": "CLOSED",
   "news": [
    {
-    "t": "Chinese ride-hailing group Didi swings to third-quarter net loss",
-    "l": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd0Z1cnhFQzhRaDNlYWM5dFNEOVhpR2dSTWpXWFhLVmxBTkwzajlxZmI0NUVDdGt4MDBVbVEzRngyMkdZdE9uaXBWNEl2QmF1cm1XX1RsMUFJcFZMeGVTdHZIdkw2WGJtVFJGcTBtVEtvckgtcS1NZDE1eGxKZDRlWnF6NXE0MWpZd0NmR1FBYmF4UVdVZzNrMUdONDhjNjB4TTRmZ3poUWtLU2o4TFVneER3dkNBMXFHbDhrc3k2QQ?oc=5",
-    "d": "27 Nov",
-    "nl": false,
-    "s": ""
-   },
-   {
-    "t": "DiDi Global: The 20% Sell-Off Makes Our Strong Buy Case More Interesting (OTCMKTS:DIDIY)",
-    "l": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWWxLR2xmUEtkd0I3SjdvWEJpb3pDTUd0dW5kUHdxcHBUaWxKT0RLOWlkdTF4QVptSVZVaFhkelE3WjlveTNpZVZfeWEya0E2dWdUMDU2dUtYbFdkbmdCNHRCa3BmWEI5NTZlNnF3X2J2b0d5SkoxYmdnVUpUMjFsVElfSTZOeW9IV0hadHdQbWt1N2p6cDc2YkY0dnBwYjZkcEZlSm0wd3FwQVJNbHdRVldNbDZFb3hsMjNJcVlR?oc=5",
-    "d": "01 Dec",
-    "nl": false,
-    "s": ""
-   },
-   {
-    "t": "DiDi Global: International growth accelerated, but higher investment drove a sharp earnings reversal",
-    "l": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQRXVfVGZyUm9LSlBqNlM0S3ppREVNQU9uY3N5ODB5M21UYW1UZzgyMTF3T1RyUDJUZmdxazhMX0NBZ2g1Qng3ZE90dnQzS1BIRVFIaUU5SG9ldk04U1FJNGVlNmQtWWduQllKNVhzcDMtS3MxLXAyaWllLUZUdUR1enh0RUpjQkpuV09kaU4zZ21idUVlOXFwdmVlOVl2cnc5Vlg4LVd4ajBnT0czcVl2d2lYRTFtOUZXTy1ZNmMwaHBUb2s5R0NZWFVvRjdKTmhKN1J2a0VmYjY0NzZKUGlsTjh5ZEw4QzM2RFNDRW96djVlQXpqRWh1TDRyQ1VsNzJROGkxTFNDdExWc19ZQlE?oc=5",
-    "d": "27 Nov",
+    "t": "XR Glasses VITURE Partners with Didi & Phantom Blade Zero to Deliver 174-Inch Giant Screen for Ride-Hailing Back Seats | Frontline",
+    "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5qN0Y5SzhLX1BBN2NLQm1ua1UwUEVRR01NejhXeTAwM1FxT1lCZjF3YmpsbXgxd0ZwQTcyNkhmRHlneHN2QmRKeDlYUjlYLTVNaWJr?oc=5",
+    "d": "10 Dec",
     "nl": false,
     "s": ""
    }
   ],
-  "when": "12 Dec 2026, 22:56 UTC",
+  "when": "13 Dec 2026, 07:01 UTC",
   "stale": false,
   "usdeur": 1.0790979,
   "nokeur": 10.7405,
@@ -3166,7 +3130,7 @@
   "qtime": 1796991248,
   "state": "CLOSED",
   "news": [],
-  "when": "12 Dec 2026, 22:56 UTC",
+  "when": "13 Dec 2026, 07:01 UTC",
   "stale": false,
   "usdeur": 1.0790979,
   "nokeur": 10.7405,
@@ -3456,14 +3420,14 @@
     "s": ""
    },
    {
-    "t": "Gaztransport & Technigaz SA's Dividend Analysis",
-    "l": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU3B4R0pnQkVwNm1vUHJOWEFtT1psVjlsTjM5YXVVbUQtS3BPZy12Um8zM1dQOUJGVHpFajJZd2ZIM3pmWjI5Q2ttT1g5eDJSS3ViY0VwMnhhdG5SWXd1cHlKZGpuc3lpTTdhZEt5S0JQSWF0aGhGOG1uWVp4SU5zcEl4YlBhejhqemJF?oc=5",
-    "d": "08 Dec",
+    "t": "GTT Energy receives tank design order from Hudong-Zhonghua Shipbuilding shipyard",
+    "l": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNM3pMSnQ3TldZWllpVlNfSFNITk10Y1dYRUZ4NFBCZmI0OElmSHdRdHBkcXFoQVdTY1lqeUM1X2RidHhtNHdXMFZheVFpaXppeGVZcExpb19OcGRiUWs5WWhCWDRtOXlNUW81dm1DbGZ2el9aSW01THl5TDdLVGlEcGY1VmpoVXVWMWV1Z25HQVdFck9QQ0c0N3JlanAydElia3JvbV9kTHpNRWRZQUctNkhVazgtbTZPaFZaSXNSLXpLNlFIbjM1dkpPRQ?oc=5",
+    "d": "18 Nov",
     "nl": false,
     "s": ""
    }
   ],
-  "when": "12 Dec 2026, 22:56 UTC",
+  "when": "13 Dec 2026, 07:01 UTC",
   "stale": false,
   "usdeur": 1.0790979,
   "nokeur": 10.7405,
@@ -3739,28 +3703,21 @@
   "state": "CLOSED",
   "news": [
    {
-    "t": "GBL krijgt zijn grootste investering ooit rond: Italiaanse farmareus Recordati ingelijfd",
-    "l": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWXFJQmdSRE9SblRPMFBXSFpiVG80azRRUzliTEJjSHFCU2o0LVMyNndCcGt4VThHMkFjYlFWUWFZRUYycHRwbDlHRWxQQ3ZNRWk4WEEwS3RqdjlNQ2otSnByUUpRcW9adFNiMFBSM0dBMk1UTFJCTDY4Y2RYZVY4LXllZnQ0YmdzMXZyRUYzZHE2eVB1MXZPVzRqd1RhX0FwRnBrblNwUWpjNmREWHhyNHAwSDB5QVR5Z0lNWXl6UTdQNW1MVHJNWEtuSlpUUTgyZ0tqd1F6MTIzWHlGelZJ?oc=5",
-    "d": "24 Nov",
-    "nl": true,
-    "s": "De Tijd"
-   },
-   {
-    "t": "Holding GBL en CVC nemen het Italiaanse farmabedrijf Recordati over – we behouden ons advies",
-    "l": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSlRxQUVhVmU3a05tSVowZVdrX2hyVTA0TFpKUTRVMVRmck8yaUxwc3NsVFpualBHSkxobmdmMHhBYjNsNDZfR0E5X1BQMkgzb2xNWHUxV1pjWl83MmlaUllaVFgyWEQ1RXdIVXEzd1J3aVRwdHdhbjFGNU9XLWRzOTZnSzZtV0NMOG1YU3lMVUEzOXF5LTVjSWpGNng0ZG9IZzg0Y0YyVWlTSzJ3a1puUzdOMzJyal96VUdIWWFIa0tkRnR2T3VZNTAwbGJaQmRnOHFUQkJTT2dzVGo0MzM1UA?oc=5",
-    "d": "25 Nov",
-    "nl": true,
-    "s": "De Belegger"
-   },
-   {
     "t": "Groupe Bruxelles Lambert (ENXTBR:GBLB) Stock May Trade At A Discount After A Recordati Deal",
     "l": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbmIyUnBFVVpCYzBocWJqZk00OHgyenk4cXZoeUdjdnpUWk5oRWJwNW40LVlBVUNvUGpkQzZ5d09XZ2l0WHpoUV9jUEpoeVpZY1RQTS10cm05YTBWM1NJVERaVFlPbzJrem1LWjY1MThVelRpclI2OTNaZkZSVHR4MHp2NmtTbmRpMHlVMU1EQ3RXY1A3ZXN0MHZnWDhEMTFlMmdJ?oc=5",
     "d": "27 Nov",
     "nl": false,
     "s": ""
+   },
+   {
+    "t": "KKR to sell majority of Webhelp to Groupe Bruxelles Lambert",
+    "l": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd2J5TXRTcEs2WUJWZnRyTi0yVC1TQ2FfS3UtOXJ1Slp5NXdvMnF2c0tlZW1KYUlzQU1tQVdUWDBBcHNwbE5QMm9aTVVyZFJwWDFZLUxWY1BEekpneWFXWFRQQVVEMG9xdUVDazZJbFozN3RJTktySjZZOWtFc2VXS1NMcldBN01RTVNXZHA1WDBIS1hsMkxKYzM0Rjdkc19kbmZxbUd3?oc=5",
+    "d": "01 Dec",
+    "nl": false,
+    "s": ""
    }
   ],
-  "when": "12 Dec 2026, 22:56 UTC",
+  "when": "13 Dec 2026, 07:01 UTC",
   "stale": false,
   "usdeur": 1.0790979,
   "nokeur": 10.7405,
@@ -4047,7 +4004,7 @@
     "s": ""
    }
   ],
-  "when": "12 Dec 2026, 22:56 UTC",
+  "when": "13 Dec 2026, 07:01 UTC",
   "stale": false,
   "usdeur": 1.0790979,
   "nokeur": 10.7405,
@@ -4327,7 +4284,7 @@
     "s": ""
    }
   ],
-  "when": "12 Dec 2026, 22:56 UTC",
+  "when": "13 Dec 2026, 07:01 UTC",
   "stale": false,
   "usdeur": 1.0790979,
   "nokeur": 10.7405,
@@ -4624,7 +4581,7 @@
     "s": ""
    }
   ],
-  "when": "12 Dec 2026, 22:56 UTC",
+  "when": "13 Dec 2026, 07:01 UTC",
   "stale": false,
   "usdeur": 1.0790979,
   "nokeur": 10.7405,
@@ -4900,13 +4857,6 @@
   "state": "CLOSED",
   "news": [
    {
-    "t": "Beursblik: Bank of America zet ASR en NN op de kooplijst",
-    "l": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUWdRSktjTnZGT2FmY3E5OVRKZUNxNlFFNU1jZ29ySkVXYkxHVVVzbEJVMzMtaWRoWHVLM3ZwUWI3VEZ4Y2lDTFhYb3B3RHYyN1phOG1WVzgyYXVEc0gtUVB6MUVQbzQ2ZDJDU1UxcFVMekE2alRucU1oMm4zN3hkYXlTckctN3dTTDlfV3RaS0xmdk5NYWNHYUVOZFVkZWF6QmN1ZWVIaXE?oc=5",
-    "d": "17 Nov",
-    "nl": true,
-    "s": "De AandeelHouder"
-   },
-   {
     "t": "Fitch Maintains NN Group's Rating on 'Very' Strong Capitalization, Company Profile",
     "l": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdVdpeTdTampVb1FLNjFfYURnaWhhM2NxZWoxR1dnbmhuX0FnY0lVZnhRbl9HQjROdzVEZjB4MjRJcXQwTURCbjdIR2k2UkFfV1JXcVZ1Qm9xdU94c0VROUZVcVc4SDhlVkJjT0JOWWdDT0JhX0RRYzViRFBieUhZNlQxaFdhd0YyU3ZSWEFNYmt3aUR5aEt1cmRETEt4ZllHTTVsUWRhUWk0ZFpzV1ZoN1hmU2ktWGdoYU5sbTFfQUdyZXZqa09OVGt4cW0?oc=5",
     "d": "08 Dec",
@@ -4919,9 +4869,16 @@
     "d": "20 Nov",
     "nl": false,
     "s": ""
+   },
+   {
+    "t": "NN Group targets upsized €80m-100m reinsurance from fourth Orange Capital Re cat bond",
+    "l": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTzNqMFpCY3MtVXN5MjNabFBmd0plVUx2YjZadWxkeHBsTU9qVnJobDlreXEweFpRcDd5dWtIQ0hxeVFXWndaaUFaWEI4WTQ0YTBUMGJyV0sxVnpCOXpCUTJKa2VRNU5oQ3o1RThlRklKQjNNeUt2WnFpdGJvYmZ1UGVubG5zaFYwZUdYZ1RXcGhubk9peEp2ajAtR01vQVMwTW5Pb295VmdXV1dpZUJLVkNKaVY?oc=5",
+    "d": "17 Nov",
+    "nl": false,
+    "s": ""
    }
   ],
-  "when": "12 Dec 2026, 22:56 UTC",
+  "when": "13 Dec 2026, 07:01 UTC",
   "stale": false,
   "usdeur": 1.0790979,
   "nokeur": 10.7405,
@@ -5195,30 +5152,8 @@
   ],
   "qtime": 1797006922,
   "state": "CLOSED",
-  "news": [
-   {
-    "t": "Picnic-PostNL reportedly denied a WorldTour license for 2027",
-    "l": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNS09pSlJxVEdCM0h6Tnc1UnE2NGdrZDhGcXBZUDRLT3g0SzBEWXdWTG1keGFpc1EtWlRERV9xai16OGVJM0tiUGgtNkV6VG0wR0ZhaTlKcWpEVVJYOHNxRUxCeFB2N1FxRFJiR1JwVFVTR2VlckFnaldMV0lUXzdMWEtmaVJFSGhTa2c4U3pRM1NZaG5H?oc=5",
-    "d": "10 Dec",
-    "nl": false,
-    "s": ""
-   },
-   {
-    "t": "Picnic-PostNL to appeal UCI decision to revoke its licence at CAS",
-    "l": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOWszRS1zY1g3Y2J4SjMzVk1GenZVN2UydDcxZG5IUEF2RzY3NVpwMmR0RVMzTjNoYVEwUzZsZFBVc2txbnhjdEJ6bWVlNndUUTFMSnNsMUs0clpSR3g3NnNBQzhuSWlwbUFaNi1pSURTa24welpMRTVsVU5TaUZucVR3X3JOSUVCSl9Pa1gzTWMyaHZpM1J3dnVtWFNYcVJUeEtrS1NWbm0?oc=5",
-    "d": "12 Dec",
-    "nl": false,
-    "s": ""
-   },
-   {
-    "t": "Picnic-PostNL teams reportedly denied WorldTour licences for 2027",
-    "l": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPampzTDUzS0tJclJUUnZ4S3BHUGdkc0IzVndsam0zM281WWtZS2ZqNnh5SUd0NDVSNVZJbmNyNXMyUTRFTTY1djZ0Uk9VUFk2Nm85bDNDb2NQQVFJZjd3ZVFfa1pnUmxIeWJKdnNyVEtLXzN5ZGxVc05saG9HdHo4STFDSEN4UkdDNm56UWtEcHRtbGJFTlJhbVhuTFNWbnFYZmJTUnZIOHBQNzdJS1FOS29yN2pYZlh0Rm00?oc=5",
-    "d": "10 Dec",
-    "nl": false,
-    "s": ""
-   }
-  ],
-  "when": "12 Dec 2026, 22:56 UTC",
+  "news": [],
+  "when": "13 Dec 2026, 07:01 UTC",
   "stale": false,
   "usdeur": 1.0790979,
   "nokeur": 10.7405,
@@ -5496,7 +5431,7 @@
    {
     "t": "shell plc",
     "l": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tanBqN1oxVjRnOVM0NXRBUVhQdGg0RG8xMkVsZFBseWRXNVdfdDlMckZyeGp0Nm96ZGVXUms2aFF2M2ZTUHpxSHpsZGZ3WmJIX1ZQcEdKS2VFMGpxR21zOFlwWWd4SHo2YXc?oc=5",
-    "d": "11 Dec",
+    "d": "13 Dec",
     "nl": true,
     "s": "De Tijd"
    },
@@ -5515,7 +5450,7 @@
     "s": ""
    }
   ],
-  "when": "12 Dec 2026, 22:56 UTC",
+  "when": "13 Dec 2026, 07:01 UTC",
   "stale": false,
   "usdeur": 1.0790979,
   "nokeur": 10.7405,
@@ -5796,23 +5731,9 @@
     "d": "13 Nov",
     "nl": true,
     "s": "De Tijd"
-   },
-   {
-    "t": "Sofina emerges as likely frontrunner to pick up minority stake in ice cream maker Hocco",
-    "l": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNktFTlZNalBvTE5iQUthQjRiei1FdVFzNlNqaEU5WlRSVElNQkdWTlg4VV9uOThoR2RqdVROaFktN0JQX1RaWHdPV09lSDgwSnRGSmJtV25oMzdMUzR0RGgwN3VkNlEtTDIwMnk4c25Uc25LcVNXUHowYXZEVGl3bDA1STFUTkEwY1UyNU41N1l1S3VFM21ITEV6V2VIUjk0VkdMbGFIM0lySVpjSjFZay11MHUtczlHRWxPZGZZaF8zaW15dnlrUkFzODBNeERXZWJvdzZYQ1o3R19sd09MWNIB5gFBVV95cUxQeFM3SGpxZ1RKR0F6Z2ZNSTBrNmZ0dnBxMUJHX012QkNOUl8yczY3UlU0b0J5Qy1PdEdOYlFuU3JmN0FQVW9DZHJnMGRRSUI3ckZaWUc5UFdKX0JZRWlyaFpjSGl3Q3VSaEZYQzdKdEpuZTU5UFZNclJJWVdCMFJGSC1yVXFNNkk2QXV3YWxINGNMMDNhX1Nlbm9EOVRYaUtPX2FqZ0lFb3dPZ2RtV3JjTGxEM3B4NjdINkowaG11aUxpdmtBT3NwdVlHNXFNVHREenZkc2g5N05Da3dSV2JIajdaeGNZUQ?oc=5",
-    "d": "01 Dec",
-    "nl": false,
-    "s": ""
-   },
-   {
-    "t": "Sofina boss calls for government help as pig sector oversupply crisis worsens",
-    "l": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV3hCYm9xQm1HSUlnYk4zTUtoX0xJN2VBMkZ2MlBkQnBSN3BURHRJeDU4UG9SSndaTkRoWXpZV2d4b2IwOElxV0l6N0hEYnpCc2J2MnR2eGtRUnRMLWlwWF8yc2V1dXI1QXhNMEQxNDIwVUx5SGxua0o3ZElsY2hRclJTVTFEMDFxZTJnc2hVM0FMa1FpOWM1NkFwQnFzcnFKT04ySmZiX1ZnNzh3SW5TMTIxWHZKNGNrNnowejlFOVBnV0k?oc=5",
-    "d": "07 Dec",
-    "nl": false,
-    "s": ""
    }
   ],
-  "when": "12 Dec 2026, 22:56 UTC",
+  "when": "13 Dec 2026, 07:01 UTC",
   "stale": false,
   "usdeur": 1.0790979,
   "nokeur": 10.7405,
@@ -6095,7 +6016,7 @@
     "s": ""
    }
   ],
-  "when": "12 Dec 2026, 22:56 UTC",
+  "when": "13 Dec 2026, 07:01 UTC",
   "stale": false,
   "usdeur": 1.0790979,
   "nokeur": 10.7405,
@@ -6360,30 +6281,8 @@
   ],
   "qtime": 1796976515,
   "state": "CLOSED",
-  "news": [
-   {
-    "t": "Xiaomi 18 goes official with 7,250 mAh battery, same chip and cameras as the 18 Pro - GSMArena.com news",
-    "l": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPekEyUDFEU2dCb0lCb3AtektpTDV3OTJVbmdUUkxJSW1rMlo2SlBZWHNiUlJyeVVpQnJYdndWb0l1dS1mQzM4akR1M2k5VnRCdERtRTBwdWRJRnRHMDJQaUFTTG5QRzJfejJrTXUtZHAtX3B2OXVzYkx0MUZUN2cxNXB5alR4MXdGZzFKQ2NXMDlyMjZtcHJYV2lDU3V2LVItRWZkLS1vRFZHaFZkVmJvNDJtOTBMMURQeWNhamVn0gG6AUFVX3lxTE1FY2RTRS1SdVpWaTNkaWxiaXdHZV9SMFR5R3VJM3NzUkUtTFhQLVN1VjVOS0VzU1dRWUFfMDljUWJZSnhvRXNvZGtiVlVtWHNaSVA5LXNSS2xqak5IYkY1TXFoRlp4Vlp2NWV2MlAxYUFZR056M09fdXVRUHgzM0NESlJiWkxpR3FTRllEcTctUUVKdU9xbzN2Y293S01YNExlNU1uM2xpbXJtdUZCaXl1WEljOEk5dHZwdw?oc=5",
-    "d": "10 Dec",
-    "nl": false,
-    "s": ""
-   },
-   {
-    "t": "Phones, Cars, Cookers And More: How Xiaomi Can Make So Many Different Products",
-    "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa1cxQkNTWk9qRVBYS1hVWGZ5WTNsVUY2M0RwTW1MU1d1RUlaS3FjWEpyN2ZVTWh2SDJaVFAwLVJVUjZ2M0ZjN25rTTBDRkNaTkV1LURxcGw0YmUwZ2ZoV1k4M2t3T2x3cVNXdVZEUHNJWGdqR2ktYWtCaEhUa19aZWlfeXBmOVU1bDNtS3pEZFVzeUZYNTAw?oc=5",
-    "d": "11 Dec",
-    "nl": false,
-    "s": ""
-   },
-   {
-    "t": "Xiaomi Wants Its New SU7 Ultra To Set An Even Faster Nürburgring Lap Time",
-    "l": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RR291Z3N5YjlWb3FhU0RUWlUyZ2lhdzBDMWlZOG5ZeWtsb1FseUJ5MDJKNTdIMUs4c3J6MVZCclkxMjQyc0dWU1A0emYxT1JDNS1rckItUDhYR01PbmNMbkRwRy1hNld1UFpFdVN5Sko5UQ?oc=5",
-    "d": "12 Dec",
-    "nl": false,
-    "s": ""
-   }
-  ],
-  "when": "12 Dec 2026, 22:56 UTC",
+  "news": [],
+  "when": "13 Dec 2026, 07:01 UTC",
   "stale": false,
   "usdeur": 1.0790979,
   "nokeur": 10.7405,
@@ -6680,7 +6579,7 @@
     "s": ""
    }
   ],
-  "when": "12 Dec 2026, 22:56 UTC",
+  "when": "13 Dec 2026, 07:01 UTC",
   "stale": false,
   "usdeur": 1.0790979,
   "nokeur": 10.7405,
@@ -7749,7 +7648,7 @@
    ]
   ],
   "cur": 213.76561874030116,
-  "when": "12 Dec 2026, 22:57 UTC",
+  "when": "13 Dec 2026, 07:02 UTC",
   "stale": false
  }
 }
