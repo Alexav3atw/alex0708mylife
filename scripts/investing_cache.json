@@ -1,11 +1,11 @@
 {
  "AED.BR": {
-  "price": 66.25,
+  "price": 66.15,
   "currency": "EUR",
-  "day": -1.4136904761904767,
-  "wk": -1.9245048009275845,
-  "mo": -0.22590590727689097,
-  "ma200": 68.32625007629395,
+  "day": -1.5625,
+  "wk": -2.072541025358954,
+  "mo": -0.37650601544423346,
+  "ma200": 68.32575008392334,
   "closes": [
    63.900001525878906,
    64.55000305175781,
@@ -262,9 +262,9 @@
    66.5999984741211,
    66.69999694824219,
    67.19999694824219,
-   66.25
+   66.1500015258789
   ],
-  "qtime": 1797352155,
+  "qtime": 1797352517,
   "state": "POSTPOST",
   "news": [
    {
@@ -289,12 +289,12 @@
     "s": ""
    }
   ],
-  "when": "15 Dec 2026, 16:45 UTC",
+  "when": "15 Dec 2026, 19:00 UTC",
   "stale": false,
-  "usdeur": 1.0758473,
-  "nokeur": 10.85856,
-  "hkdeur": 8.426,
-  "wt": 2.3117671965557056
+  "usdeur": 1.077238,
+  "nokeur": 10.8661,
+  "hkdeur": 8.4369,
+  "wt": 2.3095649967473
  },
  "AKER.OL": {
   "price": 954.0,
@@ -581,20 +581,20 @@
     "s": ""
    }
   ],
-  "when": "15 Dec 2026, 16:45 UTC",
+  "when": "15 Dec 2026, 19:00 UTC",
   "stale": false,
-  "usdeur": 1.0758473,
-  "nokeur": 10.85856,
-  "hkdeur": 8.426,
-  "wt": 1.0427663862321606
+  "usdeur": 1.077238,
+  "nokeur": 10.8661,
+  "hkdeur": 8.4369,
+  "wt": 1.042623926676165
  },
  "ARM": {
-  "price": 161.09,
+  "price": 159.16,
   "currency": "USD",
-  "day": 6.050032916392367,
-  "wk": 4.9403651130143,
-  "mo": -15.493625393162292,
-  "ma200": 237.5537748336792,
+  "day": 4.77946017116524,
+  "wk": 3.7346094374366645,
+  "mo": -16.464596293587018,
+  "ma200": 237.54452487945557,
   "closes": [
    124.37000274658203,
    121.0999984741211,
@@ -847,14 +847,14 @@
    152.1199951171875,
    156.9499969482422,
    151.89999389648438,
-   161.00999450683594
+   159.16000366210938
   ],
-  "qtime": 1797353126,
+  "qtime": 1797361231,
   "state": "REGULAR",
   "news": [
    {
-    "t": "Analysts Offer Insights on Technology Companies: ARM Holdings PLC ADR (ARM), Diodes (DIOD) and Nvidia (NVDA)",
-    "l": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNZVFTVEpoUnZWak5acFpqek52WlpBLVplaWc3YWRMYkxyYlRwNWpYQ3p4RTh2cjBuYmg3OEJJSjRVcEt1NHpnZHVqVWlXRHBtNy1tZHgxcmlBdzlqQWFRLXVTNXhZRFkwZlMyamJSYXJSTUoteUh4VE1mSDVwV3JHbkIxZTJKVVpROXY4cWhkR254a2FhMENmSVpkeF85MDJTazVNZ3RQSERMMUJTekIxdl9ZY3RtbjV0eWo5QkNnWGhBZGc1WmZHTThxVDNBdGZTeUdXR2NvX0FUUXkwaGtfbnJNSWdmYTZveExMeURhSEJjV2hvUTRJSUZaRnFvVGxPNWVOQVNXT1Q0SVNEZW1jcmRMVEpzUQ?oc=5",
+    "t": "Why Arm Holdings Stock Was Moving Higher Today",
+    "l": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOXZRcFlyUXBwRVdWQi16dUdrRnRWQWpDOEhSM1B6bDV0TFI4U2cwVmhTZ0loU0cxYXA0ZUgwQXhWYzJycW5QdGtBQ0l0TGVUZml6TkY5Yno2QjNEYUQ1QUlRc0lkSFZfVEo5d3l2bVFFOV9vRzNOd1hRM3dvUGZ2YnFQanN2djZzUnBwbFFPM09Vdnc?oc=5",
     "d": "15 Dec",
     "nl": false,
     "s": ""
@@ -874,12 +874,12 @@
     "s": ""
    }
   ],
-  "when": "15 Dec 2026, 16:45 UTC",
+  "when": "15 Dec 2026, 19:00 UTC",
   "stale": false,
-  "usdeur": 1.0758473,
-  "nokeur": 10.85856,
-  "hkdeur": 8.426,
-  "wt": 0.8885847088820635
+  "usdeur": 1.077238,
+  "nokeur": 10.8661,
+  "hkdeur": 8.4369,
+  "wt": 0.877294243757877
  },
  "ASCE.BR": {
   "price": 54.5,
@@ -1146,7 +1146,7 @@
    54.29999923706055,
    54.5
   ],
-  "qtime": 1797352119,
+  "qtime": 1797352591,
   "state": "POSTPOST",
   "news": [
    {
@@ -1164,20 +1164,20 @@
     "s": ""
    }
   ],
-  "when": "15 Dec 2026, 16:45 UTC",
+  "when": "15 Dec 2026, 19:00 UTC",
   "stale": false,
-  "usdeur": 1.0758473,
-  "nokeur": 10.85856,
-  "hkdeur": 8.426,
-  "wt": 1.2937113306357177
+  "usdeur": 1.077238,
+  "nokeur": 10.8661,
+  "hkdeur": 8.4369,
+  "wt": 1.294432796239508
  },
  "BPOST.BR": {
-  "price": 0.743,
+  "price": 0.74,
   "currency": "EUR",
-  "day": -3.255208333333337,
-  "wk": -7.125005019828601,
-  "mo": -8.61009230508457,
-  "ma200": 1.4217850029468537,
+  "day": -3.645833333333337,
+  "wk": -7.5000001862645105,
+  "mo": -8.979091233740599,
+  "ma200": 1.4217700031399727,
   "closes": [
    2.0199999809265137,
    2.0299999713897705,
@@ -1434,25 +1434,47 @@
    0.7960000038146973,
    0.7879999876022339,
    0.7680000066757202,
-   0.7429999709129333
+   0.7400000095367432
   ],
-  "qtime": 1797352198,
+  "qtime": 1797352780,
   "state": "POSTPOST",
-  "news": [],
-  "when": "15 Dec 2026, 16:45 UTC",
+  "news": [
+   {
+    "t": "Bpost: Paxon expands fleet to 10 AI-powered robots for e-commerce fulfilment",
+    "l": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYi1VRmZIVUdxTTJIUnZzRnY0MzhQYklwSy1oWjViYUxEUDMyTElrbVFRUzk0WUR6V3M2eVFIT2lUaFdxVC1GcXk0dmQ5S01qZGVqWk94UVhvalBiaE9VT0F3QzAtTXVjSHdYYm5nUDJUWkd0SXJDVmhsR1pLV016QndNN1U2dS1HTGVvM1VvbzVaUEpjZHo2RFRBRklnM3RLQ21IY3ZCOE9fZk40ZzVueENRZ2lxTDg5WGtBWVBoV3AtVXJaZXow?oc=5",
+    "d": "15 Dec",
+    "nl": false,
+    "s": ""
+   },
+   {
+    "t": "BPOST SA UNSP/ADR (BPOSY) Stock Price and Data",
+    "l": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5vZTByejdQcUpLUG5DUXNGbFFjdGUwVjI3V1pmdm1JbklQSXRKd2xfT2EzdmJGZHR3XzBENC0ya1U5aHZiLTRDUE91NnNVUGxWNlVmLVU0dkFTSV9ySTZvQ3ZlQXVXTjY1TlE?oc=5",
+    "d": "14 Dec",
+    "nl": false,
+    "s": ""
+   },
+   {
+    "t": "No one should have to face life alone: Bpost supports projects that bring people together",
+    "l": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYW5TeXdRZUljZ3hNaF9RRGxXSHlQSXk3dnp2V2NWVnJYdndva1dmYlFSc1pXeDhwY0wzWGc5VWZhdjhHcTlrT0FhWHJPamg4Yml0V2J3bFJFZjJqV1dBUF80S251UEhURWVfcTM4SjRMaUJvbHNDSmo0QW5IdGN1YkpIelZ1VXNvd25nYU9DaDVuR1VtVk5uRkhJVkVadWF2alEyc2NaazhOUENuWllTZzlB?oc=5",
+    "d": "09 Dec",
+    "nl": false,
+    "s": ""
+   }
+  ],
+  "when": "15 Dec 2026, 19:00 UTC",
   "stale": false,
-  "usdeur": 1.0758473,
-  "nokeur": 10.85856,
-  "hkdeur": 8.426,
-  "wt": 0.8818601088645305
+  "usdeur": 1.077238,
+  "nokeur": 10.8661,
+  "hkdeur": 8.4369,
+  "wt": 0.8787892378139779
  },
  "BRK-B": {
-  "price": 553.39,
+  "price": 552.855,
   "currency": "USD",
-  "day": -1.4232783497808987,
-  "wk": -4.153312550279454,
-  "mo": -6.670150037124046,
-  "ma200": 508.4790498352051,
+  "day": -1.5185792155046451,
+  "wk": -4.254637866385891,
+  "mo": -6.768814652472555,
+  "ma200": 508.4761247253418,
   "closes": [
    506.3800048828125,
    499.8399963378906,
@@ -1705,39 +1727,17 @@
    563.5499877929688,
    560.719970703125,
    561.3800048828125,
-   553.3900146484375
+   552.8049926757812
   ],
-  "qtime": 1797353118,
+  "qtime": 1797361242,
   "state": "REGULAR",
-  "news": [
-   {
-    "t": "Kan Berkshire Hathaway opbreekscenario tegenhouden?",
-    "l": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVzJPcnZHc05aRXhBZjFiODNteGU1VmhveHlsR1JZOVVaS3dyOF9SY3ljbWROVFMzTDItRnNJVWpjeTk1bThGVWR0bkNrX19PT01sWmh6RkZTUzIzVFpGSUo2aEdPYmFUZEw5SjEzV1N5Nl9OOFNVZHhaZmkzN1NsMXpTSHE4NlUtY2hqZndkZHgydDN4Y2RxQzItUWI1b0ozOXRHLVlxUXE?oc=5",
-    "d": "07 Dec",
-    "nl": true,
-    "s": "De Tijd"
-   },
-   {
-    "t": "Wall Street: Berkshire leeft verder, ook na Buffetts dood",
-    "l": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdzczU0QwNUx3YTR0bXFXTDdfaHY4clpCLXYyZTAzQUt5UnpuWDJ2Uy1HLUdvWE1KaV9BanZHVHFRTU0tNjI3Y05Hb1BLLVR4YTlBYlV3WHhDS05hckJia1ZZRmpORzVRaDNmbU8zRkN1ZU1hYWFzRVJ0MU1UUE9DQ2N3cERNUlhfaW82RjZKdkdoanlFaXVTdU9UTnNEVmFDTnJualMzMFJtVmdhcC1wYXpDazBoNUttcWd6a2IyLUx6dFRIUjRRYzVTZ2hsbnJSZUltVDN3?oc=5",
-    "d": "02 Dec",
-    "nl": true,
-    "s": "De Tijd"
-   },
-   {
-    "t": "Greg Abel's First Year Running Berkshire Hathaway Is Almost Over. 3 Things to Watch in 2027.",
-    "l": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSzJhUlR6Nl9oYnI4TUxiSTVrQ0dvaDQ2X3ZyakJMVk5MamI4bzFDdXZpQ3BoeVF3NklqVFNrSzNBZzNBQ2s4SHNtMExqbXpOejFVZ1lxRFdkUm8zdUJqQmIyNElubVp3VDBkbzVxaVB4anZQWmV0QlJuSzZ5SjZpYzJHVllFdWFGWjRyZmdRTzJRajJUMWI1bTY0UUsxeUtKSVJfSl9ZdGt6M0JfRjJmUDVHWlc2QVFESld6QmtxdWx6TTI2aEU1UUFJYUZaZw?oc=5",
-    "d": "15 Dec",
-    "nl": false,
-    "s": ""
-   }
-  ],
-  "when": "15 Dec 2026, 16:45 UTC",
+  "news": [],
+  "when": "15 Dec 2026, 19:00 UTC",
   "stale": false,
-  "usdeur": 1.0758473,
-  "nokeur": 10.85856,
-  "hkdeur": 8.426,
-  "wt": 4.88406621936304
+  "usdeur": 1.077238,
+  "nokeur": 10.8661,
+  "hkdeur": 8.4369,
+  "wt": 4.875762846270532
  },
  "1211.HK": {
   "price": 58.15,
@@ -1998,13 +1998,6 @@
   "state": "PREPRE",
   "news": [
    {
-    "t": "Verkoop van goedkope Land Rover-kloon van BYD in EU verboden",
-    "l": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLVdxSGVkaXZtRVZOWUthR09raXF4UDZKMXRGR29pVG1sbXQ0MDZ6bGx0djlRcHB3YjlCTGh1TDlxWWRwQ1BXS3FkSHZQY3hmNGJIb0dMQ0VUdmdUSnc0a2VCbnlHaVBfRElVZ3U4dzFJVjhhVjl1NEpMUHZWY1dIMlFxRU5xMzdTcVpDVFVqVExFdVlPdWFZUFVrd05ENHJycXB2Mm5MWldld21oMDZv?oc=5",
-    "d": "23 Nov",
-    "nl": true,
-    "s": "De Tijd"
-   },
-   {
     "t": "BYD’s Longtime California Bus Plant Threatened by China Car Ban",
     "l": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWlZyekNIQmFoNzZkUVpUTXA0cVhXeWRmVUdXaWFGLVBCOTdLSnpfLWFaZ1V4MnJsUU96WXpHbVNqVXFBWW5iLTZyOUg3QzhMSnMzdmM3U2dQLVhHekhRQnBpYUo4NTRReHFFd19JSTJ0RUczU1FDZDRodHJOazcwYTEzMmNteF9LeE9pSWNaMWVmV0Yxa2JxOG9TUlR1amxjbmhGT3pGY2hJWVZBaTEtQmZJTnA?oc=5",
     "d": "14 Dec",
@@ -2017,22 +2010,29 @@
     "d": "13 Dec",
     "nl": false,
     "s": ""
+   },
+   {
+    "t": "China’s BYD Shark Pickup Hits Closer to Home",
+    "l": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPblFYRzhhTjVTZUVFTW53NXFSTjlGbkVqenZENUdiU3BxQ28yelZkWDR1OEUxa2VmTDREZGcyZjh0cHpEU0llRmo0bmo2NXBCbnVudmZzUlJfVlBza2NzQVN6dkhBYkhyTG93cGpySElCNl9ZdmZXd3BvNFB3MkkzQQ?oc=5",
+    "d": "10 Dec",
+    "nl": false,
+    "s": ""
    }
   ],
-  "when": "15 Dec 2026, 16:45 UTC",
+  "when": "15 Dec 2026, 19:00 UTC",
   "stale": false,
-  "usdeur": 1.0758473,
-  "nokeur": 10.85856,
-  "hkdeur": 8.426,
-  "wt": 6.143281434196713
+  "usdeur": 1.077238,
+  "nokeur": 10.8661,
+  "hkdeur": 8.4369,
+  "wt": 6.13876616557992
  },
  "AI": {
-  "price": 4.425,
+  "price": 4.515,
   "currency": "USD",
-  "day": -3.3842794759825434,
-  "wk": -24.358969865439818,
-  "mo": -62.56344919642851,
-  "ma200": 9.762274992465972,
+  "day": -1.4192139737991383,
+  "wk": -22.905977736676498,
+  "mo": -61.84432871976562,
+  "ma200": 9.762699992656708,
   "closes": [
    14.649999618530273,
    14.489999771118164,
@@ -2285,18 +2285,11 @@
    5.28000020980835,
    4.980000019073486,
    4.579999923706055,
-   4.425000190734863
+   4.510000228881836
   ],
-  "qtime": 1797353122,
+  "qtime": 1797361237,
   "state": "REGULAR",
   "news": [
-   {
-    "t": "Bronstein, Gewirtz & Grossman, LLC Is Investigating C3.ai, Inc. (AI) And Encourages Investors to Connect",
-    "l": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdl9HVXZNVEVhLVczNU5ERVc2aFB0c01qVWhPZ0tQQ3NLMzZ2ZXlUM2lMZUUyTjdxeDFabjRkV2FjbkZfU0NiQThMb1pkRDFQaXBNNnFIc2l6alh1bzJhYXB2bzZOT3d4QnJ1SzhmZWRlY2pXS3ZMRHpoX1I1ejJhcS1PZzdlMUtuZTU3ZFlRUDRyZy0xSDdiX1VTdTR1TlRCQzB4TjJNbUdjVTBxSkpHWnlPcw?oc=5",
-    "d": "15 Dec",
-    "nl": false,
-    "s": ""
-   },
    {
     "t": "C3.ai vs. UiPath: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
     "l": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb2RtTW9xMHdXU3phZTNMbHE1QXQ5TDZLZ2tCTzJGM1JSOW9zVjU3MFpvam1zU1Z5ZlhyLUVvMGdPN0o1VFhDQklUdUZ0ZTM2R3k2M0ZraDA5RnBDOHAxakRxVzBXNFBjOFpIQWIzUDY0UWNBWTBuSHZUY3JMZGt4bUhRelpJX2FULWVpejA4Z1VZRWNvb3A2RElVY2U3Zk0?oc=5",
@@ -2310,14 +2303,21 @@
     "d": "13 Dec",
     "nl": false,
     "s": ""
+   },
+   {
+    "t": "Why C3.ai Stock Plunged This Week",
+    "l": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSUo4UHhzZjhaWEQwcDZPUDNTdWJvSDZTMkVQVVpzZmxIbWxvVkhRQjVWZzFlN3BtbUhJRXdjbTViMWpVRGItcVVXcUtWMmdrM1ZIbWFCbG5OOE1TNzBuMDU0VmFnRGdYeDhuWGtMWVBEV2FqWGF5T0hiZXRJUmZvS3RFX1pUUVlkX0ljMWJIcC1WZw?oc=5",
+    "d": "11 Dec",
+    "nl": false,
+    "s": ""
    }
   ],
-  "when": "15 Dec 2026, 16:45 UTC",
+  "when": "15 Dec 2026, 19:00 UTC",
   "stale": false,
-  "usdeur": 1.0758473,
-  "nokeur": 10.85856,
-  "hkdeur": 8.426,
-  "wt": 0.5858072883684595
+  "usdeur": 1.077238,
+  "nokeur": 10.8661,
+  "hkdeur": 8.4369,
+  "wt": 0.5972832637195499
  },
  "CPINV.BR": {
   "price": 13.44,
@@ -2584,23 +2584,23 @@
    13.399999618530273,
    13.4399995803833
   ],
-  "qtime": 1797351987,
+  "qtime": 1797352511,
   "state": "POSTPOST",
   "news": [],
-  "when": "15 Dec 2026, 16:45 UTC",
+  "when": "15 Dec 2026, 19:00 UTC",
   "stale": false,
-  "usdeur": 1.0758473,
-  "nokeur": 10.85856,
-  "hkdeur": 8.426,
-  "wt": 5.583135870926988
+  "usdeur": 1.077238,
+  "nokeur": 10.8661,
+  "hkdeur": 8.4369,
+  "wt": 5.5862494252391235
  },
  "DIDIY": {
-  "price": 3.02,
+  "price": 3.03,
   "currency": "USD",
-  "day": -0.3300330033003229,
-  "wk": 7.473311118264614,
-  "mo": -8.484847740474578,
-  "ma200": 3.563269989490509,
+  "day": 0.0,
+  "wk": 7.829182672246393,
+  "mo": -8.181817722057827,
+  "ma200": 3.5633199894428254,
   "closes": [
    5.179999828338623,
    5.119999885559082,
@@ -2853,9 +2853,9 @@
    2.75,
    3.0,
    3.0299999713897705,
-   3.0199999809265137
+   3.0299999713897705
   ],
-  "qtime": 1797352174,
+  "qtime": 1797360108,
   "state": "REGULAR",
   "news": [
    {
@@ -2880,20 +2880,20 @@
     "s": ""
    }
   ],
-  "when": "15 Dec 2026, 16:45 UTC",
+  "when": "15 Dec 2026, 19:00 UTC",
   "stale": false,
-  "usdeur": 1.0758473,
-  "nokeur": 10.85856,
-  "hkdeur": 8.426,
-  "wt": 0.1332684000657437
+  "usdeur": 1.077238,
+  "nokeur": 10.8661,
+  "hkdeur": 8.4369,
+  "wt": 0.1336115385064774
  },
  "FLXC.AS": {
-  "price": 23.76,
+  "price": 23.75,
   "currency": "EUR",
-  "day": -0.6273525721455453,
-  "wk": 0.7206446595774851,
-  "mo": -2.4229985352972716,
-  "ma200": 25.5468999004364,
+  "day": -0.6691760769552468,
+  "wk": 0.6782528460244963,
+  "mo": -2.4640672364273364,
+  "ma200": 25.546849899291992,
   "closes": [
    27.670000076293945,
    27.170000076293945,
@@ -3149,33 +3149,25 @@
    23.700000762939453,
    24.09000015258789,
    23.90999984741211,
-   23.760000228881836
+   23.75
   ],
   "qtime": 1797348652,
   "state": "POSTPOST",
-  "news": [
-   {
-    "t": "FLXC ETF | Franklin FTSE China UCITS ETF",
-    "l": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52TTgxSHVnZzRzVF9EdmFhbFNCWGV5eGVWRnZKUkZsYTZKTkYzRXFma0VOUzBWSUd1bVVuVjNPTTAtZFVHeC1CQnFiaDhjSE9GNUJ2VmQyZ00zUQ?oc=5",
-    "d": "12 Dec",
-    "nl": false,
-    "s": ""
-   }
-  ],
-  "when": "15 Dec 2026, 16:45 UTC",
+  "news": [],
+  "when": "15 Dec 2026, 19:00 UTC",
   "stale": false,
-  "usdeur": 1.0758473,
-  "nokeur": 10.85856,
-  "hkdeur": 8.426,
-  "wt": 2.82005332256006
+  "usdeur": 1.077238,
+  "nokeur": 10.8661,
+  "hkdeur": 8.4369,
+  "wt": 2.8204384321732396
  },
  "GTT.PA": {
-  "price": 196.8,
+  "price": 196.4,
   "currency": "EUR",
-  "day": 1.1305241521069043,
-  "wk": -0.303946739249239,
-  "mo": 5.296955312238594,
-  "ma200": 200.37550010681153,
+  "day": 0.9249743062692772,
+  "wk": -0.5065856286319836,
+  "mo": 5.0829322152153855,
+  "ma200": 200.37350006103514,
   "closes": [
    161.6999969482422,
    157.6999969482422,
@@ -3432,47 +3424,40 @@
    200.0,
    196.0,
    194.60000610351562,
-   196.8000030517578
+   196.39999389648438
   ],
-  "qtime": 1797352194,
+  "qtime": 1797352631,
   "state": "POSTPOST",
   "news": [
    {
-    "t": "Chinese and South Korean Shipbuilders Award GTT Cargo Containment System Design Contracts for Seven LNG Carriers",
-    "l": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FVDVkWkIwTllnTkhCcGFGNk5LM1h1NURsc1lTTWRlSzd6dVVQWnlsWEd3MzNQTjNWT3JJclBrWUU0ZWRMLXIzQm1qYlVZRlk?oc=5",
-    "d": "15 Dec",
+    "t": "Gaztransport And Technigaz (ENXTPA:GTT) Stock Still Looks Undervalued After Its 225% Run",
+    "l": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVk5tMFFWRzNHRTZVUXRMME9HYUpZTWxOQTBSUThWeXZNU1FodVFIWTJEMGFPMFBwRHl3d2ROTUxPWFBtSlBRZjNZcXBWaTdSd2o2ZENqczJ0YmhpZ3RPWU02TFk1NEgtdThUY19uRTBQYkFfMk15TXQ1Nmk3YmRhSkFRYlI2UDdjQUYtMTNWU2RJei1Ya3VJZGFQSDNLVDJnMnBNUHB3OA?oc=5",
+    "d": "01 Dec",
     "nl": false,
     "s": ""
    },
    {
-    "t": "GTT Energy receives tank design order from Hudong-Zhonghua Shipbuilding shipyard",
-    "l": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNM3pMSnQ3TldZWllpVlNfSFNITk10Y1dYRUZ4NFBCZmI0OElmSHdRdHBkcXFoQVdTY1lqeUM1X2RidHhtNHdXMFZheVFpaXppeGVZcExpb19OcGRiUWs5WWhCWDRtOXlNUW81dm1DbGZ2el9aSW01THl5TDdLVGlEcGY1VmpoVXVWMWV1Z25HQVdFck9QQ0c0N3JlanAydElia3JvbV9kTHpNRWRZQUctNkhVazgtbTZPaFZaSXNSLXpLNlFIbjM1dkpPRQ?oc=5",
-    "d": "18 Nov",
-    "nl": false,
-    "s": ""
-   },
-   {
-    "t": "DSIC first shipbuilder qualified to construct GTT NEXT1 LNG carriers",
-    "l": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeU5jam1jNGlQQ3Frd3lTdnl3dVhPOE5pN25EeGg0ODl2TzV0SjJPdWlRTFJNYldFSkdLdVlaZFE3bTg1dVZtbzI3MmdsdjdWR2NnYnFwbVJkWWVZdG5nZk9IdDh6bWp2MDIwamZtNmJVTUxZdGowTjNodGJIMVBBOEc4akVlcTY2N2ZYS3NkVlFnT0I5Y1REOHNSR29GMXpzSXJLVFo1Qi02ZURHazA2TlRn?oc=5",
-    "d": "07 Dec",
+    "t": "9TG.HA Interactive Stock Chart | Gaztransport Technigaz A Stock - Yahoo Finance",
+    "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1hR3VOQTV2cG5sNnUxX25wRVB2cXhBT0M5bnhtS3lhWlFFR3F6b0V6ai1iZW16cDVBeTJ5QmZjcWN2OUItYnVXVWJwemREdFBvOFVz?oc=5",
+    "d": "11 Dec",
     "nl": false,
     "s": ""
    }
   ],
-  "when": "15 Dec 2026, 16:45 UTC",
+  "when": "15 Dec 2026, 19:00 UTC",
   "stale": false,
-  "usdeur": 1.0758473,
-  "nokeur": 10.85856,
-  "hkdeur": 8.426,
-  "wt": 0.70074052257553
+  "usdeur": 1.077238,
+  "nokeur": 10.8661,
+  "hkdeur": 8.4369,
+  "wt": 0.699706241783778
  },
  "GBLB.BR": {
-  "price": 80.15,
+  "price": 80.35,
   "currency": "EUR",
-  "day": -0.8044554455445385,
-  "wk": -1.9571846778239643,
-  "mo": -0.06233843424651164,
-  "ma200": 77.69724990844726,
+  "day": -0.556930693069313,
+  "wk": -1.7125400928182377,
+  "mo": 0.1870343286617615,
+  "ma200": 77.69824989318847,
   "closes": [
    73.75,
    74.44999694824219,
@@ -3729,47 +3714,47 @@
    80.44999694824219,
    80.75,
    80.80000305175781,
-   80.1500015258789
+   80.3499984741211
   ],
-  "qtime": 1797352146,
+  "qtime": 1797352527,
   "state": "POSTPOST",
   "news": [
+   {
+    "t": "Groupe Bruxelles Lambert (ENXTBR:GBLB) Stock May Trade At A Discount After A Recordati Deal",
+    "l": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbmIyUnBFVVpCYzBocWJqZk00OHgyenk4cXZoeUdjdnpUWk5oRWJwNW40LVlBVUNvUGpkQzZ5d09XZ2l0WHpoUV9jUEpoeVpZY1RQTS10cm05YTBWM1NJVERaVFlPbzJrem1LWjY1MThVelRpclI2OTNaZkZSVHR4MHp2NmtTbmRpMHlVMU1EQ3RXY1A3ZXN0MHZnWDhEMTFlMmdJ?oc=5",
+    "d": "27 Nov",
+    "nl": false,
+    "s": ""
+   },
+   {
+    "t": "KKR to sell majority of Webhelp to Groupe Bruxelles Lambert",
+    "l": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd2J5TXRTcEs2WUJWZnRyTi0yVC1TQ2FfS3UtOXJ1Slp5NXdvMnF2c0tlZW1KYUlzQU1tQVdUWDBBcHNwbE5QMm9aTVVyZFJwWDFZLUxWY1BEekpneWFXWFRQQVVEMG9xdUVDazZJbFozN3RJTktySjZZOWtFc2VXS1NMcldBN01RTVNXZHA1WDBIS1hsMkxKYzM0Rjdkc19kbmZxbUd3?oc=5",
+    "d": "01 Dec",
+    "nl": false,
+    "s": ""
+   },
    {
     "t": "Greek GBL round 10 best performance: Sylvain Francisco (by Hoops Agents)",
     "l": "https://news.google.com/rss/articles/CBMitwFBVV95cUxON0lpUXFMVHg4RjhReUpkdmVCR1R0N09DTjJla2xteExlR0hOcUlaalFZYXJ0X2dkWUZ3UzBuR2ozMndzZnZDRkJCU2VVUjEza0NUUDdDMXluQzgtVnJNd21vc2o1bXhWdmV4MnpRckdldlRhZFlSOEZxVHhGMlhvbnNYRDNXTFFYeGktNVhMSkdwWVJvcWNNTDB6R0MwYW56Uko0OGRKTml5SHludlg1WHJ0YjF5YVE?oc=5",
     "d": "15 Dec",
     "nl": false,
     "s": ""
-   },
-   {
-    "t": "GBL Foundation helps bring adventure, education to Wilderness Park",
-    "l": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ3BXM0RRQ29OV1pPTmxhWlpoc1NPSW5CZTBmcVdDZXV0SW1YNkZZa2pNOHp2VFFsT2NLZzQ5cTR4VUpMZldzR1lkT2pOempBZUs2dDNHcEptMmU4MjNGN1FMRzVITWcybWhhWGc0XzdpRDM1VmRyYXBlVkQ0dnN2aS1nb1R6andxd1pKQ3AxUTlISDNZWHVQelFR?oc=5",
-    "d": "09 Dec",
-    "nl": false,
-    "s": ""
-   },
-   {
-    "t": "Interview: Gerald 'Jerry' LaBita of THE WEEKEND at GBL Productions",
-    "l": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOb18yTVAwV1JPLXZyLXJGWnBmakVNRTI4MWVyUEI4MTJVVTJfTjQ1N2pSdjN3bHBXc3lEQzhxUXJJN3pnMzRZOF9wbnJMbWdyajNRcHJDdmJaaUhSOTY0X3FWX1hKeDZZd2xFQ1g5dnFQYjJicktRSEZEVEVuRXVVb3pKSWdnVFdEWFNMRTNJYlFSTmxxd2lCa0UyaWU3d1JpeTFtak9aQVYtZGtzV2JDYXVBM0xueGdRLVE?oc=5",
-    "d": "14 Dec",
-    "nl": false,
-    "s": ""
    }
   ],
-  "when": "15 Dec 2026, 16:45 UTC",
+  "when": "15 Dec 2026, 19:00 UTC",
   "stale": false,
-  "usdeur": 1.0758473,
-  "nokeur": 10.85856,
-  "hkdeur": 8.426,
-  "wt": 5.707759439474465
+  "usdeur": 1.077238,
+  "nokeur": 10.8661,
+  "hkdeur": 8.4369,
+  "wt": 5.725193129055658
  },
  "INRG.MI": {
-  "price": 7.71,
+  "price": 7.707,
   "currency": "EUR",
-  "day": 0.16889697284656613,
-  "wk": 0.6790290653979181,
-  "mo": -4.602818000302311,
-  "ma200": 9.188435015678406,
+  "day": 0.12992074834350387,
+  "wk": 0.6398509588113166,
+  "mo": -4.639940735782999,
+  "ma200": 9.188420014381409,
   "closes": [
    8.104999542236328,
    7.951000213623047,
@@ -4023,25 +4008,47 @@
    7.642000198364258,
    7.6620001792907715,
    7.697000026702881,
-   7.710000038146973
+   7.706999778747559
   ],
-  "qtime": 1797352196,
+  "qtime": 1797352512,
   "state": "POSTPOST",
-  "news": [],
-  "when": "15 Dec 2026, 16:45 UTC",
+  "news": [
+   {
+    "t": "iShares Global Clean Energy Transition UCITS ETF (Dist) | IE00B1XNHC34 | A0MW0M",
+    "l": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1udV81VDNBVldwTmNkQlJUYWxOMUxEWlk0WXgwVm1ia191WjBMemwyRUh3YUo0bkd2akx0LTVURVJWMUI4MFVFb3NFek0tZ0tScVNxVTFnR0JObWIt?oc=5",
+    "d": "19 Nov",
+    "nl": false,
+    "s": ""
+   },
+   {
+    "t": "ICLN - iShares Global Clean Energy ETF Options",
+    "l": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaEZlb0JoOXdmcjVkRWFHWHRqWkdfYXdLYjU5UDBWamdnOERfc3U5WmY5TkcyX2pUVzZtbk5LZjdYUE00cWNhMzdsRWtVbXpkaDNtc1QyYmNEa2tmd1d0dXVIakZoMVFkQ3BBekFSWXdkR2pYX3lOazJPYU93THRjdjljMGpOaXZub3puRnBfNXBSQUVMd0lQbA?oc=5",
+    "d": "20 Nov",
+    "nl": false,
+    "s": ""
+   },
+   {
+    "t": "Which Business Screens Does the iShares Global Clean Energy ETF (NASDAQ:ICLN) Apply to Its 102 Holdings?",
+    "l": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRUFFa1FwWng5X011V2hHU3NISjhTcnhlREtlTDNfNjBHQW10S3NaMDVpVFlaT3VXR1ZfeEtXblptdTdZaENxMWdTaXJGY0VpeV83VTUwc1JsN2dpNnpkM1ZiMjhyd1BuOGY3dDJBbmJZM0dhdTdSSWZWTnppeFRnRjV5RGIyVnU5WFQzRlFmOU9vaUJKOC1BMHJERWVKb0wwOUlUZjZPcE9lejBKSUlsTENXTS00dmZzUVdzOHRua0ZicUZOazNvaGZ6NFAwaC15?oc=5",
+    "d": "26 Nov",
+    "nl": false,
+    "s": ""
+   }
+  ],
+  "when": "15 Dec 2026, 19:00 UTC",
   "stale": false,
-  "usdeur": 1.0758473,
-  "nokeur": 10.85856,
-  "hkdeur": 8.426,
-  "wt": 1.0981116725726294
+  "usdeur": 1.077238,
+  "nokeur": 10.8661,
+  "hkdeur": 8.4369,
+  "wt": 1.0982965387836205
  },
  "JEDI.DE": {
-  "price": 63.74,
+  "price": 63.4,
   "currency": "EUR",
-  "day": 1.3354531001589898,
-  "wk": 3.2561188257505203,
-  "mo": 2.1474360894561118,
-  "ma200": 75.6057497215271,
+  "day": 0.7949125596184325,
+  "wk": 2.7053328949078415,
+  "mo": 1.6025640633763105,
+  "ma200": 75.60404972076417,
   "closes": [
    54.88999938964844,
    53.20000076293945,
@@ -4295,25 +4302,33 @@
    63.66999816894531,
    63.04999923706055,
    62.900001525878906,
-   63.7400016784668
+   63.400001525878906
   ],
-  "qtime": 1797352140,
+  "qtime": 1797352545,
   "state": "POST",
-  "news": [],
-  "when": "15 Dec 2026, 16:45 UTC",
+  "news": [
+   {
+    "t": "The Big Interview: Seraphim Space CEO Mark Boggett on 'new space' and what ETF providers get wrong",
+    "l": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZnllX25IMklTU1V1X2lMVVI1dkhTalVHSE9yMmZhNkpkUWVrNHNfbThFb3hrdG5RbDFhc29Xa3VDVnVGcVRoR1plUmlGYktJVGFuWGdMdXpJVDNpOW9sTmJ5RkpjSUJqT2NtLV9XbHFSRXp2TkJnc2lpdjZQUnNMZlo4dXNWZFFOSzNRY0NFMDlyNDhlamRreEFTbnVlbmhvN2VEbDF0UlV3aXprY3ViQVBFWkNQcXVvY29Wcm54OA?oc=5",
+    "d": "30 Nov",
+    "nl": false,
+    "s": ""
+   }
+  ],
+  "when": "15 Dec 2026, 19:00 UTC",
   "stale": false,
-  "usdeur": 1.0758473,
-  "nokeur": 10.85856,
-  "hkdeur": 8.426,
-  "wt": 0.756524405639639
+  "usdeur": 1.077238,
+  "nokeur": 10.8661,
+  "hkdeur": 8.4369,
+  "wt": 0.7529086172622459
  },
  "KBCA.BR": {
-  "price": 82.9,
+  "price": 82.5,
   "currency": "EUR",
-  "day": -3.267211201866971,
-  "wk": -6.538890216363447,
-  "mo": -13.914850572410554,
-  "ma200": 85.78499973297119,
+  "day": -3.7339556592765444,
+  "wk": -6.989850238506756,
+  "mo": -14.330220783420744,
+  "ma200": 85.7829997253418,
   "closes": [
    73.5999984741211,
    73.5,
@@ -4570,21 +4585,21 @@
    89.5,
    87.30000305175781,
    85.69999694824219,
-   82.9000015258789
+   82.5
   ],
-  "qtime": 1797352190,
+  "qtime": 1797352567,
   "state": "POSTPOST",
   "news": [
    {
-    "t": "New managing director for Cera and KBC Ancora: Dirk Vanderschrick becomes new CEO of Cera Group",
-    "l": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObHNkYlY5NGlHbC1zSUFjNnptQ1BQblE4R1hCelhjVHh1amUxRUlOZDdTZzMyNVE5VlBnM1lMeTdZOFdmZkZvZ25LRlpaYkNiclhXZVhKU040TDEzUVpoOGpfWmZtQ21RMHc4bE8yUDRyWTFCcngzSUdvd0Mta1A5dy1RY095SHFJdXc?oc=5",
-    "d": "11 Dec",
-    "nl": false,
-    "s": ""
+    "t": "Ex-Belfius-topper gaat KBC-aandeelhouders Cera en KBC Ancora leiden",
+    "l": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTmNlUFRWWHE2anhjXzJ0MXFYWTcycE9lUVB4R1RrWW8zRE9nUC1LUHFaQWkxNU5FeXV3YkxiRlFNRVVoYTY4Umw5alpiQWp3OG1UdVFZdkNBdXdES09jWFV3ZEstSzRiR1J4N0loTTJBY1l0Ym9oV3p1Zmdudlh2d1BiY3RIcjFScmVlV1owWEYwbVkySW5xcENmQWpBNmt5ejhXUGhpakliM2hWakhDRlBpSXU?oc=5",
+    "d": "12 Dec",
+    "nl": true,
+    "s": "De Tijd"
    },
    {
-    "t": "KBC Ancora Appoints Dirk Vanderschrick CEO Of Cera Group",
-    "l": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQX0hMVms0Xy1mN2hwMTlMQ2lyZGZ3RUdfNWdwTjhPMUo2U2FsVVpuYmJpLTNKZG9CYjgzYW5NOUNobzFJLUQ5NkFaR0dSWDhTdThWWFo2VVotMUVNTDlJNF9LV0VjU01TUWhZa256bWVhVUV4N1E4cWNYb3BwNk5HNmVvTGtDLWt3SWFSMF9GYVVHWmRPaU5SeTFJcWZIemloT1hERTJMTFRpZ3lMWjZhRFluVkJRbGh2Sk5TR25STWJkMG9J?oc=5",
+    "t": "New managing director for Cera and KBC Ancora: Dirk Vanderschrick becomes new CEO of Cera Group",
+    "l": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObHNkYlY5NGlHbC1zSUFjNnptQ1BQblE4R1hCelhjVHh1amUxRUlOZDdTZzMyNVE5VlBnM1lMeTdZOFdmZkZvZ25LRlpaYkNiclhXZVhKU040TDEzUVpoOGpfWmZtQ21RMHc4bE8yUDRyWTFCcngzSUdvd0Mta1A5dy1RY095SHFJdXc?oc=5",
     "d": "11 Dec",
     "nl": false,
     "s": ""
@@ -4597,20 +4612,20 @@
     "s": ""
    }
   ],
-  "when": "15 Dec 2026, 16:45 UTC",
+  "when": "15 Dec 2026, 19:00 UTC",
   "stale": false,
-  "usdeur": 1.0758473,
-  "nokeur": 10.85856,
-  "hkdeur": 8.426,
-  "wt": 4.9196637298027985
+  "usdeur": 1.077238,
+  "nokeur": 10.8661,
+  "hkdeur": 8.4369,
+  "wt": 4.89865622430089
  },
  "NN.AS": {
-  "price": 76.96,
+  "price": 77.1,
   "currency": "EUR",
-  "day": -1.155920883637307,
-  "wk": -5.384801389986826,
-  "mo": -5.291660027954414,
-  "ma200": 75.8937999343872,
+  "day": -0.9761109684048308,
+  "wk": -5.212685093021586,
+  "mo": -5.119374295776202,
+  "ma200": 75.89449993133545,
   "closes": [
    64.16000366210938,
    64.18000030517578,
@@ -4867,9 +4882,9 @@
    80.05999755859375,
    77.87999725341797,
    77.86000061035156,
-   76.95999908447266
+   77.0999984741211
   ],
-  "qtime": 1797352187,
+  "qtime": 1797352514,
   "state": "POSTPOST",
   "news": [
    {
@@ -4878,22 +4893,36 @@
     "d": "17 Nov",
     "nl": true,
     "s": "De AandeelHouder"
+   },
+   {
+    "t": "How the Agent Digital Office is connecting customers and agents",
+    "l": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQjZZU0lrTXVRZkxFTzNWcjdsQm4wV0diSnZUTjBUV05hVEM1QWFyWFNHZG1Wa1kyLVNLVUxtUnRfd005QnI1UW1HeTdLRS1xY1RsRXNzT0F2MU0tcERlNVdDdDRPdERoQmgwS2dxNXR6QU5UUmxyRWRrbHlVUzRERDNORWF5LVNZZXI0cmI1ME1PMmlVV0JNRU1URzh5LUk?oc=5",
+    "d": "01 Dec",
+    "nl": false,
+    "s": ""
+   },
+   {
+    "t": "NN Group secures upsized €100m reinsurance from fourth Orange Capital Re cat bond",
+    "l": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTmk5MFp6U09vSUtPZFJ2VVlwT3VkQng4dEdGTHJEdHJYVnd0bEwxWlQtMHVPdUpTLWlJOXV3cFFnVE1PcjdySWNURlhQZzdxZi1ZbVNVbVF1Y21ZSjU2TnZnOFBNQlo1VUJ3RzJ5aW1hQjVXWlFNclNBS0ZZRnUyRGVQWDBDR3JYZmhManhJWnF2SVRqUzlaeEtCREt1T0trRkIzdDBoODFUZUZNT0s0?oc=5",
+    "d": "20 Nov",
+    "nl": false,
+    "s": ""
    }
   ],
-  "when": "15 Dec 2026, 16:45 UTC",
+  "when": "15 Dec 2026, 19:00 UTC",
   "stale": false,
-  "usdeur": 1.0758473,
-  "nokeur": 10.85856,
-  "hkdeur": 8.426,
-  "wt": 15.473528134467692
+  "usdeur": 1.077238,
+  "nokeur": 10.8661,
+  "hkdeur": 8.4369,
+  "wt": 15.510321283630448
  },
  "PNL.AS": {
-  "price": 0.7705,
+  "price": 0.771,
   "currency": "EUR",
-  "day": -1.2812299807815508,
-  "wk": -1.217944544447802,
-  "mo": -4.993833013800497,
-  "ma200": 0.9238525006175041,
+  "day": -1.21716848174247,
+  "wk": -1.1538389824783724,
+  "mo": -4.932177850854924,
+  "ma200": 0.9238550007343292,
   "closes": [
    1.0420000553131104,
    1.0269999504089355,
@@ -5150,25 +5179,47 @@
    0.7724999785423279,
    0.7739999890327454,
    0.7804999947547913,
-   0.7705000042915344
+   0.7710000276565552
   ],
-  "qtime": 1797352198,
+  "qtime": 1797352505,
   "state": "POSTPOST",
-  "news": [],
-  "when": "15 Dec 2026, 16:45 UTC",
+  "news": [
+   {
+    "t": "Sources: Picnic PostNL Denied WorldTour Licenses for 2027",
+    "l": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9kclNCN0NQUGlkVlJlX3V6Ni1Sb1BKZ3BRWnJOb2pjWTF3bkNMbGJ0V2lJNEViZGMtWjhtZF9XdmFRVFhtRW1sOGZGeTdWSlVVb1ZMODRQbi1BX3E4UGtyUF9sVlBmTDQtV1JBMjYzbVZuLXBOUGI3YTV5NFA5QQ?oc=5",
+    "d": "12 Dec",
+    "nl": false,
+    "s": ""
+   },
+   {
+    "t": "Lauf Goes Pro? Picnic PostNL Reportedly Switching to Lauf Bikes for 2027",
+    "l": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16alRWUEEtTlNsS3ZEVmR6VnR3LWZXaDBkcEIxRFRNT2RnMnpCM3dLZGhyR25ZQ2RWbDI2MWFrd0hWWjR2S0hfajA5V1E4cFdQcmdqMU5acTJwM3dDSzRXLXBkRGZHa0dqc1NWR3R3?oc=5",
+    "d": "14 Dec",
+    "nl": false,
+    "s": ""
+   },
+   {
+    "t": "Picnic-PostNL to ride Lauf bikes in 2027",
+    "l": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0NGpqX2FEY1ZXcXY1U0o1SFljRDRjbEJtRERVMWdZc0VhNEF0UmxwcWNiQmJPUkFjeVRfektXYk5rWF93aUtoLVZQc19qaTlROE52NUxjc1FqaEY3RmZKRGpZX24yelpDdFJEREt2bDYxbFJmUGtyOEVB?oc=5",
+    "d": "12 Dec",
+    "nl": false,
+    "s": ""
+   }
+  ],
+  "when": "15 Dec 2026, 19:00 UTC",
   "stale": false,
-  "usdeur": 1.0758473,
-  "nokeur": 10.85856,
-  "hkdeur": 8.426,
-  "wt": 1.6095193222463156
+  "usdeur": 1.077238,
+  "nokeur": 10.8661,
+  "hkdeur": 8.4369,
+  "wt": 1.6114619515460207
  },
  "SHELL.AS": {
-  "price": 42.195,
+  "price": 42.09,
   "currency": "EUR",
-  "day": -2.0543175487465093,
-  "wk": -7.1208465521031545,
-  "mo": -5.371160461018009,
-  "ma200": 40.086500053405764,
+  "day": -2.2980501392757535,
+  "wk": -7.351970350322379,
+  "mo": -5.606638240513451,
+  "ma200": 40.08597505569458,
   "closes": [
    30.809999465942383,
    30.100000381469727,
@@ -5425,9 +5476,9 @@
    45.404998779296875,
    43.130001068115234,
    43.08000183105469,
-   42.19499969482422
+   42.09000015258789
   ],
-  "qtime": 1797352197,
+  "qtime": 1797352618,
   "state": "POSTPOST",
   "news": [
    {
@@ -5452,20 +5503,20 @@
     "s": ""
    }
   ],
-  "when": "15 Dec 2026, 16:45 UTC",
+  "when": "15 Dec 2026, 19:00 UTC",
   "stale": false,
-  "usdeur": 1.0758473,
-  "nokeur": 10.85856,
-  "hkdeur": 8.426,
-  "wt": 10.016174237830112
+  "usdeur": 1.077238,
+  "nokeur": 10.8661,
+  "hkdeur": 8.4369,
+  "wt": 9.996821356646034
  },
  "SOF.BR": {
-  "price": 276.6,
+  "price": 276.8,
   "currency": "EUR",
-  "day": -0.21645021645020357,
-  "wk": 0.2900719165902954,
-  "mo": 3.363228622841863,
-  "ma200": 240.33199966430664,
+  "day": -0.1443001443001357,
+  "wk": 0.3625815969037216,
+  "mo": 3.437960194176637,
+  "ma200": 240.33299957275392,
   "closes": [
    241.0,
    242.1999969482422,
@@ -5722,9 +5773,9 @@
    277.20001220703125,
    275.79998779296875,
    277.20001220703125,
-   276.6000061035156
+   276.79998779296875
   ],
-  "qtime": 1797352163,
+  "qtime": 1797352760,
   "state": "POSTPOST",
   "news": [
    {
@@ -5749,12 +5800,12 @@
     "s": ""
    }
   ],
-  "when": "15 Dec 2026, 16:45 UTC",
+  "when": "15 Dec 2026, 19:00 UTC",
   "stale": false,
-  "usdeur": 1.0758473,
-  "nokeur": 10.85856,
-  "hkdeur": 8.426,
-  "wt": 3.6112349491671885
+  "usdeur": 1.077238,
+  "nokeur": 10.8661,
+  "hkdeur": 8.4369,
+  "wt": 3.615861447697297
  },
  "WEB.BR": {
   "price": 38.0,
@@ -6032,12 +6083,12 @@
     "s": ""
    }
   ],
-  "when": "15 Dec 2026, 16:45 UTC",
+  "when": "15 Dec 2026, 19:00 UTC",
   "stale": false,
-  "usdeur": 1.0758473,
-  "nokeur": 10.85856,
-  "hkdeur": 8.426,
-  "wt": 22.550931451448292
+  "usdeur": 1.077238,
+  "nokeur": 10.8661,
+  "hkdeur": 8.4369,
+  "wt": 22.563507457385917
  },
  "1810.HK": {
   "price": 25.1,
@@ -6305,9 +6356,9 @@
     "s": ""
    },
    {
-    "t": "Xiaomi's latest smart speaker is a serious HomePod competitor that looks like a cute robot from WALL-E",
-    "l": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZnk0QTYteE4tcEdHYnBRdkp5bHExaFBuMEdxZHB1aVVER082ekM5cW9lR0h6UHQxMGVSdGRNbThCT25MQnhuN3V2NkpxcERrTmF6SWFwcndsQzFnMnd1M19tbVZnSDViYmlxUEx0ZlFWaDh1VEVpV1hXdWhtejNLYlJBUEdHMVlHYU9aVHk1ZS1DRjdiQnR1Z3pkX0xYM2NsbkgxdXdVeG5mNVlFcWFodjZPM2c4bmlfc2xYMXdYUnBkck5XemNwMmp4YUNtY2VMNHFfcGhaNUJMMnFjVFREUEIwYnNjci0xNXVV?oc=5",
-    "d": "14 Dec",
+    "t": "Xiaomi’s Smart Speaker 2 Pro looks like a HomePod mini that grew a personality",
+    "l": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZVdqcDI2SzJ1UUJFNl9mM084Sm5Eak03OWtMQnRRUDV1aDM2RXpMWUs4ZnBOSDkyTVV6MDVLODBwRWpHU0MydW4tQXJxb1dyV1ZtdkI3WWJLR0ZSa2oxNnpJOHlZR2dWUlItQTBtYW52NG1lR05IOEdDM1lDenR4d1ROYU1Pc0w1MlFmekFjWUt5UXI4WWRDbTQwdjJxUkVtVWtEQnQxdEMyalBsNDdyVzhfWk82bVJy0gG-AUFVX3lxTE9YRTZzN1RSX1RHN3U5RjBSYzhHNkg1V212X2lkMy1KODhocEIwYTdwaXBPQm9FUEgxWjZlNlhFYWswWTI0djE2allzYnk2TkhJT1hJczMtR2pGcHg0WHJWSjlrWDVrQzVCMjB5RUVkWUpqM1dfbERrVDREbjRKWU93OUQ4bTJXdU5ZX3VxdVk5a3ZIX1RNSVdSMDhDRW1GYzI4WHNYQnFCSGJJQjdvWm0xd19wQ2dDTUVISEs3RGc?oc=5",
+    "d": "13 Dec",
     "nl": false,
     "s": ""
    },
@@ -6319,20 +6370,20 @@
     "s": ""
    }
   ],
-  "when": "15 Dec 2026, 16:45 UTC",
+  "when": "15 Dec 2026, 19:00 UTC",
   "stale": false,
-  "usdeur": 1.0758473,
-  "nokeur": 10.85856,
-  "hkdeur": 8.426,
-  "wt": 3.1820401856922613
+  "usdeur": 1.077238,
+  "nokeur": 10.8661,
+  "hkdeur": 8.4369,
+  "wt": 3.1797014085514568
  },
  "XIOR.BR": {
-  "price": 25.65,
+  "price": 25.55,
   "currency": "EUR",
-  "day": -1.1560693641618491,
-  "wk": 0.3913909372047053,
-  "mo": 0.1953095168574226,
-  "ma200": 26.40900001525879,
+  "day": -1.541425818882458,
+  "wk": 0.0,
+  "mo": -0.1953169674379085,
+  "ma200": 26.40850001335144,
   "closes": [
    28.0,
    28.049999237060547,
@@ -6589,18 +6640,11 @@
    25.399999618530273,
    25.75,
    25.950000762939453,
-   25.649999618530273
+   25.549999237060547
   ],
-  "qtime": 1797351987,
+  "qtime": 1797352505,
   "state": "POSTPOST",
   "news": [
-   {
-    "t": "Nieuws over het aandeel Xior",
-    "l": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lbFExRWJTUTFYUkttWVhRQ3NFS1Bpb1BvX0xSdEQ2cWhjWDZpSnQ1OXpMZlhwYXlsRUJIU3NLQzI0NGN4VzVlNDZKSjUwaGNKc3dWaHQwWV8zQWMyZk8zM25nSTNMeE9qSXZISlF3?oc=5",
-    "d": "12 Dec",
-    "nl": true,
-    "s": "De AandeelHouder"
-   },
    {
     "t": "Xior Student Housing (ENXTBR:XIOR) Stock Looks Below Fair Value On Its 37% Five Year Fall",
     "l": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMnBOYkF6VGRSN1N1RldYbG4xWHpIU2dva3dnZGlwRk1iVlVIdnhUNlBuRWpOaVAwV1U4R09FRXNMSF9LTVhHOVNnRkZqZEJPV1BmTTIySm93bjlYMzd5c0Qxa0RoVzBLOF82MjhoM0FZRlozMGUwUjhPQ1ZwYVFsN3libWdQdzBsWmIzVkw4a1Q5TWxsS3R2UHVXcFVRZw?oc=5",
@@ -6614,14 +6658,21 @@
     "d": "01 Dec",
     "nl": false,
     "s": ""
+   },
+   {
+    "t": "Xior Student Housing (ENXTBR:XIOR) - Stock Analysis",
+    "l": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQUJzOHJVWXhrTTRlaF9zaG11YzE3Q0doZVl0Zi1QVXhDMmJCNDE2UFEwUE9LcDZMbk8tX2x3b1NQYUJnc1RzY3B0Y1lMOXZnWWZldnVYUVdSU01lNEtJTmJGdmxiazFxS1JsbTU1UGJqV1ROcEdiajNPSTlULWt3d3B5NWN4eEE?oc=5",
+    "d": "12 Dec",
+    "nl": false,
+    "s": ""
    }
   ],
-  "when": "15 Dec 2026, 16:45 UTC",
+  "when": "15 Dec 2026, 19:00 UTC",
   "stale": false,
-  "usdeur": 1.0758473,
-  "nokeur": 10.85856,
-  "hkdeur": 8.426,
-  "wt": 3.8054696824318994
+  "usdeur": 1.077238,
+  "nokeur": 10.8661,
+  "hkdeur": 8.4369,
+  "wt": 3.7927474706329614
  },
  "~buffett": {
   "daily": [
@@ -7685,7 +7736,7 @@
    ]
   ],
   "cur": 211.43124219378734,
-  "when": "15 Dec 2026, 16:01 UTC",
+  "when": "15 Dec 2026, 19:01 UTC",
   "stale": false
  }
 }
