@@ -263,45 +263,45 @@
    65.55000305175781,
    65.44999694824219
   ],
-  "qtime": 1797845349,
+  "qtime": 1797845873,
   "state": "REGULAR",
   "news": [
-   {
-    "t": "Aedifica investeert in drie zorglocaties in Duitsland en Finland",
-    "l": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNS1NUDVmMVVjOHFNdDVPbzA0a1JfMmlFVXFTU1QxMHF2NWtJZ1Vfdi1NRFJhc2tNUElURzRKSW8wdEphZE0ydFMzd0IxMUZINFhJTE9Da3BTWi03ZTRHR2JIbEpwR0VTMjR0Q0tVWThpekVRTmE0VC1JczJXQWV4aHpZRl9DYmh5YjlUZk14TjBMT3I2TDJFTDJpTUcyWTBUcUcxS3FWYmx3UmlfTmpodlc4YkQ?oc=5",
-    "d": "18 Dec",
-    "nl": true,
-    "s": "De AandeelHouder"
-   },
-   {
-    "t": "Update: Aedifica investeert in drie zorglocaties in Duitsland en Finland",
-    "l": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPY01hRTE3N3Q2cUhIdlpuZjEwdFk5R0QxWDdoVnNVNW5LMUxOSENLQU1qSlVVSEdjSElaeEU3Y2c0cEQtNzhINm9zY2g3a3Z0akxDRlZoNS14STZxYkxWeUVJdzRMOGN0d0lwb09DZDJybEM3d2FETFVZQXF0cG81T1hUWEVkaUpJZjFTWlphUGhrc1gwalo3b0lJZWxvZ09LZzNqYzJXbVRTUExha2ZBZjJRUDJUM3c1Skg0b3B3?oc=5",
-    "d": "18 Dec",
-    "nl": true,
-    "s": "De AandeelHouder"
-   },
    {
     "t": "Banque Degroof Petercam Sticks to Its Buy Rating for Aedifica (0DKX)",
     "l": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWGc2bzB5SGhHTnFWXzctVUctQ01EMEctai1NOXRpQnhnTjhpY2lvM1YzMXdIYUpUTlhNM29OblJJZXhGcC1zZlBaVDI1eF9nRTI4ckxId0kxdFNJMGUzYnBrQ2xwU282NkMzcllnSGFXZmFOUXpBZGdDNUduRFBtanU0MUNTSXZmQlFJN1VoWThCb2RMZnlLcHdoUTV0bm9NZU1aWkxpbWxfbVQ3MnRYR09mTmpHU25VamNMTHZ2NnVMay1jWlFNaE95UlR5UzZsNmtTXzYyN2FoUEs2ZjNpZA?oc=5",
     "d": "20 Dec",
     "nl": false,
     "s": ""
+   },
+   {
+    "t": "Aedifica Invests €31 Mln In 3 Care Properties In Germany And Finland",
+    "l": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYmk4N2Fnb3FDNERzN3F3bl9mTWphTDEtcGs2aW9pR1hHUFM3c3JtR1dLa0lVYV8yWHJkb2pBMjdTcERUUzlNRDV5R2t6LVdtN0c2NG1wT1dENWpRZlNRUW1yWTVTQjVyakNkSzA4ZFBVZWd6U0xSSDlMVUlDMUdvU3Q2WDdncTdSRXBFMDlCYzAyekw4NWFob2hjQ0FRaTFJTkowZV9mMmVTZVlfUTR5OWFZRmc3ejJwRi1Xa1VPNWstUVZPY2RqSDNIWkxXV1RjSXpz?oc=5",
+    "d": "17 Dec",
+    "nl": false,
+    "s": ""
+   },
+   {
+    "t": "Aedifica NV/SA: delisting from Euronext Amsterdam",
+    "l": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeVV1SE9HNE4taTh6LTh0ZGZIYUpSRWFQUUNHSUZoZk50TnlmVU0wbkdfSmRDV0MtLS1WOVFwUnJoeVRvTEJROHZOcnJRUC10ZnMwbTRqbTVfYUh5ZG1sbVJRZ0FxR2FJYXkxTjd6QWNwdC10MGcyd05PME81dU0tMFhoSXBUUDhrclE?oc=5",
+    "d": "04 Dec",
+    "nl": false,
+    "s": ""
    }
   ],
-  "when": "21 Dec 2026, 09:45 UTC",
+  "when": "21 Dec 2026, 10:00 UTC",
   "stale": false,
-  "usdeur": 1.069862,
-  "nokeur": 10.681,
-  "hkdeur": 8.37562,
-  "wt": 2.2417790914662747
+  "usdeur": 1.0696331,
+  "nokeur": 10.6629,
+  "hkdeur": 8.37559,
+  "wt": 2.2409053171772424
  },
  "AKER.OL": {
-  "price": 1008.0,
+  "price": 1010.0,
   "currency": "NOK",
-  "day": 0.8000000000000007,
-  "wk": 4.132231404958686,
-  "mo": -2.5145067698259194,
-  "ma200": 1220.24,
+  "day": 1.0000000000000009,
+  "wk": 4.338842975206614,
+  "mo": -2.321083172146998,
+  "ma200": 1220.25,
   "closes": [
    744.0,
    749.0,
@@ -552,39 +552,39 @@
    957.0,
    993.0,
    1000.0,
-   1008.0
+   1010.0
   ],
-  "qtime": 1797845180,
+  "qtime": 1797846350,
   "state": "REGULAR",
   "news": [
    {
-    "t": "Aker Solutions Completes FEED For KN Energies CO2 Terminal In Lithuania",
-    "l": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMkE3anFERFVaNTVpaGM4dGJaTUY2OUl2UzJGdDNyUjJxaVNBMlIyWU9PODVaM1RkNzZqSHhvZmItYlRaSWd3QndsV1RfT2x0b1FMbFFCSlhCZDZhQzl5TUxjbUZwQTBhSnp6MTBoQTlxRk82MTdJS0YtQmF4UGExdEpGM1JWb1NBSGlvUDZPWEFqUDRNSFgtOVpnN05DZUhtd3JlUGkwSUhVQQ?oc=5",
-    "d": "18 Dec",
-    "nl": false,
-    "s": ""
-   },
-   {
-    "t": "Aker Solutions awards additional Northern Lights CCS expansion contracts",
-    "l": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQa3hMOGV3c091eHd6RlNPdFB0Vk8ycnA0Vi1oZkFEYVJpZzZhejVOa0ZBcDRZYnJLNkhIN0FjaGljNEJlc1NlZVQwVTFrQnJmd0NGTjc3cUxCQUVYWUhIQ2dIYVVGZThVaDhQODVfRHUzMUR1b0drNl80ZTljWVRqR2VXT193NkRHcVlUaWFWbS00N08zRXg4N3FnQjNITEhKa2lrcHBRQU5rMnFjUlpBdXZwaEkweFpCM0dHRFVIWC1zUQ?oc=5",
+    "t": "Aker Asa Stock Price Forecast. Should You Buy AKER.OL?",
+    "l": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE53XzZUNWgzQVBHbVFNdU5fM2YzdGw4eVFKdGM4ZWZaTmdQdmplcDRMQncxb1FNRG4zejhiSG42X3paeHpVNG1uTjNFbWo?oc=5",
     "d": "16 Dec",
     "nl": false,
     "s": ""
    },
    {
-    "t": "Aker Partners with Nanotechnology Experts",
-    "l": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbE9CZE1Oa2t4YUpRbkZRWUZEUFQ0UmlmaEVBQ1lWMFdUN0lzekt2NG1DRWVNZm9Db09kZUdiYjFNVGFFbjA5NHpieXRWeXVibDJ0Y0Z1cWZ3NGZ5ZWItNzc2cGdUaEJlOU5ZVC1CWmZhanVxUXlBR1VNMzduXzVfMW5XNHItdw?oc=5",
+    "t": "Aker ASA: Mandatory Notification of Trade",
+    "l": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMXJzbUtodkdnR2lfMzBSeG5NcU01UUVfc3JPeFAyT3BnTWxvZ1MweUhiRTZ4TWEtWEhfaUZXV3lxZWwteWw0V0tkT3dMOGVkSW9hdE1tcUVFTjJTU3JYR0J3VDl0a3N5TkpxS2RLQXVnOVFqeXdzMnpOLVkyaHNiOTBDTFVFamNPMDZuaC1Tem9NOTd3RW1HNlVlZmZRUDFUcHJJWXpPZEhFUQ?oc=5",
+    "d": "01 Dec",
+    "nl": false,
+    "s": ""
+   },
+   {
+    "t": "Aker ASA (AKERO.ST) Recent Insider Transactions - Yahoo Finance",
+    "l": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMNE5KZDM4V2xfWWR2cnlfZVhUb2czVlRGNHcyXzRpZ3otZEVCVWs0T2hUVFZqYnVZemJfcFgtUGQxTHZ0NjlLUzR3TUIxcWNHRjlPdGlhZDlhQlBkMWhrNm1rVXR5VWx4c1ViSnhsUEY5eTQ?oc=5",
     "d": "15 Dec",
     "nl": false,
     "s": ""
    }
   ],
-  "when": "21 Dec 2026, 09:45 UTC",
+  "when": "21 Dec 2026, 10:00 UTC",
   "stale": false,
-  "usdeur": 1.069862,
-  "nokeur": 10.681,
-  "hkdeur": 8.37562,
-  "wt": 1.0994726994172177
+  "usdeur": 1.0696331,
+  "nokeur": 10.6629,
+  "hkdeur": 8.37559,
+  "wt": 1.1030941039881152
  },
  "ARM": {
   "price": 195.25,
@@ -871,12 +871,12 @@
     "s": ""
    }
   ],
-  "when": "21 Dec 2026, 09:45 UTC",
+  "when": "21 Dec 2026, 10:00 UTC",
   "stale": false,
-  "usdeur": 1.069862,
-  "nokeur": 10.681,
-  "hkdeur": 8.37562,
-  "wt": 1.0630877593632526
+  "usdeur": 1.0696331,
+  "nokeur": 10.6629,
+  "hkdeur": 8.37559,
+  "wt": 1.0629008121534063
  },
  "ASCE.BR": {
   "price": 56.0,
@@ -1145,20 +1145,20 @@
   "qtime": 1797845216,
   "state": "REGULAR",
   "news": [],
-  "when": "21 Dec 2026, 09:45 UTC",
+  "when": "21 Dec 2026, 10:00 UTC",
   "stale": false,
-  "usdeur": 1.069862,
-  "nokeur": 10.681,
-  "hkdeur": 8.37562,
-  "wt": 1.3048297669417002
+  "usdeur": 1.0696331,
+  "nokeur": 10.6629,
+  "hkdeur": 8.37559,
+  "wt": 1.3043211857410557
  },
  "BPOST.BR": {
-  "price": 0.753,
+  "price": 0.751,
   "currency": "EUR",
-  "day": 0.0,
-  "wk": -1.9531231203776311,
-  "mo": 6.056344188458818,
-  "ma200": 1.398945003449917,
+  "day": -0.26560424966799445,
+  "wk": -2.2135441930408173,
+  "mo": 5.774649270728749,
+  "ma200": 1.3989350032806396,
   "closes": [
    2.009999990463257,
    1.9919999837875366,
@@ -1414,9 +1414,9 @@
    0.7570000290870667,
    0.7440000176429749,
    0.753000020980835,
-   0.753000020980835
+   0.7509999871253967
   ],
-  "qtime": 1797845281,
+  "qtime": 1797846066,
   "state": "REGULAR",
   "news": [
    {
@@ -1427,26 +1427,26 @@
     "s": ""
    },
    {
-    "t": "Bpost unable to create shipping labels after cyberattack",
-    "l": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYXp6T192OEF1VndPclZZZGI2MDhsamNaaXR5T294QTZ4S0dGcU1rNGM0ZC1MTmxmZUNGUDBwRjUtMjNwRVhyQkVxazBJS3JobDI5d3dWOXZvQ0dDRVVzXy1kakVyWTlIdnVON1FSbHNlQ2cyd3VsaHFrWFlxeGpjWDlNQWVqd3VjejRyeXZpZnJjclNwNVpndmpB?oc=5",
-    "d": "19 Dec",
-    "nl": false,
-    "s": ""
-   },
-   {
     "t": "Retailers switch to alternative delivery options after Bpost's collapse",
     "l": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWTZUbjdUblBNR0loN0NaLUwyNzFvRFJSbmk5OWNYcDFGTXFlVzhPTUFuY1JnLXhIYnVOZUFUQ3Ntb2l4NWhJN3l2REpDMEEyWWh4cENYMTVMWUdIcTUyOTBmWG9kRFNySXlNd1ZGUTM5b3dZMzBtTW91cTU5NF8yUm9CMFhLREVzLUlNTmdrcnkzem5mZEMyMWs0SE1jcjJvajhrV3lMcmNWb28z?oc=5",
     "d": "20 Dec",
     "nl": false,
     "s": ""
+   },
+   {
+    "t": "Bpost cyberattack: Christmas gifts stuck at online stores",
+    "l": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdEN5aU9yZWpkb0V4LWEtc2hCUVRma0Z5ZjRYOFAyNFlHOVBYNXFCNml2UkFXSUdDekxtc05oYUJzOXo2RDQ5Q3RqUHN3RWsydmV1eWpGRWN4dW1QN21PZDRnYjZiX0V5NFhGZDBESjRBMzAyMk92ZlEzN2RFMEJzNFQtNVRQTXg4M3U5bWs4djRfdmpGZmItd0lsb0wxVDkzSnkxQmE2cWRzQ29xOHlzQ3hPU1V1UQ?oc=5",
+    "d": "21 Dec",
+    "nl": false,
+    "s": ""
    }
   ],
-  "when": "21 Dec 2026, 09:45 UTC",
+  "when": "21 Dec 2026, 10:00 UTC",
   "stale": false,
-  "usdeur": 1.069862,
-  "nokeur": 10.681,
-  "hkdeur": 8.37562,
-  "wt": 0.877265012952768
+  "usdeur": 1.0696331,
+  "nokeur": 10.6629,
+  "hkdeur": 8.37559,
+  "wt": 0.8745939379388685
  },
  "BRK-B": {
   "price": 576.17,
@@ -1710,35 +1710,13 @@
   ],
   "qtime": 1797627714,
   "state": "PRE",
-  "news": [
-   {
-    "t": "Berkshire Hathaway’s Delta Air Lines Stake Now Tops 10%",
-    "l": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN2drZGZfUnVzX0pyZGR6SHhtUEJTRWFqd3FLdlEwaEMtVVdIeE80Q0pNS1R6SFdkaVdoa2szOVhPMzBMZmQyWDBmblhONmtseC0zUFdnM1BVdEJSX2d1OGtYaEhzSTFicTNNWW9IWHZlVjVCZEI4cF9nTERHS2lxS2RwTlZVMTRWZmc?oc=5",
-    "d": "20 Dec",
-    "nl": false,
-    "s": ""
-   },
-   {
-    "t": "New Berkshire buys push its Delta stake above 10%",
-    "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdzZpV0RLNDV4N3VyUFNMTXB6OE1zLVl0eWlaX1Fvb0NxR1J2YTM4ZzRDNkdXVmFtTmpMT3pVazl0V18yYzZsTlctQTIzNlRuWWFSUG0tWEF5NlUxM1cyeXFuN0VVbWx2alhGd0htUGZGb1BiLW4ybkhhRkxzT3NfcV9Sci1TOGQ0Y1RDNUczZ2luMElfd2ZZ0gGcAUFVX3lxTE9pYXc2ZXlsWHZCV2taeHAyRVg2X2hOTkpfQ29XdEtndlhoN2dDR3RzcDJMOHZRZkVTTjlkUVJRS0VCSTNud1BnUUh0cFVGY1kyWmxGWlZPUzVvemxnLXlORUZyUlJVWTEwMVdZMGVNcXFrOVNCM2FvMkZxUEUwcGZnUXJ4UWptcWM3TGxmRzYyRXhCUFJ6d1lPQkRjeg?oc=5",
-    "d": "20 Dec",
-    "nl": false,
-    "s": ""
-   },
-   {
-    "t": "Berkshire Hathaway Buys $308 Million in Delta Air Lines Stock and Raises Ownership to 10.6%",
-    "l": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOb1lmdW5Cdmc2QXQ3QTF1TmVlM2FTaEZMSXN2RFNHQWtuaUJtYUpKX3N0a011OEIwWmM3VWJJVWw2V0hrcnVkd3hTTnB6OXJuRlFLWjBaeTk0MTd1ZXFJSkU1bWFGT2RmTUNVbjBjQVNiWkpLcWpUZlA5SkhBOHQ4VmU0R1BtU1BfR3dLWGpia211UEo2TFZXZmtiZ3VBZnZ2WmxPM2xwLWsxZXhvdmtNNDRXZE5KUVNvbEMzbEx3S2o2OHd3emFlclpUY1UzdURBSEpaczVZREM1UGY3alpQNHEtaG9pRTBqTGxYcHVMSmtKRVJlSGNCeEp5WlYzTFJzTEE?oc=5",
-    "d": "21 Dec",
-    "nl": false,
-    "s": ""
-   }
-  ],
-  "when": "21 Dec 2026, 09:45 UTC",
+  "news": [],
+  "when": "21 Dec 2026, 10:00 UTC",
   "stale": false,
-  "usdeur": 1.069862,
-  "nokeur": 10.681,
-  "hkdeur": 8.37562,
-  "wt": 5.019364091675904
+  "usdeur": 1.0696331,
+  "nokeur": 10.6629,
+  "hkdeur": 8.37559,
+  "wt": 5.018481421262408
  },
  "1211.HK": {
   "price": 56.3,
@@ -1999,33 +1977,33 @@
   "state": "POSTPOST",
   "news": [
    {
-    "t": "Verkoop van goedkope Land Rover-kloon van BYD in EU verboden",
-    "l": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLVdxSGVkaXZtRVZOWUthR09raXF4UDZKMXRGR29pVG1sbXQ0MDZ6bGx0djlRcHB3YjlCTGh1TDlxWWRwQ1BXS3FkSHZQY3hmNGJIb0dMQ0VUdmdUSnc0a2VCbnlHaVBfRElVZ3U4dzFJVjhhVjl1NEpMUHZWY1dIMlFxRU5xMzdTcVpDVFVqVExFdVlPdWFZUFVrd05ENHJycXB2Mm5MWldld21oMDZv?oc=5",
-    "d": "23 Nov",
-    "nl": true,
-    "s": "De Tijd"
-   },
-   {
-    "t": "Jaguar Land Rover seeks Australian sales ban on BYD’s Defender-like SUV",
-    "l": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPa0o2ZDI5ck1xM2VYLWYwNHhlajQ3VEpNOE5IMGdsak1rNzVfall1Y0dkNWp4V0FyUndwSlBWN0JrVlJydEFkVGRaTEtKd3pKbUQwTVN0UXBmSmhvZUtJdjhfVlpxX3U1dU8xNkZVdnlGR1VwZkt6V1NtTUJWRFhUUG1YZzE0czBlbXY4VmEwajJSUFNNZUREaFNiTWE?oc=5",
-    "d": "20 Dec",
+    "t": "‘No, I Doubled the Position’: Charlie Munger’s Epic Response After Elon Musk Tried to Talk Him Out of BYD",
+    "l": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVVpKdWE0MnZoVnR3eFBoLUZwRVRLS1l3THdQSXJBUnJwZS00YWQtZEl1dWNjTnNwNkgydDdnd2xlN3dtbFBsUTdIMEw1VDE3UHh5UWlhNzBGYktRYlB4cEZWVWdaWjRqRHpoY2lrNzdUcnFCYjNxeU9Ra2VaRmVZNzBrZE0wUTcxalhhMEpjNjFacmNtaFRQVlR0NUlXSUk4?oc=5",
+    "d": "18 Dec",
     "nl": false,
     "s": ""
    },
    {
-    "t": "BYD Ti 7 Launch in Australia: Feb 2027 Date & JLR Lawsuit",
-    "l": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMmdKdGozN2FJVDNTb3F5bnhhZ0FMRGh6NXpTZ2tKOFFpNDF6YWFLTVZOWGtYbkVBcGVveExPRVNkTUJoNHByOW15Y004NVptLVpaN08xaEtlanBURjZWdHktR0djNHVtREhTYndybEw1dDZEekpmRm55a2twRXlaTkM4RkIwOUxHRm5CWHV4dF9DRHV5TkE?oc=5",
-    "d": "20 Dec",
+    "t": "BYD's first overseas tech-partnership battery plant begins operations in Vietnam",
+    "l": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQemdmWEFMS3ZPQlBaWG9EQUlWSU9ldjFvV1NHSHBPWldpSnc5NTdLSWpvWjZTYUFRODcyaFVBOXUzb2JxNGZaWFAwU0ItVVd6eVNfLWV1SWpjOXlVaXIzaTJzcjlmemttMU1IQXE0c3ZWem5aaDNYWWlpeUhhUzlLbUZTZ2EtTGxvYWxVUnZBY1dscm8?oc=5",
+    "d": "18 Dec",
+    "nl": false,
+    "s": ""
+   },
+   {
+    "t": "BYD’s new SUV looks like a Defender, but it’s cheaper with more power and EV range",
+    "l": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUDkzZW0wWFRBSlhXUFh2ZDdKUEJnT2tkZlpPOGdoODhlLS13ZDc4MWdaV0pqV3FndzNKVm1yLVpkVWp0ZkFrSlBtaHItYlduR1J2QTRqQWtVaHBacHJIYjhKUzhrV1k2bW1UeE1ISjE2cTVaejBhckNzVVNJaTNJbXdabFBhVGtVZmo0eHlFanhpVXl6TUt1dXJxQXM?oc=5",
+    "d": "11 Dec",
     "nl": false,
     "s": ""
    }
   ],
-  "when": "21 Dec 2026, 09:45 UTC",
+  "when": "21 Dec 2026, 10:00 UTC",
   "stale": false,
-  "usdeur": 1.069862,
-  "nokeur": 10.681,
-  "hkdeur": 8.37562,
-  "wt": 5.873385760132352
+  "usdeur": 1.0696331,
+  "nokeur": 10.6629,
+  "hkdeur": 8.37559,
+  "wt": 5.871117530218774
  },
  "AI": {
   "price": 4.81,
@@ -2291,16 +2269,16 @@
   "state": "PRE",
   "news": [
    {
-    "t": "C3.ai Just Delivered More Bad News for Investors",
-    "l": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVk13RUJESFpLZVhZbUdHYVV1eVA1VG5NdTFIZ3ZUOXFPekU4VkdGN3pna3lHeXo3TGdrcE8tSWRzaUg0UFI2b21QR2QzTF94Xy0zaWRVaXR5X19ULXRkS1hZempNRVNnOXJiLWIxZ2lPU0FTYmFodFI3ZGFMOS1SQ1FlcV9FdjBZYzRLUWJ3NFg?oc=5",
-    "d": "06 Dec",
+    "t": "What’s Making Investors Abandon C3.ai (AI)?",
+    "l": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOY2xJXzZtWURpYUp2b3lmRjdYc3Z3ZXVDeV9aclFtN2RSSFZkZ196VnJXeENoa2pHMFJTT1RENnZGZ2ZNRDByZzhXZm1MdE9nR0RSVGhrQ0pFS2NJWDJxTjVKT0ZYa1M3ZGx6bm5td2xYSE1kel9OOTROeUFkWDNBakM5ak5pSUtYR3d2Q1pCYkF2MFNUbDJJRko2RQ?oc=5",
+    "d": "03 Dec",
     "nl": false,
     "s": ""
    },
    {
-    "t": "What’s Making Investors Abandon C3.ai (AI)?",
-    "l": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOY2xJXzZtWURpYUp2b3lmRjdYc3Z3ZXVDeV9aclFtN2RSSFZkZ196VnJXeENoa2pHMFJTT1RENnZGZ2ZNRDByZzhXZm1MdE9nR0RSVGhrQ0pFS2NJWDJxTjVKT0ZYa1M3ZGx6bm5td2xYSE1kel9OOTROeUFkWDNBakM5ak5pSUtYR3d2Q1pCYkF2MFNUbDJJRko2RQ?oc=5",
-    "d": "03 Dec",
+    "t": "C3.ai Just Delivered More Bad News for Investors",
+    "l": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVk13RUJESFpLZVhZbUdHYVV1eVA1VG5NdTFIZ3ZUOXFPekU4VkdGN3pna3lHeXo3TGdrcE8tSWRzaUg0UFI2b21QR2QzTF94Xy0zaWRVaXR5X19ULXRkS1hZempNRVNnOXJiLWIxZ2lPU0FTYmFodFI3ZGFMOS1SQ1FlcV9FdjBZYzRLUWJ3NFg?oc=5",
+    "d": "06 Dec",
     "nl": false,
     "s": ""
    },
@@ -2312,12 +2290,12 @@
     "s": ""
    }
   ],
-  "when": "21 Dec 2026, 09:45 UTC",
+  "when": "21 Dec 2026, 10:00 UTC",
   "stale": false,
-  "usdeur": 1.069862,
-  "nokeur": 10.681,
-  "hkdeur": 8.37562,
-  "wt": 0.6285421302990722
+  "usdeur": 1.0696331,
+  "nokeur": 10.6629,
+  "hkdeur": 8.37559,
+  "wt": 0.6284315992573072
  },
  "CPINV.BR": {
   "price": 13.58,
@@ -2583,15 +2561,15 @@
    13.640000343322754,
    13.579999923706055
   ],
-  "qtime": 1797845295,
+  "qtime": 1797846247,
   "state": "REGULAR",
   "news": [],
-  "when": "21 Dec 2026, 09:45 UTC",
+  "when": "21 Dec 2026, 10:00 UTC",
   "stale": false,
-  "usdeur": 1.069862,
-  "nokeur": 10.681,
-  "hkdeur": 8.37562,
-  "wt": 5.53737132345884
+  "usdeur": 1.0696331,
+  "nokeur": 10.6629,
+  "hkdeur": 8.37559,
+  "wt": 5.535213031988604
  },
  "DIDIY": {
   "price": 2.86,
@@ -2878,12 +2856,12 @@
     "s": ""
    }
   ],
-  "when": "21 Dec 2026, 09:45 UTC",
+  "when": "21 Dec 2026, 10:00 UTC",
   "stale": false,
-  "usdeur": 1.069862,
-  "nokeur": 10.681,
-  "hkdeur": 8.37562,
-  "wt": 0.12457591771693326
+  "usdeur": 1.0696331,
+  "nokeur": 10.6629,
+  "hkdeur": 8.37559,
+  "wt": 0.12455401066361045
  },
  "FLXC.AS": {
   "price": 24.21,
@@ -3149,29 +3127,21 @@
   ],
   "qtime": 1797842170,
   "state": "REGULAR",
-  "news": [
-   {
-    "t": "Franklin FTSE China ETF (FLCH) ETF Price and Holdings",
-    "l": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORUFYMm9wVTZNdGJuRlY0bUtndXgtM2k0T2o5REJ1VnBHLVBUa1kwalpjQkdySU4zMDRIMG96aVlLck54Q0RmQ2RhNDE3eXNJaldPVWprZDAwMXpJb1ZLSE1kRmtPWUFhMm01TGI1cXZaSjhwSVQzZjJkZVRNX0RuUEdLdHZHX3B4?oc=5",
-    "d": "16 Dec",
-    "nl": false,
-    "s": ""
-   }
-  ],
-  "when": "21 Dec 2026, 09:45 UTC",
+  "news": [],
+  "when": "21 Dec 2026, 10:00 UTC",
   "stale": false,
-  "usdeur": 1.069862,
-  "nokeur": 10.681,
-  "hkdeur": 8.37562,
-  "wt": 2.8205293444337998
+  "usdeur": 1.0696331,
+  "nokeur": 10.6629,
+  "hkdeur": 8.37559,
+  "wt": 2.819429991677764
  },
  "GTT.PA": {
-  "price": 202.2,
+  "price": 202.4,
   "currency": "EUR",
-  "day": 1.3026052104208485,
-  "wk": 3.905442243760171,
-  "mo": 11.098899422111085,
-  "ma200": 200.37400009155274,
+  "day": 1.4028056112224574,
+  "wk": 4.0082155952346765,
+  "mo": 11.208787855211199,
+  "ma200": 200.37500007629396,
   "closes": [
    158.3000030517578,
    157.0,
@@ -3427,9 +3397,9 @@
    196.0,
    198.8000030517578,
    199.60000610351562,
-   202.1999969482422
+   202.39999389648438
   ],
-  "qtime": 1797845299,
+  "qtime": 1797846279,
   "state": "REGULAR",
   "news": [
    {
@@ -3454,20 +3424,20 @@
     "s": ""
    }
   ],
-  "when": "21 Dec 2026, 09:45 UTC",
+  "when": "21 Dec 2026, 10:00 UTC",
   "stale": false,
-  "usdeur": 1.069862,
-  "nokeur": 10.681,
-  "hkdeur": 8.37562,
-  "wt": 0.7067051219882459
+  "usdeur": 1.0696331,
+  "nokeur": 10.6629,
+  "hkdeur": 8.37559,
+  "wt": 0.7071284142696151
  },
  "GBLB.BR": {
-  "price": 81.4,
+  "price": 81.45,
   "currency": "EUR",
-  "day": 0.18461538461538307,
-  "wk": 0.7425723409153262,
-  "mo": 4.49293957823258,
-  "ma200": 77.69224990844727,
+  "day": 0.2461538461538515,
+  "wk": 0.8044478613051576,
+  "mo": 4.5571185530515645,
+  "ma200": 77.69249988555909,
   "closes": [
    75.44999694824219,
    75.0999984741211,
@@ -3723,39 +3693,39 @@
    79.5999984741211,
    79.94999694824219,
    81.25,
-   81.4000015258789
+   81.44999694824219
   ],
-  "qtime": 1797844306,
+  "qtime": 1797846152,
   "state": "REGULAR",
   "news": [
-   {
-    "t": "GBL krijgt zijn grootste investering ooit rond: Italiaanse farmareus Recordati ingelijfd",
-    "l": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWXFJQmdSRE9SblRPMFBXSFpiVG80azRRUzliTEJjSHFCU2o0LVMyNndCcGt4VThHMkFjYlFWUWFZRUYycHRwbDlHRWxQQ3ZNRWk4WEEwS3RqdjlNQ2otSnByUUpRcW9adFNiMFBSM0dBMk1UTFJCTDY4Y2RYZVY4LXllZnQ0YmdzMXZyRUYzZHE2eVB1MXZPVzRqd1RhX0FwRnBrblNwUWpjNmREWHhyNHAwSDB5QVR5Z0lNWXl6UTdQNW1MVHJNWEtuSlpUUTgyZ0tqd1F6MTIzWHlGelZJ?oc=5",
-    "d": "24 Nov",
-    "nl": true,
-    "s": "De Tijd"
-   },
-   {
-    "t": "Holding GBL en CVC nemen het Italiaanse farmabedrijf Recordati over – we behouden ons advies",
-    "l": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSlRxQUVhVmU3a05tSVowZVdrX2hyVTA0TFpKUTRVMVRmck8yaUxwc3NsVFpualBHSkxobmdmMHhBYjNsNDZfR0E5X1BQMkgzb2xNWHUxV1pjWl83MmlaUllaVFgyWEQ1RXdIVXEzd1J3aVRwdHdhbjFGNU9XLWRzOTZnSzZtV0NMOG1YU3lMVUEzOXF5LTVjSWpGNng0ZG9IZzg0Y0YyVWlTSzJ3a1puUzdOMzJyal96VUdIWWFIa0tkRnR2T3VZNTAwbGJaQmRnOHFUQkJTT2dzVGo0MzM1UA?oc=5",
-    "d": "25 Nov",
-    "nl": true,
-    "s": "De Belegger"
-   },
    {
     "t": "GBL Round 11 (Regular Season): PAOK is upset by Maroussi",
     "l": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbzZud2pfeHN5Z3JIQ0FSRXpBdGRDMGxRX3lPV1lHV3ZJVnBVVmo1LW1xLWFRTnYzVWJ1ZWNkWS1OQzdqVDRZRVZ5V1FhTXVNODdnYVhLSnJVOEdWb0E2TEx5R0czSjYxMEFVeXZSelY4aEY5N2YwbkRRT1pjME9mZVVucXA5Q0plbXEyUFdYM0sxcXJJSTZBTWlxa3BPOVlQLUE?oc=5",
     "d": "20 Dec",
     "nl": false,
     "s": ""
+   },
+   {
+    "t": "GBL Foundation helps bring adventure, education to Wilderness Park",
+    "l": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ3BXM0RRQ29OV1pPTmxhWlpoc1NPSW5CZTBmcVdDZXV0SW1YNkZZa2pNOHp2VFFsT2NLZzQ5cTR4VUpMZldzR1lkT2pOempBZUs2dDNHcEptMmU4MjNGN1FMRzVITWcybWhhWGc0XzdpRDM1VmRyYXBlVkQ0dnN2aS1nb1R6andxd1pKQ3AxUTlISDNZWHVQelFR?oc=5",
+    "d": "09 Dec",
+    "nl": false,
+    "s": ""
+   },
+   {
+    "t": "GBL Systems Demonstrates AI-Enabled Fire Defense Prototype for Navy Warfare Center",
+    "l": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcV8zVHJlVGdFQkhVekxGZG5CbEFpUDJXMGlqdFNObGxPLThaUE9kN2dDNTc3YjJaem1WTmQxR1hvcTFJb3JxaTlBLXVMVG9xSkZyOUp4VGotZkRMRmxWYWExeWgwdzZkWlJGcE94M3FTZXQ5d3h0NXFCaVQ1cUowUUhKY1NmWlBvcnJRYldMZXJfUnNvcVlndg?oc=5",
+    "d": "07 Dec",
+    "nl": false,
+    "s": ""
    }
   ],
-  "when": "21 Dec 2026, 09:45 UTC",
+  "when": "21 Dec 2026, 10:00 UTC",
   "stale": false,
-  "usdeur": 1.069862,
-  "nokeur": 10.681,
-  "hkdeur": 8.37562,
-  "wt": 5.689989805127913
+  "usdeur": 1.0696331,
+  "nokeur": 10.6629,
+  "hkdeur": 8.37559,
+  "wt": 5.691265745282624
  },
  "INRG.MI": {
   "price": 7.999,
@@ -4035,27 +4005,27 @@
     "s": ""
    },
    {
-    "t": "IQQHd ETF | iShares Global Clean Energy Transition UCITS ETD (USD)",
-    "l": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1rT3UzRHNfamo3b3ppbm1xUGpEc0MxZjZndFllaE95R2dIUUFtWndWSmtQY0dOa2t2OVNOUk9zWnNYUVVDbHVNVnRoS3V3WjEzMVgxR3g5ekVkZVlC?oc=5",
-    "d": "16 Dec",
+    "t": "iShares Global Clean Energy Transition UCITS ETF USD (Dist) (INRG.L) holdings",
+    "l": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiWG15T0FLN3BwZnQ4aG5zczJkYmxibW5GVklxSVlZQkZRUnZfVzNJRjVGYVBtMVhjcGtlbHZCWFJoaVI4b01tY0ZPWjNiS0JGZlhZZkJEb2EwRjR2amw3Qg?oc=5",
+    "d": "18 Dec",
     "nl": false,
     "s": ""
    }
   ],
-  "when": "21 Dec 2026, 09:45 UTC",
+  "when": "21 Dec 2026, 10:00 UTC",
   "stale": false,
-  "usdeur": 1.069862,
-  "nokeur": 10.681,
-  "hkdeur": 8.37562,
-  "wt": 1.118285711332142
+  "usdeur": 1.0696331,
+  "nokeur": 10.6629,
+  "hkdeur": 8.37559,
+  "wt": 1.1178498390795755
  },
  "JEDI.DE": {
-  "price": 69.35,
+  "price": 69.49,
   "currency": "EUR",
-  "day": 5.63594821020561,
-  "wk": 9.992068696739075,
-  "mo": 14.49562295448903,
-  "ma200": 75.52534971237182,
+  "day": 5.849200304645841,
+  "wk": 10.214113726624085,
+  "mo": 14.726759474802398,
+  "ma200": 75.52604970932006,
   "closes": [
    59.099998474121094,
    59.06999969482422,
@@ -4307,39 +4277,17 @@
    63.400001525878906,
    61.4900016784668,
    64.86000061035156,
-   69.3499984741211
+   69.48999786376953
   ],
-  "qtime": 1797845046,
+  "qtime": 1797846260,
   "state": "REGULAR",
-  "news": [
-   {
-    "t": "WisdomTree Space Economy ETF R (WSPC.MU) risk",
-    "l": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE56emFRbDlMVVY3UUhVNlVpTkNjeU9TUC1LRTBmVm52QWVySTVreTRNSXZoX1FRanB3X25qUld4ZFR5VHVITU5VU3N6NF9OX25TbC1QSzlZdnhITTdn?oc=5",
-    "d": "18 Dec",
-    "nl": false,
-    "s": ""
-   },
-   {
-    "t": "WisdomTree launches Space Economy UCITS ETF",
-    "l": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdVJXQnVERVV5eEhQSlpsdjRTenFWaEs5MUdTakZQUU1GQVBEN1BnZTRDRVg2Z2s5RlIzX28yajNpd3MwZGRpb2NRb1J3NVZweTlacFhjTDB0M2R1ekFHNTBIbkxtWFU0LTVURlFBRHBfWkhYMGtFVVdMV2VMYzAtMVlIc0d1V01vM3l5X0JCRGJiN3llczJPaF9IWjlRYVFROEhzTGZwOFo?oc=5",
-    "d": "19 Dec",
-    "nl": false,
-    "s": ""
-   },
-   {
-    "t": "WisdomTree Space Economy ETF R (WSPC.MU) company profile and facts",
-    "l": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSVllZVGhaajFROUxYSFExRVFYZThGNXdZRVJYV0Naa05SMU5EN0Y0Mno1ZzBaVUdoQVdJSFIzRXhhYnIyMkN4MXdMbUhsRmVKX0ZmV291dWt4MjdDQmFLTQ?oc=5",
-    "d": "18 Dec",
-    "nl": false,
-    "s": ""
-   }
-  ],
-  "when": "21 Dec 2026, 09:45 UTC",
+  "news": [],
+  "when": "21 Dec 2026, 10:00 UTC",
   "stale": false,
-  "usdeur": 1.069862,
-  "nokeur": 10.681,
-  "hkdeur": 8.37562,
-  "wt": 0.8079459315839902
+  "usdeur": 1.0696331,
+  "nokeur": 10.6629,
+  "hkdeur": 8.37559,
+  "wt": 0.8092614214030889
  },
  "KBCA.BR": {
   "price": 84.6,
@@ -4605,42 +4553,42 @@
    84.80000305175781,
    84.5999984741211
   ],
-  "qtime": 1797845358,
+  "qtime": 1797845637,
   "state": "REGULAR",
   "news": [
+   {
+    "t": "kbc ancora inh. o.n.",
+    "l": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FV2FLQ1pIRUpkZFlvdFR4N0dUNmpZRGFGemd2VUtkTWp5YTJUbDM4RTA2R20ybzdZSXM2aUwzMGRiUGxnSENGdzY4NmN1d0kyVFE1M1VUUTMtbmx1OVpzMkllZ09GdnhMU1ZvSVhoRGttZXc1b1lN?oc=5",
+    "d": "17 Dec",
+    "nl": true,
+    "s": "De Tijd"
+   },
+   {
+    "t": "Ex-Belfius-topper gaat KBC-aandeelhouders Cera en KBC Ancora leiden",
+    "l": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTmNlUFRWWHE2anhjXzJ0MXFYWTcycE9lUVB4R1RrWW8zRE9nUC1LUHFaQWkxNU5FeXV3YkxiRlFNRVVoYTY4Umw5alpiQWp3OG1UdVFZdkNBdXdES09jWFV3ZEstSzRiR1J4N0loTTJBY1l0Ym9oV3p1Zmdudlh2d1BiY3RIcjFScmVlV1owWEYwbVkySW5xcENmQWpBNmt5ejhXUGhpakliM2hWakhDRlBpSXU?oc=5",
+    "d": "12 Dec",
+    "nl": true,
+    "s": "De Tijd"
+   },
    {
     "t": "New managing director for Cera and KBC Ancora: Dirk Vanderschrick becomes new CEO of Cera Group",
     "l": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUFhCRlJWZDc1REFhZWN2ZzdtbHBHN25VeUk5V1A3T3NRWGRPWEhZZEVMSmlnZlVUeWM1eHpvc3lYMzUtTnpSMEpMX1RsR1pwUVY5d29HSFd3RDd1M2s5WmpITlpSNzNZR0dyNTc0UGlxZ3ZIZmdlcmFxTkVLU0VlNDQ0OWtuQ1JnRWdsbjN0MDdBN3daNDBpQWFvazlaSms?oc=5",
     "d": "11 Dec",
     "nl": false,
     "s": ""
-   },
-   {
-    "t": "KBC Ancora Appoints Dirk Vanderschrick As New CEO",
-    "l": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNakFkaUVSaGtQZTRiTHJHMTg3MW8ycEhwS01tdHFQNzdKYVlZX3ZSNjh3TDdITk9rN2RRYkhMUEJFMWlmRXl2dmxwRjJ5NTQ1SUZaMzZORFJTcDhyS0ozdS0wYVcwM3U1VWtjeEd4N3VNakxRZ3pEWEVBeWs0eGVZNjE2bG80dEV5RVRRblR3QVNLMkZMODVUaDRTMS12VUNDXzBnMW9xWU8zLW1jRmthRjVodFV6eUhDVEJz?oc=5",
-    "d": "11 Dec",
-    "nl": false,
-    "s": ""
-   },
-   {
-    "t": "KBC Ancora and Cera appoint Dirk Vanderschrick managing director and CEO in February 2027",
-    "l": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTE9qd1JSeHgxSUwzcUxiWlpLVUhXdVRPNWpKMWJoQjdvNFhjRl9BbVNZSzZqZWdNSml4SW9pUVpfRHh0bnV4NFpxV3lxMGl1MnlWSERYT25wYmpNUGcySmVNWmszNWNNU3hOY3JyVmVfaTYzcm14R2VrQWNLa1V0bDJxckRfOVZRV3dJVEJiWEhXb2JFQ1JUSTlKMDJVckI3NXRfV29mNEt6aWdHVUp6aHhHTDdSWG9kcTc4VHRQNmdBTXlJVU1WUnR6aTNYcWRrMHNEclNEVG5DQQ?oc=5",
-    "d": "11 Dec",
-    "nl": false,
-    "s": ""
    }
   ],
-  "when": "21 Dec 2026, 09:45 UTC",
+  "when": "21 Dec 2026, 10:00 UTC",
   "stale": false,
-  "usdeur": 1.069862,
-  "nokeur": 10.681,
-  "hkdeur": 8.37562,
-  "wt": 4.928062423360171
+  "usdeur": 1.0696331,
+  "nokeur": 10.6629,
+  "hkdeur": 8.37559,
+  "wt": 4.926141621147022
  },
  "NN.AS": {
-  "price": 80.78,
+  "price": 80.8,
   "currency": "EUR",
-  "day": 0.24820054604119957,
+  "day": 0.27302060064531286,
   "wk": 3.7503187080081934,
   "mo": 4.936340941353068,
   "ma200": 76.16469993591309,
@@ -4901,16 +4849,9 @@
    80.58000183105469,
    80.77999877929688
   ],
-  "qtime": 1797845413,
+  "qtime": 1797846226,
   "state": "REGULAR",
   "news": [
-   {
-    "t": "Full Year 2025 NN Group NV Earnings Call Transcript",
-    "l": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HRXVsNldVUGpYbDdCZ3JNeTdhZlpKaFM2ZUlCang2dlBtVF9KQW0zWVRmMkNDR1Z6ZXkzaFhWQTNXZmJCejgtVjFiVmxmZ2Y4SDF3X0VURGV5ZnRzY3J2Z0ZSRXk5UWU5a1Bfag?oc=5",
-    "d": "21 Dec",
-    "nl": false,
-    "s": ""
-   },
    {
     "t": "NN rolls out customer loyalty programme across international businesses",
     "l": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObHhCQXdJQVVma3pzVmdRclB3VWVGeFEyb1VqLVk2QnJlXzlNNW0wSXE0TkpGT1pTOFdabVJraDZJb3RrQ3pzbWxiMFlwSnpNTFlBQ0sya29oUGZDbnZ4akdqeFR0b0MtVXNuRGVRWXJveFlqOFJfdFAzMjM3Z0VHcWM3QkFWOW1nY2lUMGNJQ3lJV0wxQm13TkRyd19tSTBYMzVUOA?oc=5",
@@ -4924,22 +4865,29 @@
     "d": "01 Dec",
     "nl": false,
     "s": ""
+   },
+   {
+    "t": "NN GROUP NV (NNa) Turquoise Price and Quote",
+    "l": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1NVDIyRzNpVlNxXzJvaEhTd002clhEYjBBN3MxQ3gzbm9OR2x0NTZvM1VFQXVLd3d5TzUyN2JLaGQ3ZnNXRkswQWdQbTBwN3ZpX25SQXhpRVdNdHRYMnNZVHpFR0k2d201aG8zdGJXc1k2TDN3LWllNUJB?oc=5",
+    "d": "19 Dec",
+    "nl": false,
+    "s": ""
    }
   ],
-  "when": "21 Dec 2026, 09:45 UTC",
+  "when": "21 Dec 2026, 10:00 UTC",
   "stale": false,
-  "usdeur": 1.069862,
-  "nokeur": 10.681,
-  "hkdeur": 8.37562,
-  "wt": 15.94237747174952
+  "usdeur": 1.0696331,
+  "nokeur": 10.6629,
+  "hkdeur": 8.37559,
+  "wt": 15.940109210941438
  },
  "PNL.AS": {
-  "price": 0.7945,
+  "price": 0.794,
   "currency": "EUR",
-  "day": 1.2101910828025364,
-  "wk": 1.793721801867143,
-  "mo": 3.0479850615767745,
-  "ma200": 0.9170975008606911,
+  "day": 1.146496815286624,
+  "wk": 1.7296649455268431,
+  "mo": 2.983138921182249,
+  "ma200": 0.9170950010418892,
   "closes": [
    1.0420000553131104,
    1.0410000085830688,
@@ -5195,25 +5143,47 @@
    0.7774999737739563,
    0.7754999995231628,
    0.7850000262260437,
-   0.7944999933242798
+   0.7940000295639038
   ],
-  "qtime": 1797845401,
+  "qtime": 1797846211,
   "state": "REGULAR",
-  "news": [],
-  "when": "21 Dec 2026, 09:45 UTC",
+  "news": [
+   {
+    "t": "Caught Out By PostNL (ENXTAM:PNL)'s Fall? What Bears Saw",
+    "l": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPLXdfaEtBeXVtbk43OFJJb29NNV9YSDljN0JPTm1SUl90N1JrSWh2R29DbnZ6NW05VnVYdnRNRmQybWtoeXJ5ZGlTNFdZMEQ2UFBVX3pzMDl2eVlPSjdYRjJCTVhQVFkzVlN2bWNwWVVhSE5uTk0yeTZZTDc2VTRqc3cyb0tyRHU5MDRUUHVQaGNHSlRNTGI4UmNn?oc=5",
+    "d": "19 Dec",
+    "nl": false,
+    "s": ""
+   },
+   {
+    "t": "Sources: Picnic PostNL Denied WorldTour Licenses for 2027",
+    "l": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9kclNCN0NQUGlkVlJlX3V6Ni1Sb1BKZ3BRWnJOb2pjWTF3bkNMbGJ0V2lJNEViZGMtWjhtZF9XdmFRVFhtRW1sOGZGeTdWSlVVb1ZMODRQbi1BX3E4UGtyUF9sVlBmTDQtV1JBMjYzbVZuLXBOUGI3YTV5NFA5QQ?oc=5",
+    "d": "12 Dec",
+    "nl": false,
+    "s": ""
+   },
+   {
+    "t": "Picnic PostNL yet to file appeal with CAS as ProTeam registration deadline passes",
+    "l": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQ2lLaHg4ZDNNbjFzVHNKcTdnUWxuUWg5dUNBcEY5RFhSQUtYYnJQZTU2ZVZaZHF0ckdFak95dmJCWTJVWVBYSDVSOVVuWG1PQ0hjVE5EWHdOLVRRaDA3NHpYY0xlNkMwNWI5VURRblZuR0RQRWMyb0M1aUZ5MVBhNHBGX19ab0Z4RnpEUHhuU1ozWHRqY1FXRlNQLWVPMXBGTUFORVg3MDdwbHNjWVA0NktlcHo3Ql9TcEl2UXNDc21RU3BoVEZ3WjVHZkVoTUJ1?oc=5",
+    "d": "18 Dec",
+    "nl": false,
+    "s": ""
+   }
+  ],
+  "when": "21 Dec 2026, 10:00 UTC",
   "stale": false,
-  "usdeur": 1.069862,
-  "nokeur": 10.681,
-  "hkdeur": 8.37562,
-  "wt": 1.6290799640267126
+  "usdeur": 1.0696331,
+  "nokeur": 10.6629,
+  "hkdeur": 8.37559,
+  "wt": 1.6274201766089114
  },
  "SHELL.AS": {
-  "price": 44.225,
+  "price": 44.33,
   "currency": "EUR",
-  "day": 0.4771100761104208,
-  "wk": 2.657837962859655,
-  "mo": 3.269113102721044,
-  "ma200": 40.213500061035155,
+  "day": 0.7156651141656312,
+  "wk": 2.8551520193986324,
+  "mo": 3.467602063971653,
+  "ma200": 40.21392507553101,
   "closes": [
    31.010000228881836,
    30.985000610351562,
@@ -5469,47 +5439,47 @@
    41.8650016784668,
    42.91999816894531,
    44.01499938964844,
-   44.224998474121094
+   44.310001373291016
   ],
-  "qtime": 1797845406,
+  "qtime": 1797846347,
   "state": "REGULAR",
   "news": [
    {
-    "t": "shell plc",
-    "l": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tanBqN1oxVjRnOVM0NXRBUVhQdGg0RG8xMkVsZFBseWRXNVdfdDlMckZyeGp0Nm96ZGVXUms2aFF2M2ZTUHpxSHpsZGZ3WmJIX1ZQcEdKS2VFMGpxR21zOFlwWWd4SHo2YXc?oc=5",
+    "t": "UW shows off updated ‘Boys in the Boat’ shell house",
+    "l": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVVVXdUxGeWstM2hzRHU0SHAycVNaM1hBbHhFV3c5QXF5OFlIMjBhbTB4ZkM1X3E0WTdCZ2N0dkRwT1pxcHJNQ2NoeHR3ZnFUeXNqZE9YMUpCblJYVV9FdVdHZjJleVRKb1lqeld5WF9wUXdpcVU0UTVuTXI4dVFxUUZmWXp6RUtMOEMtS1hhV21TUDR6bzAteElLSGx1UW1yanp0ZTRkN0VLaktvNDl5S0NHcXIwNU0?oc=5",
+    "d": "19 Dec",
+    "nl": false,
+    "s": ""
+   },
+   {
+    "t": "Goodman: Alabama football is a shell of itself, now what?",
+    "l": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQWpXX0RrZWV3WHlPNDUzcE1yV0w5TUQ4WnZ4STczYXd0Y0dZNTdSQ1MySDdRemYtMFV5bFhHcFNUbGNXcHJfeDZQc1Nmb21CaU1fbkhWVTlVb0Zta3VISkVmSEJpRHlVcFlETTB4d2pMSVctOGl4OFRkSzA5WS1UdHlsWU40ZHN3OFlBT19sODV1ajA4LUpWUVpXNHluTERqeDlTRw?oc=5",
     "d": "20 Dec",
-    "nl": true,
-    "s": "De Tijd"
+    "nl": false,
+    "s": ""
    },
    {
-    "t": "Beursblik: Bank of America verhoogt koersdoel Shell",
-    "l": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNUMzbkxnSEZnV3liUzJlXzFHak53RmFkZHVSQzlUYk5xeUJBelVsWXgwQzA1MmoxRTVraVBrMmVHRkpWVnFtR3lkVnFzSXl1b0dLQjlNTUNfTFpwaFpTQkZwU0lwS0Jsb1F5bmU1VjhxeDljZjhDY0hVWHFUdFZ4cGxSdlh5VHRoaEhNb3RudDBKSU8zaXNPa2xpSDMzckJVaWpmaQ?oc=5",
-    "d": "08 Dec",
-    "nl": true,
-    "s": "De AandeelHouder"
-   },
-   {
-    "t": "After Nearly $25 Million in Environmental Settlements, Shell’s Pennsylvania Plastics Plant Faces Scrutiny Over a 38.5% Increase in Its Nitrogen Oxides Emissions Limit",
-    "l": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQTGprcnpwVFdFS1FUZElHN1QwdW05RXlxSEoxaWxQYUF1MFBlcXFVSEo3Snh0VHo4NUttRWZDSk5NeFY3UVU2RGpNZEFkem1PZVUzWTEyVTFXSEhIeDl0RC1iTzFKLU91YUxaQzdrOXN3c1JZbmdzT0hLUjVmX19iZG04UEt6c0pCTGFxRjBCQ0YxMjliamZsWFJyMGt5eTNENGFUN19kNWFMbFRiWDRGeGVaWWdQUDVLR1hUb2JDTTlkYU1MQXV1dHQ5QzNTOVJ4ZHZIWmlDRm1Zc0lablhlOWZtaWk5amdndmpXUmtyek5SVFE3d2o2c0xoZHN1bDdReFdhRkk2Q2ZuU0pyUzI0MHc3aDFFMkpZeEg1ckRndzZ6aHZnMjNocTlzNVBxdw?oc=5",
+    "t": "Open-Shell brings back the Windows 7 Start menu on Windows 11, and it's better than Microsoft's",
+    "l": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQamhoZG9QUHp1WVdtTC1rdm1kSE4xcWJfVDZYVW9kRnZ4VWdhMEdPamUyekZFa1ZZOFZYeWFWZmlTTGdhNkFLNlBRRkFPdlVkRkFUZTBBVE9sOHRXLWxrUkVaYmVPYXJMbF94eWRqcjA0a1J2SGpXM2JrZ3NrR0tCbm9naEU3ZHdETWZZM3V2dGlodmVoekM5elhTeGg3WFF4ekFsSVdrVUtFbTRFN1l1WkM4cDVqX1MxTTlz?oc=5",
     "d": "20 Dec",
     "nl": false,
     "s": ""
    }
   ],
-  "when": "21 Dec 2026, 09:45 UTC",
+  "when": "21 Dec 2026, 10:00 UTC",
   "stale": false,
-  "usdeur": 1.069862,
-  "nokeur": 10.681,
-  "hkdeur": 8.37562,
-  "wt": 10.304660079106553
+  "usdeur": 1.0696331,
+  "nokeur": 10.6629,
+  "hkdeur": 8.37559,
+  "wt": 10.325099672125178
  },
  "SOF.BR": {
-  "price": 281.2,
+  "price": 281.4,
   "currency": "EUR",
-  "day": -0.6360424028268641,
-  "wk": 1.4430013794561214,
-  "mo": 7.739468278556028,
-  "ma200": 241.21999954223634,
+  "day": -0.5653710247349952,
+  "wk": 1.515144842892835,
+  "mo": 7.816089615511257,
+  "ma200": 241.2209994506836,
   "closes": [
    244.0,
    245.0,
@@ -5765,9 +5735,9 @@
    276.20001220703125,
    278.79998779296875,
    283.0,
-   281.20001220703125
+   281.3999938964844
   ],
-  "qtime": 1797844697,
+  "qtime": 1797846166,
   "state": "REGULAR",
   "news": [
    {
@@ -5776,14 +5746,28 @@
     "d": "01 Dec",
     "nl": false,
     "s": ""
+   },
+   {
+    "t": "Sofina Foods Europe CEO highlights scale of challenge facing pig sector",
+    "l": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc1BSTmdGRzBxQXk1eF9laS10ZnZJdzZDYUpxd3otaDZHdTk2Z1M5dFJ4NUFYTTloa3N1VFB0cVVMUXJxWENZNW9MRUd2cFFRb0VRRjRpeGlEdkRlWVVhdmY3WWN2U2ZVYmE3dlBSSThmWXVuRjFsSzFQMGJ3a1djSjNUNkNleFdpTWY5eVNqb1RSdnFZVXM5V1lrUmc5S0M0QW0zdXJlbC1nYXFEc2c1cGU0b1p3aW8?oc=5",
+    "d": "07 Dec",
+    "nl": false,
+    "s": ""
+   },
+   {
+    "t": "Sofina boss calls for government help as pig sector oversupply crisis worsens",
+    "l": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV3hCYm9xQm1HSUlnYk4zTUtoX0xJN2VBMkZ2MlBkQnBSN3BURHRJeDU4UG9SSndaTkRoWXpZV2d4b2IwOElxV0l6N0hEYnpCc2J2MnR2eGtRUnRMLWlwWF8yc2V1dXI1QXhNMEQxNDIwVUx5SGxua0o3ZElsY2hRclJTVTFEMDFxZTJnc2hVM0FMa1FpOWM1NkFwQnFzcnFKT04ySmZiX1ZnNzh3SW5TMTIxWHZKNGNrNnowejlFOVBnV0k?oc=5",
+    "d": "07 Dec",
+    "nl": false,
+    "s": ""
    }
   ],
-  "when": "21 Dec 2026, 09:45 UTC",
+  "when": "21 Dec 2026, 10:00 UTC",
   "stale": false,
-  "usdeur": 1.069862,
-  "nokeur": 10.681,
-  "hkdeur": 8.37562,
-  "wt": 3.603660209914346
+  "usdeur": 1.0696331,
+  "nokeur": 10.6629,
+  "hkdeur": 8.37559,
+  "wt": 3.604817677091842
  },
  "WEB.BR": {
   "price": 37.5,
@@ -6052,12 +6036,12 @@
   "qtime": 1797845017,
   "state": "REGULAR",
   "news": [],
-  "when": "21 Dec 2026, 09:45 UTC",
+  "when": "21 Dec 2026, 10:00 UTC",
   "stale": false,
-  "usdeur": 1.069862,
-  "nokeur": 10.681,
-  "hkdeur": 8.37562,
-  "wt": 21.844248330497212
+  "usdeur": 1.0696331,
+  "nokeur": 10.6629,
+  "hkdeur": 8.37559,
+  "wt": 21.835734136289993
  },
  "1810.HK": {
   "price": 24.7,
@@ -6339,12 +6323,12 @@
     "s": ""
    }
   ],
-  "when": "21 Dec 2026, 09:45 UTC",
+  "when": "21 Dec 2026, 10:00 UTC",
   "stale": false,
-  "usdeur": 1.069862,
-  "nokeur": 10.681,
-  "hkdeur": 8.37562,
-  "wt": 3.0921341728298914
+  "usdeur": 1.0696331,
+  "nokeur": 10.6629,
+  "hkdeur": 8.37559,
+  "wt": 3.0909400283425303
  },
  "XIOR.BR": {
   "price": 25.7,
@@ -6610,7 +6594,7 @@
    25.799999237060547,
    25.700000762939453
   ],
-  "qtime": 1797844928,
+  "qtime": 1797846133,
   "state": "REGULAR",
   "news": [
    {
@@ -6635,1076 +6619,11 @@
     "s": ""
    }
   ],
-  "when": "21 Dec 2026, 09:45 UTC",
+  "when": "21 Dec 2026, 10:00 UTC",
   "stale": false,
-  "usdeur": 1.069862,
-  "nokeur": 10.681,
-  "hkdeur": 8.37562,
-  "wt": 3.742647880625189
- },
- "~buffett": {
-  "daily": [
-   [
-    "2025-12-12",
-    216.7920544706475
-   ],
-   [
-    "2025-12-15",
-    216.25401354494045
-   ],
-   [
-    "2025-12-16",
-    215.69481649643927
-   ],
-   [
-    "2025-12-17",
-    213.27467523821912
-   ],
-   [
-    "2025-12-18",
-    214.91623641403456
-   ],
-   [
-    "2025-12-19",
-    216.83861283947255
-   ],
-   [
-    "2025-12-22",
-    218.34034992203263
-   ],
-   [
-    "2025-12-23",
-    219.0593352923413
-   ],
-   [
-    "2025-12-24",
-    219.7412974477603
-   ],
-   [
-    "2025-12-29",
-    218.82634479917584
-   ],
-   [
-    "2025-12-30",
-    218.45320740806451
-   ],
-   [
-    "2025-12-31",
-    216.79342018279968
-   ],
-   [
-    "2026-01-02",
-    214.4817926326966
-   ],
-   [
-    "2026-01-05",
-    216.06423512504156
-   ],
-   [
-    "2026-01-06",
-    217.5841899072891
-   ],
-   [
-    "2026-01-07",
-    216.79449902235527
-   ],
-   [
-    "2026-01-08",
-    216.9263059751195
-   ],
-   [
-    "2026-01-09",
-    218.2986115050601
-   ],
-   [
-    "2026-01-12",
-    218.64408137252252
-   ],
-   [
-    "2026-01-13",
-    218.2552961605608
-   ],
-   [
-    "2026-01-14",
-    217.32045357286154
-   ],
-   [
-    "2026-01-15",
-    217.97826404769168
-   ],
-   [
-    "2026-01-16",
-    217.85926315777266
-   ],
-   [
-    "2026-01-20",
-    213.54420763765773
-   ],
-   [
-    "2026-01-21",
-    216.10662000990777
-   ],
-   [
-    "2026-01-22",
-    217.29026260634504
-   ],
-   [
-    "2026-01-23",
-    217.01455272558619
-   ],
-   [
-    "2026-01-26",
-    217.9581612224605
-   ],
-   [
-    "2026-01-27",
-    218.78426246198472
-   ],
-   [
-    "2026-01-28",
-    218.64437520188034
-   ],
-   [
-    "2026-01-29",
-    218.31859190139218
-   ],
-   [
-    "2026-01-30",
-    217.08267216504188
-   ],
-   [
-    "2026-02-02",
-    218.31868984451143
-   ],
-   [
-    "2026-02-03",
-    216.66751576821537
-   ],
-   [
-    "2026-02-04",
-    215.6697202406022
-   ],
-   [
-    "2026-02-05",
-    212.91467823851823
-   ],
-   [
-    "2026-02-06",
-    217.43240255819276
-   ],
-   [
-    "2026-02-09",
-    218.45568778259724
-   ],
-   [
-    "2026-02-10",
-    217.8068880747404
-   ],
-   [
-    "2026-02-11",
-    217.62297538252193
-   ],
-   [
-    "2026-02-12",
-    214.17351666477882
-   ],
-   [
-    "2026-02-13",
-    214.54050953270195
-   ],
-   [
-    "2026-02-17",
-    214.73791388960052
-   ],
-   [
-    "2026-02-18",
-    215.96829983971176
-   ],
-   [
-    "2026-02-19",
-    215.47552352085987
-   ],
-   [
-    "2026-02-20",
-    216.79562536822695
-   ],
-   [
-    "2026-02-23",
-    214.29969188818475
-   ],
-   [
-    "2026-02-24",
-    216.04726647962718
-   ],
-   [
-    "2026-02-25",
-    217.7163886325304
-   ],
-   [
-    "2026-02-26",
-    216.9038525150257
-   ],
-   [
-    "2026-02-27",
-    215.78835384382393
-   ],
-   [
-    "2026-03-02",
-    216.03375032916722
-   ],
-   [
-    "2026-03-03",
-    213.80500567850697
-   ],
-   [
-    "2026-03-04",
-    215.4180309098455
-   ],
-   [
-    "2026-03-05",
-    213.97914854457775
-   ],
-   [
-    "2026-03-06",
-    211.01977270990653
-   ],
-   [
-    "2026-03-09",
-    212.79114747933275
-   ],
-   [
-    "2026-03-10",
-    212.26543778662466
-   ],
-   [
-    "2026-03-11",
-    212.04264167605405
-   ],
-   [
-    "2026-03-12",
-    208.66051885281246
-   ],
-   [
-    "2026-03-13",
-    207.4902944637158
-   ],
-   [
-    "2026-03-16",
-    209.5913702584012
-   ],
-   [
-    "2026-03-17",
-    210.25434723277309
-   ],
-   [
-    "2026-03-18",
-    207.4156128352687
-   ],
-   [
-    "2026-03-19",
-    206.9978854315612
-   ],
-   [
-    "2026-03-20",
-    203.72359798264128
-   ],
-   [
-    "2026-03-23",
-    206.25973711314583
-   ],
-   [
-    "2026-03-24",
-    205.60070234932476
-   ],
-   [
-    "2026-03-25",
-    206.8322636168673
-   ],
-   [
-    "2026-03-26",
-    203.35573586953464
-   ],
-   [
-    "2026-03-27",
-    199.9080523708284
-   ],
-   [
-    "2026-03-30",
-    199.0080408049213
-   ],
-   [
-    "2026-03-31",
-    204.85788948985393
-   ],
-   [
-    "2026-04-01",
-    202.1311390171615
-   ],
-   [
-    "2026-04-02",
-    202.47033695113754
-   ],
-   [
-    "2026-04-07",
-    203.53166804501916
-   ],
-   [
-    "2026-04-08",
-    208.65838402476675
-   ],
-   [
-    "2026-04-09",
-    209.80807740403768
-   ],
-   [
-    "2026-04-10",
-    209.45616374612558
-   ],
-   [
-    "2026-04-13",
-    211.7795664285541
-   ],
-   [
-    "2026-04-14",
-    214.17508885843856
-   ],
-   [
-    "2026-04-15",
-    215.71791403471977
-   ],
-   [
-    "2026-04-16",
-    216.26927262297153
-   ],
-   [
-    "2026-04-17",
-    219.0367419739502
-   ],
-   [
-    "2026-04-20",
-    218.77573374621466
-   ],
-   [
-    "2026-04-21",
-    217.33864101405794
-   ],
-   [
-    "2026-04-22",
-    219.40571389548208
-   ],
-   [
-    "2026-04-23",
-    218.46796524309931
-   ],
-   [
-    "2026-04-24",
-    219.96954828835032
-   ],
-   [
-    "2026-04-27",
-    220.17894987045125
-   ],
-   [
-    "2026-04-28",
-    218.96970851606866
-   ],
-   [
-    "2026-04-29",
-    218.7500623790231
-   ],
-   [
-    "2026-04-30",
-    221.26923922620225
-   ],
-   [
-    "2026-05-01",
-    221.90320203617415
-   ],
-   [
-    "2026-05-05",
-    222.88773495586867
-   ],
-   [
-    "2026-05-06",
-    226.0776302527744
-   ],
-   [
-    "2026-05-07",
-    224.89209292716313
-   ],
-   [
-    "2026-05-08",
-    226.66454488418307
-   ],
-   [
-    "2026-05-11",
-    227.03166942695444
-   ],
-   [
-    "2026-05-12",
-    226.47049813853317
-   ],
-   [
-    "2026-05-13",
-    227.7153195280046
-   ],
-   [
-    "2026-05-14",
-    229.42227351078816
-   ],
-   [
-    "2026-05-15",
-    226.37244311263422
-   ],
-   [
-    "2026-05-18",
-    226.13403528479998
-   ],
-   [
-    "2026-05-19",
-    224.57818248946734
-   ],
-   [
-    "2026-05-20",
-    227.26993330319692
-   ],
-   [
-    "2026-05-21",
-    227.82460277805842
-   ],
-   [
-    "2026-05-22",
-    228.84274839442153
-   ],
-   [
-    "2026-05-26",
-    230.47868625861904
-   ],
-   [
-    "2026-05-27",
-    230.4771987588379
-   ],
-   [
-    "2026-05-28",
-    231.9062541937897
-   ],
-   [
-    "2026-05-29",
-    232.33165513927912
-   ],
-   [
-    "2026-06-01",
-    232.86523570595241
-   ],
-   [
-    "2026-06-02",
-    233.39557736181183
-   ],
-   [
-    "2026-06-03",
-    231.61959859079454
-   ],
-   [
-    "2026-06-04",
-    232.77464217089135
-   ],
-   [
-    "2026-06-05",
-    226.4576624549374
-   ],
-   [
-    "2026-06-08",
-    227.2344732277678
-   ],
-   [
-    "2026-06-09",
-    226.7951329698127
-   ],
-   [
-    "2026-06-10",
-    223.11623411580558
-   ],
-   [
-    "2026-06-11",
-    227.3226195857695
-   ],
-   [
-    "2026-06-12",
-    228.47243292470017
-   ],
-   [
-    "2026-06-15",
-    232.0836025547991
-   ],
-   [
-    "2026-06-16",
-    230.69358199313763
-   ],
-   [
-    "2026-06-17",
-    227.9580459035907
-   ],
-   [
-    "2026-06-18",
-    230.56033080306105
-   ],
-   [
-    "2026-06-22",
-    229.79628373803052
-   ],
-   [
-    "2026-06-23",
-    226.67507734231123
-   ],
-   [
-    "2026-06-24",
-    226.5756067924269
-   ],
-   [
-    "2026-06-25",
-    226.7153597960632
-   ],
-   [
-    "2026-06-26",
-    226.82771401340722
-   ],
-   [
-    "2026-06-29",
-    229.48287713090582
-   ],
-   [
-    "2026-06-30",
-    231.2226280846715
-   ],
-   [
-    "2026-07-01",
-    227.24039683263078
-   ],
-   [
-    "2026-07-02",
-    227.0773695635884
-   ],
-   [
-    "2026-07-06",
-    228.69280010774378
-   ],
-   [
-    "2026-07-07",
-    227.47208084515935
-   ],
-   [
-    "2026-07-08",
-    226.6042407003006
-   ],
-   [
-    "2026-07-09",
-    228.5768990165023
-   ],
-   [
-    "2026-07-10",
-    229.2901964950421
-   ],
-   [
-    "2026-07-13",
-    227.47385339447484
-   ],
-   [
-    "2026-07-14",
-    228.35419592050545
-   ],
-   [
-    "2026-07-15",
-    229.16165121868352
-   ],
-   [
-    "2026-07-16",
-    228.05416240637192
-   ],
-   [
-    "2026-07-17",
-    225.859817255781
-   ],
-   [
-    "2026-07-20",
-    225.27258348455808
-   ],
-   [
-    "2026-07-21",
-    227.33609086167576
-   ],
-   [
-    "2026-07-22",
-    226.9032343188357
-   ],
-   [
-    "2026-07-23",
-    224.2049415808585
-   ],
-   [
-    "2026-07-24",
-    224.26858791827965
-   ],
-   [
-    "2026-07-27",
-    224.50811841577809
-   ],
-   [
-    "2026-07-28",
-    224.96328544600237
-   ],
-   [
-    "2026-07-29",
-    221.5602507341814
-   ],
-   [
-    "2026-07-30",
-    225.12848704220505
-   ],
-   [
-    "2026-07-31",
-    226.46059330377417
-   ],
-   [
-    "2026-08-03",
-    229.88955450358287
-   ],
-   [
-    "2026-08-04",
-    234.05492722500526
-   ],
-   [
-    "2026-08-05",
-    233.5328996346011
-   ],
-   [
-    "2026-08-06",
-    233.06064522897563
-   ],
-   [
-    "2026-08-07",
-    234.73291552118067
-   ],
-   [
-    "2026-08-10",
-    234.523400192091
-   ],
-   [
-    "2026-08-11",
-    233.91413954137442
-   ],
-   [
-    "2026-08-12",
-    234.59668919778838
-   ],
-   [
-    "2026-08-13",
-    236.09283899000738
-   ],
-   [
-    "2026-08-14",
-    235.82022090528665
-   ],
-   [
-    "2026-08-17",
-    234.630084026892
-   ],
-   [
-    "2026-08-18",
-    232.8400928261482
-   ],
-   [
-    "2026-08-19",
-    233.4692769311708
-   ],
-   [
-    "2026-08-20",
-    231.38967480626857
-   ],
-   [
-    "2026-08-21",
-    232.57503761850685
-   ],
-   [
-    "2026-08-24",
-    231.77698864869626
-   ],
-   [
-    "2026-08-25",
-    232.49659640279918
-   ],
-   [
-    "2026-08-26",
-    232.43753505960743
-   ],
-   [
-    "2026-08-27",
-    233.96412543207092
-   ],
-   [
-    "2026-08-28",
-    233.1359194899063
-   ],
-   [
-    "2026-09-01",
-    230.4942301600701
-   ],
-   [
-    "2026-09-02",
-    231.60585492078445
-   ],
-   [
-    "2026-09-03",
-    234.1058584753367
-   ],
-   [
-    "2026-09-04",
-    233.27027872801963
-   ],
-   [
-    "2026-09-08",
-    231.87960743706708
-   ],
-   [
-    "2026-09-09",
-    230.61674876875605
-   ],
-   [
-    "2026-09-10",
-    229.14506015709063
-   ],
-   [
-    "2026-09-11",
-    231.0691269880573
-   ],
-   [
-    "2026-09-14",
-    229.99316591957037
-   ],
-   [
-    "2026-09-15",
-    228.866840816533
-   ],
-   [
-    "2026-09-16",
-    227.85518783721164
-   ],
-   [
-    "2026-09-17",
-    230.3560658494262
-   ],
-   [
-    "2026-09-18",
-    230.57156057820674
-   ],
-   [
-    "2026-09-21",
-    233.81182799488496
-   ],
-   [
-    "2026-09-22",
-    233.89665038812834
-   ],
-   [
-    "2026-09-23",
-    231.995059482482
-   ],
-   [
-    "2026-09-24",
-    231.91517659333107
-   ],
-   [
-    "2026-09-25",
-    233.001182107939
-   ],
-   [
-    "2026-09-28",
-    231.10419983051287
-   ],
-   [
-    "2026-09-29",
-    230.653995938372
-   ],
-   [
-    "2026-09-30",
-    230.02958589950575
-   ],
-   [
-    "2026-10-01",
-    230.55745108565554
-   ],
-   [
-    "2026-10-02",
-    232.26153272957575
-   ],
-   [
-    "2026-10-05",
-    233.7859960428607
-   ],
-   [
-    "2026-10-06",
-    235.04890197915353
-   ],
-   [
-    "2026-10-07",
-    234.237617974454
-   ],
-   [
-    "2026-10-08",
-    233.30842398928877
-   ],
-   [
-    "2026-10-09",
-    234.73232467140886
-   ],
-   [
-    "2026-10-12",
-    234.53122304307
-   ],
-   [
-    "2026-10-13",
-    234.41508561191978
-   ],
-   [
-    "2026-10-14",
-    231.6706593237584
-   ],
-   [
-    "2026-10-15",
-    232.74872381743296
-   ],
-   [
-    "2026-10-16",
-    230.12048222840355
-   ],
-   [
-    "2026-10-19",
-    230.99144206005752
-   ],
-   [
-    "2026-10-20",
-    231.93689623094338
-   ],
-   [
-    "2026-10-21",
-    233.23891642213113
-   ],
-   [
-    "2026-10-22",
-    230.65784827888427
-   ],
-   [
-    "2026-10-23",
-    229.48144274918687
-   ],
-   [
-    "2026-10-26",
-    231.02538047095123
-   ],
-   [
-    "2026-10-27",
-    232.4243709266911
-   ],
-   [
-    "2026-10-28",
-    233.08642991301812
-   ],
-   [
-    "2026-10-29",
-    232.58576745036325
-   ],
-   [
-    "2026-10-30",
-    228.44887368794292
-   ],
-   [
-    "2026-11-02",
-    227.47782390494154
-   ],
-   [
-    "2026-11-03",
-    228.2750929530533
-   ],
-   [
-    "2026-11-04",
-    231.79015278161253
-   ],
-   [
-    "2026-11-05",
-    221.63691940057362
-   ],
-   [
-    "2026-11-06",
-    222.54448828408994
-   ],
-   [
-    "2026-11-09",
-    228.07725281545493
-   ],
-   [
-    "2026-11-10",
-    227.20326783296917
-   ],
-   [
-    "2026-11-11",
-    230.09791176711977
-   ],
-   [
-    "2026-11-12",
-    229.02901726190393
-   ],
-   [
-    "2026-11-13",
-    228.11126212832127
-   ],
-   [
-    "2026-11-16",
-    223.72550244200764
-   ],
-   [
-    "2026-11-17",
-    221.35090084302783
-   ],
-   [
-    "2026-11-18",
-    220.99362580299982
-   ],
-   [
-    "2026-11-19",
-    216.49891341876136
-   ],
-   [
-    "2026-11-20",
-    208.60565678096785
-   ],
-   [
-    "2026-11-23",
-    218.23898963078125
-   ],
-   [
-    "2026-11-24",
-    217.26309487965088
-   ],
-   [
-    "2026-11-25",
-    217.01307089020477
-   ],
-   [
-    "2026-11-27",
-    220.52574368568588
-   ],
-   [
-    "2026-11-30",
-    221.95673456506785
-   ],
-   [
-    "2026-12-01",
-    223.76199332391562
-   ],
-   [
-    "2026-12-02",
-    223.82077105921692
-   ],
-   [
-    "2026-12-03",
-    224.05902532120825
-   ],
-   [
-    "2026-12-04",
-    221.01078408037367
-   ],
-   [
-    "2026-12-07",
-    218.53741603353538
-   ],
-   [
-    "2026-12-08",
-    219.54462582257253
-   ],
-   [
-    "2026-12-09",
-    219.6881077811629
-   ],
-   [
-    "2026-12-10",
-    213.25193394867523
-   ],
-   [
-    "2026-12-11",
-    213.76561874030116
-   ],
-   [
-    "2026-12-14",
-    211.43124219378734
-   ],
-   [
-    "2026-12-15",
-    208.75455092346812
-   ],
-   [
-    "2026-12-16",
-    211.0834680180903
-   ],
-   [
-    "2026-12-17",
-    217.5672170742054
-   ],
-   [
-    "2026-12-18",
-    220.6424719666079
-   ]
-  ],
-  "monthly": [
-   [
-    "2026-01-30",
-    217.08267216504188
-   ],
-   [
-    "2026-02-27",
-    215.78835384382393
-   ],
-   [
-    "2026-03-31",
-    204.85788948985393
-   ],
-   [
-    "2026-04-30",
-    221.26923922620225
-   ],
-   [
-    "2026-05-29",
-    232.33165513927912
-   ],
-   [
-    "2026-06-30",
-    231.2226280846715
-   ],
-   [
-    "2026-07-31",
-    226.46059330377417
-   ],
-   [
-    "2026-08-28",
-    233.1359194899063
-   ],
-   [
-    "2026-09-30",
-    230.02958589950575
-   ],
-   [
-    "2026-10-30",
-    228.44887368794292
-   ],
-   [
-    "2026-11-30",
-    221.95673456506785
-   ],
-   [
-    "2026-12-18",
-    220.6424719666079
-   ]
-  ],
-  "cur": 220.6424719666079,
-  "when": "21 Dec 2026, 07:01 UTC",
-  "stale": false
+  "usdeur": 1.0696331,
+  "nokeur": 10.6629,
+  "hkdeur": 8.37559,
+  "wt": 3.741189115351019
  }
 }
