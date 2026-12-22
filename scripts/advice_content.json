@@ -1,20 +1,20 @@
 {
-  "reviewed": "2 Dec 2026",
-  "next": "16 Dec 2026",
+  "reviewed": "22 Dec 2026",
+  "next": "5 Jan 2027",
   "entries": [
     {
       "tick": "WEB.BR",
       "name": "Warehouses Estates Belgium",
       "verdict": "Reduce",
       "lines": [
-        "Trades ~31% below EPRA NAV (€54.67 at 30 Jun) with an 8.9% yield — but the dividend has been flat at €3.35 for three years and FY2026 is guided 'equal'.",
-        "Debt ratio 47.65%, right under the 50% target; H1 rents −3.4% after the Leen Bakker bankruptcy and two tenant departures.",
-        "On 1 Dec the board approved a €649,870/year related-party maintenance contract with W.TEAM (majority-shareholder linked) — a governance flag on top of the concentration risk."
+        "Trades ~32% below EPRA NAV (€54.67 at 30 Jun) with a ~8.8% yield — but the dividend has been flat at €3.35 for three years and FY2026 is guided 'equal'.",
+        "Debt ratio 47.65% against the 50% target, H1 rents −3.4%, and only ~€6.8m of assets earmarked for sale.",
+        "No new news since the 1 Dec related-party W.TEAM maintenance contract (€649,870/year) — the governance overhang is unchanged."
       ],
       "sources": [
-        ["WEB H1 2026 report", "https://w-e-b.be/wp-content/uploads/2026/09/WEB-SA-RFS-2026-VF.pdf"],
-        ["Ideal Investisseur — W.TEAM contract, 1 Dec", "https://www.ideal-investisseur.fr/en/stock-news/warehouses-estates-belgium-entrusts-maintenance-of-its-buildings-to-w-team-for-eur649-870-per-year/30712.html"],
-        ["MarketScreener — dividend history", "https://www.marketscreener.com/quote/stock/WAREHOUSES-ESTATES-BELGIU-6107/valuation-dividend/"]
+        ["WEB — W.TEAM contract, 1 Dec", "https://files.webdisclosure.com/1450613/WEB_ComPresse_20261201_WTEAM.pdf"],
+        ["WEB H1 2026 report", "https://lesechos-comfi.lesechos.fr/press-release/warehouse-estates-belgium-sa-ebr-web-web-sa-resultats-semestriels-statutaires-au-30062026-jzBJYj7hI02"],
+        ["De Aandeelhouder — WEB analysis, 22 Sep", "https://www.deaandeelhouder.be/nieuws/2026/09/22/beursblik-gemengd-beeld-bij-warehouses-estates-belgium/"]
       ]
     },
     {
@@ -22,14 +22,14 @@
       "name": "NN Group",
       "verdict": "Reduce",
       "lines": [
-        "Quality intact: ~4.7% yield, Solvency II 224%, price/book ~1.0, €350m buyback completing in December, H1 operating result +4%, interim dividend +12%.",
-        "The reduce verdict is a diversification call — a second large rate-sensitive European financial — not a quality call.",
-        "CEO handover 1 Mar 2027 (Bosklopper); NN reports semi-annually, next results 2027."
+        "Quality intact: ~4.9% yield, Solvency II 224%, Fitch affirmed AA−/A+ stable (7 Dec), €350m buyback completing 31 Dec.",
+        "Completed the SGV acquisition (15 Dec) and trades near its 2026 high with no new negative catalyst.",
+        "The reduce verdict stays a diversification call — a second large rate-sensitive European financial — not a quality call. CEO handover 1 Mar 2027."
       ],
       "sources": [
-        ["NN Group H1 2026 results", "https://www.nn-group.com/news/continued-strong-commercial-performance-in-the-first-half-of-2026-resulting-in-5-growth-in-operating-capital-generation/"],
-        ["NN CEO succession", "https://www.nn-group.com/news/tjeerd-bosklopper-to-succeed-david-knibbe-as-ceo-of-nn-group/"],
-        ["StockAnalysis — NN statistics", "https://stockanalysis.com/quote/ams/NN/statistics/"]
+        ["NN Group — credit ratings", "https://www.nn-group.com/investors/debt-credit-ratings/credit-ratings"],
+        ["NN — SGV acquisition completed, 15 Dec", "https://press.news/en/article/278631-nationale-nederlanden-rondt-overname-sgv-af"],
+        ["NN — share buyback programmes", "https://www.nn-group.com/investors/share-information/share-buyback-programmes"]
       ]
     },
     {
@@ -37,14 +37,14 @@
       "name": "Shell",
       "verdict": "Reduce",
       "lines": [
-        "Cash machine intact: Q3 adjusted earnings $10.8bn, $5bn buyback running to 29 Jan 2027, dividend +9% y/y (~2.95% yield).",
-        "Q4 books a ~$6.4bn non-cash Dutch pension charge; record refining margins are the cyclical number that mean-reverts.",
-        "Reduce is a sizing call on a commodity-cycle bet, not a quality call."
+        "Cash machine intact: Q3 adjusted earnings $10.8bn, $5bn buyback running to 29 Jan 2027, Q3 dividend (€0.3605, +9% y/y) paid 21 Dec.",
+        "Dutch Supreme Court advocate-general advised against a fixed emissions target (18 Dec) — a mild positive; Q4 still books a ~$6.4bn non-cash pension charge.",
+        "Brent whipsawed from ~$101 (8 Dec) to ~$83 (15 Dec) to ~$92 (17 Dec); the reduce verdict is a sizing call on that volatility. Results 4 Feb."
       ],
       "sources": [
-        ["Shell Q3 2026 results (SEC)", "https://www.sec.gov/Archives/edgar/data/1306965/000162828026068044/quarterlyexhibit992-q32026.htm"],
-        ["Shell Q3 interim dividend, 29 Oct", "https://www.investegate.co.uk/announcement/gnw/shell--shel/shell-plc-third-quarter-2026-interim-dividend/9847164"],
-        ["Kalkine — buyback, 1 Dec", "https://kalkine.co.uk/news/announcements/shell-plc-shel-buys-back-2050400-shares-across-six-venues-on-1-december-2026"]
+        ["Investegate — buyback, 17 Dec", "https://www.investegate.co.uk/index.php/announcement/gnw/shell--shel/transaction-in-own-shares/9929029"],
+        ["Energy News — Dutch court adviser opinion, 18 Dec", "https://energynews.oedigital.com/oil-gas/2026/12/18/dutch-court-adviser-backs-shell-in-emissions-case-rejects-fixed-cut-target"],
+        ["Shell — Q3 dividend EUR equivalent, 7 Dec", "https://shell.gcs-web.com/news-releases/news-release-details/shell-plc-third-quarter-2026-euro-and-gbp-equivalent-dividend"]
       ]
     },
     {
@@ -52,14 +52,14 @@
       "name": "BYD",
       "verdict": "Reduce",
       "lines": [
-        "Record November: 500,170 NEVs (+4.2%), exports +31% — yet the H-share fell 6.9% on 2 Dec and sits near three-year lows.",
-        "EU risks are compounding: the hybrid import quota started 1 Dec, and a Dutch court granted an EU-wide injunction against the Ti7 (BYD is appealing).",
-        "Q3 profit +28% but below expectations; the domestic price war is still compressing margins. Reduce toward a calmer single-stock size."
+        "Record November (500,170 NEVs, exports +31%, overseas +84% YTD), but the EU hybrid quota (191,780 units) runs 1 Dec 2026–18 Jun 2027.",
+        "Analysts put only ~28% odds on a BYD EU price-undertaking deal in H1 2027; the Ti7 injunction carries a €100k/day penalty (capped €10m) from 1 Dec, and China cut the export rebate 13%→9%.",
+        "At ~9x forward earnings much is priced in — but the EU profit pool is being fenced, and the stock is −43% YTD. Reduce toward a calmer single-stock size."
       ],
       "sources": [
-        ["HKEX — BYD November sales, 1 Dec", "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1201/2026120103291.pdf"],
-        ["EU IP Helpdesk — Ti7 injunction, 27 Nov", "https://intellectual-property-helpdesk.ec.europa.eu/news-events/news/dutch-court-grants-preliminary-eu-wide-injunction-against-byd-over-land-rover-defender-design-rights-2026-11-27_en"],
-        ["Electrive — EU hybrid quota, 24 Nov", "https://www.electrive.com/2026/11/24/eu-introduces-import-quotas-for-hybrids-from-china-and-other-countries/"]
+        ["East Asia Brief — EU hybrid quota", "https://eastasiabrief.com/trade-policy/china-eu-negotiate-clean-tech-trade-191-780-unit-2284"],
+        ["Ainvest — BYD EU price floor odds, Dec", "https://www.ainvest.com/news/byds-eu-price-floor-a-28-percent-bet-on-a-deal-by-mid-2027-2612/"],
+        ["Motor1 — Ti7 injunction penalty", "https://www.motor1.com/news/819023/byd-ti7-defender-design-rights/"]
       ]
     },
     {
@@ -67,14 +67,14 @@
       "name": "Groupe Bruxelles Lambert",
       "verdict": "Keep",
       "lines": [
-        "Discount to the 30 Sep NAV narrowed to ~18% (from 28%) — much of the easy re-rating has happened; yield ~6.3%.",
-        "9th €500m buyback approved; Recordati take-private closed 24–25 Nov (GBL's largest private deal, €1.4bn equity).",
-        "42% of NAV now sits in direct private assets — the reason the discount has persisted for years. Keep."
+        "The discount has roughly halved: ~15.8% vs the 30 Sep NAV (€99.21) — the easy re-rating has happened.",
+        "€995m returned to shareholders YTD (€665m dividends + €330m buybacks through 4 Dec); the 8th buyback envelope is 95.3% done and a 9th (€500m) is approved.",
+        "€2.4bn deployed in 2026 including the Recordati take-private (€1.4bn); 42% of NAV in private assets keeps the discount structural. Yield ~6.1%."
       ],
       "sources": [
-        ["GBL 9M 2026 results", "https://www.gbl.com/en/media/4401/results-sept-2026-en.pdf"],
-        ["EuropaWire — Recordati closing, 25 Nov", "https://news.europawire.eu/gbl-and-cvc-complete-recordati-take-private-as-gbl-commits-e1-4-billion-in-its-largest-private-investment/eu-press-release/2026/11/25/17/44/03/189584/"],
-        ["Opulion — GBL discount analysis", "https://opulion.com/en/journal/gbl-discount-price-of-unlisted-assets"]
+        ["GBL — investor presentation, 8 Dec", "https://www.gbl.com/en/media/4410/20261208%20-%20Investor%20presentation.pdf"],
+        ["GBL — share buybacks, 21 Dec", "https://www.gbl.com/en/media/4412/20261221-Transactions%20on%20GBL%20shares.pdf"],
+        ["Opulion — GBL discount analysis, Dec", "https://opulion.com/en/journal/gbl-its-unlisted-assets-gained-190m-its-listed-ones-lost-523m"]
       ]
     },
     {
@@ -82,29 +82,14 @@
       "name": "Care Property Invest",
       "verdict": "Keep",
       "lines": [
-        "~7.5% yield but the dividend is frozen at €1.00 for a fifth year; ~22% discount to EPRA NTA (€17.12 at 30 Sep).",
-        "Statutory debt ratio 49.05% against the 50% policy; Q3 raised the adjusted-EPS guidance (≥€1.13) and kept occupancy at 100%.",
-        "Korian Bussum (31 units, NL) acquired 23 Nov. Keep — the balance sheet, not the business, is the risk."
+        "Operations are the best of the REIT sleeve: 100% occupancy, rents +12%, adjusted EPS guidance raised to ≥€1.13; the Annadal care home (Retie, €13.6m, fully let) closed 22 Dec.",
+        "But the dividend stays frozen at €1.00 for a fifth year and the statutory debt ratio (49.05%) sits against a 50% policy cap — a dilutive capital raise is the overhang.",
+        "Keep — the balance sheet, not the business, is the risk."
       ],
       "sources": [
-        ["CPINV Q3 2026 report", "https://carepropertyinvest.be/content/uploads/2026/11/Tussentijdsfinancieelverslag-Q3-2026-CarePropertyInvest.pdf"],
-        ["Euronext — Korian Bussum, 23 Nov", "https://live.euronext.com/pt/node/12925501"],
-        ["Quartr — CPINV Q3 2026", "https://quartr.com/events/care-property-invest-nv-cpinv-q3-2026_F6pKdFzj"]
-      ]
-    },
-    {
-      "tick": "KBCA.BR",
-      "name": "KBC Ancora",
-      "verdict": "Keep",
-      "lines": [
-        "Discount to its KBC stake compressed from 31.5% (Jun) to ~19% — the cheap-proxy argument is largely spent; yield ~4.7%.",
-        "KBC Group: 9M profit +11%, CET1 14.6%, €1 interim dividend paid in November; the Ethias decision still hangs on the Belgian budget deadlock.",
-        "KBCA expects to be debt-free by May 2027, after which buybacks are intended. Keep as the Belgian bank exposure."
-      ],
-      "sources": [
-        ["KBC Group Q3 2026", "https://newsroom.kbc.com/kbc-group-third-quarter-result-of-1-142-million-euros"],
-        ["KBC Ancora FY2025/26 release", "https://live.euronext.com/en/products/equities/company-news/2026-08-28-kbc-ancora-closes-financial-year-20252026-profit-eur-3894"],
-        ["Capital.com — KBC on Ethias, 12 Nov", "https://capital.com/en-sg/news/kbc-ceo-says-waiting-on-belgian-budget-for-clarity-on"]
+        ["CPINV — Annadal closing, 22 Dec", "https://carepropertyinvest.be/content/uploads/2026/12/PressRelease-closing-Retie-Korian-ENG.pdf"],
+        ["CPINV Q3 2026 report", "https://www.deaandeelhouder.be/nieuws/2026/11/04/care-property-invest-verhoogt-outlook-2/"],
+        ["CPINV Q3 presentation, Nov", "https://carepropertyinvest.be/content/uploads/2026/11/2026-Q3-Kernpresentatie-FR.pdf"]
       ]
     },
     {
@@ -112,14 +97,29 @@
       "name": "Berkshire Hathaway",
       "verdict": "Keep",
       "lines": [
-        "Warren Buffett died on 1 Dec at 96; the stock fell just ~0.8% — the succession (Abel CEO, Howard Buffett chairman) was already in place.",
-        "Record $377B cash, $9.6B of Q3 buybacks, but operating profit −5.8% and the stock trades at 1.6x book vs a 1.4x ten-year average.",
-        "Keep as the only internally diversified, non-European position — with a slow post-Buffett de-rating as the watch item."
+        "Hit a 52-week high (~$597) in mid-December; cash and T-bills $377B; record $9.65bn Q3 buybacks under Abel.",
+        "The debate is now whether the post-Buffett premium unwinds: ~1.6x book vs a 1.4x ten-year average, and activist pressure for a dividend is growing.",
+        "Keep as the only internally diversified, non-European position; a slow de-rating is the watch item, not a crisis."
       ],
       "sources": [
         ["CNBC — Buffett dies at 96, 2 Dec", "https://www.cnbc.com/2026/12/02/warren-buffetts-death-berkshire-stock.html"],
-        ["CNBC — Berkshire Q3 2026", "https://www.cnbc.com/2026/11/07/berkshire-hathaway-q3-2026-earnings-buybacks.html"],
-        ["Yahoo Finance — Q3 13F moves, 17 Nov", "https://finance.yahoo.com/markets/stocks/articles/berkshire-boosts-lennar-starts-bending-230247468.html"]
+        ["Fortune — Abel and activist pressure, 20 Dec", "https://fortune.com/2026/12/20/warren-buffett-greg-abel-activist-investor-berkshire-hathaway/"],
+        ["Motley Fool — Abel's buybacks, 12 Dec", "https://www.fool.com/investing/2026/12/12/greg-abel-buying-back-berkshire-stock-faster-than-warren-buffett-what-means-2027/"]
+      ]
+    },
+    {
+      "tick": "KBCA.BR",
+      "name": "KBC Ancora",
+      "verdict": "Keep",
+      "lines": [
+        "The −6% move since early December is not a KBCA event: it mirrors KBC (52-week low on 15 Dec) as the rate curve flattened; the ~19% discount to the look-through KBC stake is unchanged.",
+        "KBC Group: 9M profit +11%, CET1 14.6%; the Ethias decision still awaits clarity (expected by end-2026).",
+        "The €100m bond matures May 2027 — debt-free by mid-2027, then buybacks. New Cera/KBCA CEO starts 1 Feb 2027."
+      ],
+      "sources": [
+        ["KBC Group — Q3 2026", "https://newsroom.kbc.com/kbc-group-third-quarter-result-of-1-142-million-euros"],
+        ["Euronext — Cera/KBC Ancora CEO, 11 Dec", "https://live.euronext.com/de/node/12930042"],
+        ["GVA — Brussels bourse, 15 Dec", "https://www.gva.be/economie/brusselse-beurs-boekt-vierde-verlies-op-rij/166210035.html"]
       ]
     },
     {
@@ -127,14 +127,14 @@
       "name": "Xior Student Housing",
       "verdict": "Review",
       "lines": [
-        "Widest REIT discount of the group (~34% to EPRA NTA €38.69), forward yield ~7.2%, dividend guided +4% for 2026 and again for 2027.",
-        "Operationally the best of the five (record 98.5% occupancy, like-for-like rents +4.6%) — but LTV 51.3% is above its own <50% target and no 2026 disposal is signed.",
-        "Founder Teunissen just became the largest shareholder (30 Nov). Review: conviction position, or sell into strength."
+        "Still no signed disposal: LTV 51.31% vs its own <50% target, with the CFO leaving 31 Dec (replacement by 1 Feb 2027).",
+        "The ~33% discount to EPRA NTA (€38.69) now prices a grim scenario: +100 bp on cap rates would cut NTA to roughly €25 — the stock is around €26.",
+        "Operationally it remains the best (98.5% occupancy, rents +4.6%, dividend +4% guided for 2026 and 2027). Review: signed disposals are the catalyst."
       ],
       "sources": [
-        ["Xior 9M 2026 release", "https://xior.prezly.com/9m-2026-sterke-operationele-prestaties"],
-        ["Made in Limburg — Aloxe stake shift, 30 Nov", "https://www.made-in.be/limburg/teunissen-trekt-laken-van-beursgenoteerd-bedrijf-naar-zich-toe/"],
-        ["StockAnalysis — Xior quote", "https://stockanalysis.com/quote/ebr/XIOR/"]
+        ["Xior — 9M 2026 release", "https://xior.prezly.com/9m-2026-strong-operational-performance"],
+        ["Xior — CFO succession, 29 Oct", "https://xior.prezly.com/xior-student-housing-appoints-frederic-renard-as-new-cfo"],
+        ["Ainvest — Xior de-rating analysis, Dec", "https://www.ainvest.com/news/xiors-37-percent-fall-is-a-de-rating-not-a-bargain-2612/"]
       ]
     },
     {
@@ -142,14 +142,14 @@
       "name": "Sofina",
       "verdict": "Keep",
       "lines": [
-        "~15% discount to the 30 Jun NAV (€326.48) — treat it as an upper bound, since the NAV is five months old; yield 1.3%.",
-        "ByteDance's $6bn buyback implies a ~$400bn valuation; Sofina's stake is worth roughly €600m (press estimates).",
-        "H1: NAV +6.8% per share, €733m invested. This is the growth sleeve, not the income sleeve. Keep."
+        "Discount compressed to ~12% vs the 30 Jun NAV (€326.48 — six months stale, treat as a bound); the big re-rating has happened.",
+        "Deal flow continues: named frontrunner for a minority stake in India's Hocco (unconfirmed) and a returning investor in Grasper Global's round (14 Dec).",
+        "92% unlisted (ByteDance the only >5% position) keeps the discount structural. Yield 1.3% — this is the growth sleeve."
       ],
       "sources": [
-        ["Sofina H1 2026 results", "https://www.sofinagroup.com/~/media/Files/S/Sofina-Corp/news-alerts-pdfs/2026/2026-half-year-results.pdf"],
-        ["Beursduivel/De Tijd — ByteDance stake, 13 Nov", "https://www.beursduivel.be/artikelen/liveblog.aspx?datum=20261113"],
-        ["Economic Times — Hocco bidding, 20 Nov", "https://economictimes.indiatimes.com/industry/cons-products/fmcg/chryscapital-among-3-pe-funds-in-final-race-to-buy-minority-stake-in-hocco-ice-cream/articleshow/136009230.cms"]
+        ["Moneycontrol — Hocco stake reports, 1 Dec", "https://www.moneycontrol.com/news/business/companies/sofina-emerges-as-frontrunner-to-pick-up-minority-stake-in-ice-cream-maker-hocco-14092489.html"],
+        ["MarketScreener — Grasper Global round, 14 Dec", "https://www.marketscreener.com/news/grasper-global-pvt-ltd-announced-that-it-has-received-funding-from-asiana-fund-sofina-societe-ano-ce7850ded88af72d"],
+        ["Sofina — H1 2026 results", "https://www.sofinagroup.com/~/media/Files/S/Sofina-Corp/annual-report/2026/halfjaarlijks-verslag-2026.pdf"]
       ]
     },
     {
@@ -157,14 +157,14 @@
       "name": "Xiaomi",
       "verdict": "Review",
       "lines": [
-        "Q3 (24 Nov): revenue −5.2%, adjusted profit −57% on the DRAM cost shock; the EV unit still lost RMB 3.4bn.",
-        "But November deliveries held above 50k for a second straight month and Germany is confirmed as the first EU market (targeted Q3 2027).",
+        "November deliveries hit a record 51,254 (+10.8%); Jan–Nov 387,912 = 70.5% of the 550k target. Germany is confirmed as the first EU market.",
+        "But the DRAM cost shock persists: Q3 adjusted profit −56.8%, S&P cut the outlook to Stable (15 Dec), Goldman cut its target, and memory costs are seen high into H1 2028.",
         "No dividend. Review: hold only as a declared 2027-Europe bet — the phone business must keep funding the car."
       ],
       "sources": [
-        ["Reuters — Xiaomi Q3, 24 Nov", "https://trnews.fnguide.com/Home/OriginalArticle?id=20261124:nL2N4750BV"],
-        ["CnEVPost — November deliveries, 1 Dec", "https://cnevpost.com/2026/12/01/xiaomi-auto-deliveries-nov-2026/"],
-        ["China Daily — Germany launch plan, 26 Nov", "http://www.chinadaily.com.cn/a/202611/26/WS6b072b71e4b03ebf8519ea83.html"]
+        ["CnEVPost — Xiaomi November deliveries, 8 Dec", "https://cnevpost.com/2026/12/08/xiaomi-auto-delivers-51254-vehicles-nov-2026/"],
+        ["TechNode — S&P outlook cut, 15 Dec", "https://technode.global/2026/12/15/sp-revises-xiaomi-outlook-to-stable-on-profit-pressure/"],
+        ["Akka — Xiaomi Q3 earnings", "https://www.akka.app/post/xiaomi-earnings"]
       ]
     },
     {
@@ -172,14 +172,14 @@
       "name": "Franklin FTSE China ETF",
       "verdict": "Review",
       "lines": [
-        "Accumulating, TER 0.19%, physical sampling, TOB 0.12% — the structure is fine; the market is not: −17.2% YTD.",
-        "October was the CSI 300's worst month since 2016; the 27 Nov 'national team' pledge sparked the biggest rally in two years — support, not earnings, is the thesis now.",
-        "Top two names (Tencent, Alibaba) are ~20% of the fund, and this position stacks onto the BYD + Xiaomi China exposure. Review the total China weight."
+        "China's policy engine is on (Politburo 7 Dec, CEWC 9–10 Dec: RRR/rate cuts pledged) but the CSI 300 is still −2.1% since 2 Dec; the ETF is −22.2% YTD near a 52-week low.",
+        "Active foreign funds sold $276m in the rally week — policy is a floor, not an earnings catalyst; Tencent + Alibaba are ~19% of the fund.",
+        "At ~10x earnings this is a policy bet; keep it small or fold it into the total China exposure decision."
       ],
       "sources": [
-        ["Franklin factsheet, 31 Oct", "https://www.franklintempleton.ie/download/en-ie/factsheet/ab21f2c0-da81-4b7f-a7e9-b70b80e23e8a/Factsheet-FranklinFTSEChinaUCITSETF-27852-FF-LU-en-GB.PDF"],
-        ["Zawya/Reuters — worst month since 2016, 30 Oct", "https://www.zawya.com/en/capital-markets/china-and-asia-pacific/china-stocks-post-biggest-monthly-loss-since-2016-on-ai-selloff-1857506"],
-        ["Zawya/Reuters — national team rally, 27 Nov", "https://www.zawya.com/en/capital-markets/china-stocks-surge-most-in-two-years-as-beijing-vows-stronger-market-support-2579624"]
+        ["CGTN — market stabilisation framework, 12 Dec", "https://news.cgtn.com/news/2026-12-12/China-strengthens-capital-market-stabilization-framework-1SOqnRCIcvK/p.html"],
+        ["Fidelity/Reuters — foreign fund flows, 18 Dec", "https://www.fidelity.com/news/article/international/202612180334RTRSNEWSCOMBINED_KCN3XN0XT-OUSBS_1"],
+        ["FT — FLXC holdings and stats", "https://markets.ft.com/data/etfs/tearsheet/holdings?s=FLXC:LSE:USD"]
       ]
     },
     {
@@ -187,14 +187,14 @@
       "name": "Aedifica (ex-Cofinimmo)",
       "verdict": "Keep",
       "lines": [
-        "Narrowest REIT discount (~15% to EPRA NTA €79.19); dividend +5% to €4.20 (~6.3% yield); 9M EPRA earnings +5%.",
-        "Investor Day (25 Nov): €1.5–2.5bn disposal plan — ~€300m Belgian care homes targeted Q1 2027, ~€900m offices during 2027.",
-        "Watch item: the €500m bond priced at 4.50% vs a 1.9% portfolio average — refinancing slowly reprices the earnings base."
+        "Narrowest REIT discount (~17% to EPRA NTA €79.19), 99.2% occupancy, EPRA LTV 42.2% — the quality leader of the sleeve.",
+        "The Amsterdam delisting (effective 4 Jan 2027, Brussels stays) is a non-event; the Limerick cancer centre (€26.5m) completed 8 Dec.",
+        "The story now hinges on the €1.5–2.5bn disposal plan (no sale announced yet) while the 1.9% average debt cost rolls toward 3–4%."
       ],
       "sources": [
-        ["Aedifica Q3 2026 report, 18 Nov", "https://6ix.com/news/aedifica-nvsa-interim-financial-report-q3-2026"],
-        ["Ideal Investisseur — Investor Day, 25 Nov", "https://www.ideal-investisseur.fr/en/stock-news/aedifica-unlocks-up-to-eur2-5-billion-in-possible-disposals-with-care-homes-leading-the-way/30241.html"],
-        ["Property Magazine — €500m bond", "https://property-magazine.eu/aedifica-issues-500m-sustainability-bond-maturing-in-2033-76118.html"]
+        ["Aedifica — Q3 2026 report, 18 Nov", "https://aedifica.eu/wp-content/uploads/2026/11/AED_CP2025_FR_Q3-2026_2026-11-18_BB_19.0.pdf"],
+        ["Euronext — Amsterdam delisting, 4 Dec", "https://live.euronext.com/nb/node/12928250"],
+        ["Ideal Investisseur — disposal plan, 25 Nov", "https://www.ideal-investisseur.fr/en/stock-news/aedifica-unlocks-up-to-eur2-5-billion-in-possible-disposals-with-care-homes-leading-the-way/30241.html"]
       ]
     },
     {
@@ -202,14 +202,14 @@
       "name": "PostNL",
       "verdict": "Sell",
       "lines": [
-        "Dividend cut 43% to €0.04 a year ago; Q3 revenue +0.8% but free cash flow is guided at ~zero and Asian webshop volumes fell 32%.",
-        "The stamp price rises 8.6% to €1.52 in January, and ~€80m of 2027 state compensation is politically uncertain.",
-        "A structurally declining industry with a barely covered payout — the same family as bpost, just slower."
+        "Peak-season volumes are planned (~1.7m parcels/day) but not yet reported; free cash flow is guided at ~zero and the ~€80m 2027 state compensation is still undecided.",
+        "Won a 200m+ item government mail tender from 2027 — positive, but mail is the shrinking half of the business.",
+        "A structurally declining industry with a conditional dividend — the same family as bpost, just slower. Sell."
       ],
       "sources": [
-        ["PostNL Q3 2026 trading update, 26 Oct", "https://www.marketscreener.com/news/postnl-n-financial-releases-64838-1792992308-postnl-20press-20release-20trading-20update-20q3-202-ce785cdcd988f221"],
-        ["PostNL — stamp price 2027, 2 Nov", "https://newsroom.postnl.nl/nl-NL/273887-postnl-maakt-nieuwe-postzegelprijs-per-1-januari-2027-bekend/"],
-        ["PostNL — postal sustainability, 20 Oct", "https://newsroom.postnl.nl/en-NL/273537-political-delays-put-further-pressure-on-the-sustainability-of-postal-delivery-in-the-netherlands/"]
+        ["PostNL — peak season plan, 11 Nov", "https://newsroom.postnl.nl/en-NL/274355-postnl-ready-for-the-busiest-period-of-the-year/"],
+        ["Investing.com — 2027 compensation claim, 26 Oct", "https://uk.investing.com/news/stock-market-news/postnl-seeks-state-compensation-for-2027-confirms-2026-outlook-as-q3-revenue-rise-4930418"],
+        ["PostNL — dividend policy", "https://newsroom.postnl.nl/en-NL/pages/dividend-shares/"]
       ]
     },
     {
@@ -217,14 +217,14 @@
       "name": "C3.ai",
       "verdict": "Sell",
       "lines": [
-        "Q1 revenue −25.5% y/y; FY2027 still guided to a $123–155M operating loss on $210–240M revenue.",
-        "Q2 FY2027 results print 2 Dec (after the US close); short interest is 26.7% of the float and options imply a double-digit move.",
-        "A shrinking, loss-making business — sell into strength, or hold only as a declared lottery ticket."
+        "Q2 FY2027 (2 Dec): revenue $53.2M (−29%), billings −55%, FY2027 guidance WITHDRAWN amid the C3 Code pivot; the stock fell ~34% the next day and sits near $4.80.",
+        "Cash of $636.9M buys time, but short interest is ~28%, law firms are probing, and the CEO sold ~$2.6M under a pre-set plan.",
+        "A reset, not a blip: with no guidance and no evidence of C3 Code adoption (next print 3 Mar 2027), this is a lottery ticket at best."
       ],
       "sources": [
-        ["C3.ai Q1 FY2027 results", "https://ir.c3.ai/news-releases/news-release-details/c3-ai-announces-fiscal-first-quarter-2027-results"],
-        ["Business Wire — Q2 date, 24 Nov", "https://www.businesswirenews.com/news/home/20261124234071/en/C3-AI-to-Announce-Financial-Results-for-Fiscal-Second-Quarter-2027-on-December-2-2026"],
-        ["Benzinga — 26.7% short interest, 2 Dec", "https://www.benzinga.com/trading-ideas/small-cap-analysis/26/12/63780859/a-squeeze-trifecta-c3-ai-has-26-7-of-float-shorted-a-returning-founder-and-earnings-pending"]
+        ["Reuters — C3.ai withdraws guidance, 2 Dec", "https://www.reuters.com/5f374b32b07b/technology/c3ai-withdraws-full-year-forecast-it-shifts-new-c3-code-business-model-2026-12-02/"],
+        ["Unusual Whales — Q2 8-K, 2 Dec", "https://unusualwhales.com/news/c3-ai-8-k-withdraws-fiscal-2027-guidance-second-quarter-results-2026-12-02"],
+        ["Mitrade — analyst downgrades, 11 Dec", "https://www.mitrade.com/ae-en/insights/news/live-news/article-8-2311605-20261211"]
       ]
     },
     {
@@ -232,14 +232,14 @@
       "name": "Ascencio",
       "verdict": "Keep",
       "lines": [
-        "FY2025/26 (25 Nov): EPRA EPS €5.65 (+1.6%), dividend raised again to €4.55 (~8.3% yield, optional dividend offered) — the streak continues.",
-        "LTV +3.7pp to 44.5% after the first Spanish acquisition (Entre Nasas, €41.3m, fully debt-funded) and weak like-for-like (+1.6%).",
-        "Keep — small, income-focused, and the least leveraged of the retail REITs."
+        "FY2025/26: dividend raised again to €4.55 (83% payout, ~8.2% yield) with an optional scrip; AGM 29 Jan, ex-date early Feb.",
+        "Entre Nasas (Seville, €41.3m, 100% let, 6.78% yield) lifts EPRA LTV to ~47% pro forma; occupancy softened to 96.8%.",
+        "Keep — small, income-focused, least complex of the retail REITs; the scrip choice on 29 Jan matters for the yield."
       ],
       "sources": [
-        ["Ascencio FY2025/26 results, 25 Nov", "https://www.valuespectrum.com/corporate_news/1536437-press-release-annual-results-2025-2026"],
-        ["Euronext — Entre Nasas, 30 Nov", "https://live.euronext.com/fr/node/12927047"],
-        ["De Aandeelhouder — 20th anniversary record year", "https://www.deaandeelhouder.be/nieuws/2026/11/25/ascencio-celebrates-20th-anniversary-with-record-year/"]
+        ["Ascencio — FY2025/26 results, 25 Nov", "https://www.ascencio.be/wp-content/uploads/2026/11/annual-press-release--30-09-2026.pdf"],
+        ["Euronext — Entre Nasas, 30 Nov", "https://live.euronext.com/el/node/12927047"],
+        ["Tostrams — Ascencio quote, 18 Dec", "https://www.tostrams.nl/Aandeel-Koers/60192581/Ascencio.aspx"]
       ]
     },
     {
@@ -247,14 +247,14 @@
       "name": "Aker ASA",
       "verdict": "Keep",
       "lines": [
-        "~31% discount to a record NAV (NOK 1,550/share at 3 Nov); trailing yield ~5.2% with the dividend raised 9%.",
-        "Q3 NAV +5% QoQ to NOK 111.2bn; Aker BP produced 374 mboepd and Aker Solutions won a NOK 2.5–4bn contract.",
-        "Watch item: Nscale (22.7% stake, carried at NOK 32.1bn) may postpone its US$35bn IPO — the main NAV markdown risk."
+        "The discount widened from ~31% to 34–38% because the market is repricing Nscale: its IPO slipped to 2027 at a $16–19bn valuation (vs $30–35bn targeted), Monarch construction paused, the Anyscale deal scrapped.",
+        "The energy half is fine: Aker BP at record production, dividend +9.4% to NOK 58 for FY2026, ABG upgraded to Buy (16 Dec).",
+        "The record NAV (NOK 1,550, 3 Nov) rests on the stale March Nscale mark — treat it as stale. Keep; oil-linked, so count it with Shell."
       ],
       "sources": [
-        ["Aker Q3 2026 report, 4 Nov", "https://newsweb.oslobors.no/message/685541"],
-        ["Finansavisen — NAV NOK 1,550, 4 Nov", "https://www.finansavisen.no/tdn/2026/11/04/06612643/aker-nav-okte-videre-til-1.550-pr-aksje-pr-3.-november"],
-        ["MarketScreener/FT — Nscale IPO, 25 Nov", "https://www.marketscreener.com/news/sources-nscale-may-postpone-35bn-ipo-ft-ce7851dbd18bf526"]
+        ["DN — Aker defends Nscale valuation, 11 Dec", "https://www.dn.no/energi/aker-har-rast-pa-bors-toppsjef-oyvind-eriksen-forsvarer-verdsettelsen/2-1-2068330"],
+        ["MarketScreener — Nscale pauses construction, 10 Dec", "https://www.marketscreener.com/news/nscale-pauses-data-center-construction-in-west-virginia-due-to-financing-issues-ce7850dbdf8dff20"],
+        ["Finansavisen — ABG upgrade, 16 Dec", "https://www.finansavisen.no/tdn/2026/12/16/06624691/aker-abg-sundal-collier-oppgraderer-til-kjop-kursmal-1.050"]
       ]
     },
     {
@@ -262,29 +262,14 @@
       "name": "Arm Holdings",
       "verdict": "Keep",
       "lines": [
-        "Q2 FY2027: revenue $1.44bn (+27%), licensing +50%, royalties +8% — but the stock trades at ~199x trailing earnings.",
-        "A pending Delaware ruling could suspend ~$300m/year of Qualcomm royalties for up to five years; CEO Haas's contract now runs to 2033.",
-        "Keep the small bet; the valuation, not the business, is the risk."
+        "Q2 FY2027: revenue +27%, licensing +50%, royalties +8% — but ~220x trailing earnings and two open items: the Delaware royalty-suspension ruling (no decision yet as of 15 Dec) and a 3 Dec short report on SoftBank related-party revenue.",
+        "The stock fell 10% on the report, then rebounded above $195 — volatility is the price of admission.",
+        "Keep it small; the valuation, not the business, is the risk."
       ],
       "sources": [
-        ["Motley Fool — ARM Q2 FY2027 transcript, 5 Nov", "https://www.fool.com/earnings/call-transcripts/2026/11/05/arm-holdings-arm-q2-2027-earnings-call-transcript/"],
-        ["Futurum — Qualcomm vs Arm ruling, 27 Oct", "https://futurumgroup.com/insights/qualcomm-wins-liability-verdict-against-arm-with-royalty-suspension-ruling-to-follow/"],
-        ["Yahoo/Investing.com — Haas contract, 23 Nov", "https://uk.finance.yahoo.com/news/arm-locks-ceo-rene-haas-125631742.html"]
-      ]
-    },
-    {
-      "tick": "INRG.MI",
-      "name": "iShares Clean Energy Transition ETF",
-      "verdict": "Keep",
-      "lines": [
-        "Distributing, TER 0.65%, TOB 0.12% — the structure is fine; the fund is −8.1% YTD after the First Solar guidance shock in February.",
-        "Top ten = 51.7% of the fund (utilities/IPPs ~half): a leveraged bet on rates and subsidy regimes, with single-name tariff exposure.",
-        "Small position, real diversification from the rest of the book. Keep, and reinvest the distributions."
-      ],
-      "sources": [
-        ["iShares factsheet, 31 Oct", "https://www.ishares.com/uk/individual/en/literature/fact-sheet/inrg-ishares-global-clean-energy-transition-ucits-etf-fund-fact-sheet-en-gb.pdf"],
-        ["Wedbush — First Solar guidance shock, 25 Feb", "https://investor.wedbush.com/wedbush/article/marketminute-2026-2-25-solar-giant-first-solar-plummets-18-as-conservative-2026-outlook-shakes-renewable-energy-sector"],
-        ["Curvo — TOB checker", "https://curvo.eu/etf-tob-checker/ie00b1xnhc34"]
+        ["Arm — Q2 FYE27 results, 4 Nov", "https://newsroom.arm.com/news/arm-q2-fye27-results"],
+        ["Attention Tracker — Delaware ruling status, 15 Dec", "https://investwithattention.com/ARM/2026-12-15/"],
+        ["Ainvest — Hunterbrook short report aftermath", "https://www.ainvest.com/arm-fell-10-percent-the-day-after-its-short-report-2612/"]
       ]
     },
     {
@@ -292,14 +277,14 @@
       "name": "bpost (bnode)",
       "verdict": "Sell",
       "lines": [
-        "No dividend for a second year; Q3 net loss €49.2m with FY2026 EBIT guidance cut again; net debt €1.7bn (~4x EBITDA).",
-        "The new federal contract would cut state compensation from €150m to €100m, and the press tax credit expires 31 Dec with no extension passed.",
-        "The clearest exit on the list."
+        "Worse since 2 Dec: an 18 Dec cyberattack hit Shipping Manager (~25% of parcel volume) and the shares sit at ~−64% YTD.",
+        "The federal government resigned 12 Dec, so the 8th management contract (subsidy €150m→€100m) is stalled and the press tax credit expiring 31 Dec has no resolved extension.",
+        "No dividend for a second year, Q3 net loss €49.2m, net debt €1.7bn. The clearest exit on the list."
       ],
       "sources": [
-        ["bpost Q3 2026 results, 6 Nov", "https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/11/06/Connect_bnode-3q26-press-release-fr.pdf"],
-        ["Ediksmuide — contract compensation, 1 Dec", "https://www.ediksmuide.be/nieuws/nieuws/diksmuide-nieuws-vrees-sluiting-postkantoor-financien-vredegerecht-awv-rhille/"],
-        ["MarketScreener — Barclays note, 16 Nov", "https://nl.marketscreener.com/beursnieuws/barclays-snijdt-stevig-in-koersdoel-voor-bpost-ce785eded08ff127"]
+        ["L'Avenir — cyberattack impact, 21 Dec", "https://www.lavenir.net/actu/belgique/2026/12/21/cyberattaque-chez-bpost-le-retour-a-la-normale-nest-pas-encore-pour-tout-de-suite-XE2L2YYIZNGWXCCP3L36XC3TOI/"],
+        ["Belga — government resignation, 12 Dec", "https://www.belganewsagency.eu/press-releases/39723/opposition-calls-on-prime-minister-to-explain-situation-after-fall-of-government/"],
+        ["L'Avenir — press tax credit hole, 16 Dec", "https://www.lavenir.net/actu/belgique/politique/2026/12/16/credit-dimpot-le-trou-noir-dans-15-jours-SOUVZ4RTVZCEVFR6VRDTLDG7BY/"]
       ]
     },
     {
@@ -307,14 +292,14 @@
       "name": "VanEck Space Innovators ETF",
       "verdict": "Keep",
       "lines": [
-        "Accumulating, TER 0.55%, TOB 0.12%; +19.4% over one year but −50% from the May peak — pure boom-bust volatility.",
-        "Note what it is NOT: SpaceX is not in the index (admissions only at quarterly reviews), so the fund misses the sector's dominant company.",
-        "At a small size this is a legitimate satellite. Keep it small, or accept you own 25 mid-cap space names, not SpaceX."
+        "The ex-SpaceX basket fell ~50% from the June SpaceX IPO to 16 Dec — pure boom-bust volatility; Morgan Stanley stays constructive on 2027 (launch shortage).",
+        "Rocket Lab closed the ~$8bn Iridium deal and won large contracts, but Neutron slipped to 2027; SpaceX is still not in the index.",
+        "Keep it a satellite: 25 mid-cap names, not the sector's dominant company."
       ],
       "sources": [
-        ["extraETF — JEDI profile, 26 Nov", "https://www.extraetf.com/etf-profile/IE000YU9K6K2"],
-        ["TradingView — JEDI holdings, 30 Nov", "https://www.tradingview.com/symbols/LSE-JEDI/holdings/"],
-        ["Reuters — SpaceX IPO, 12 Jun", "https://www.thestandard.com.hk/finance/article/334464/Musks-SpaceX-prices-record-US75-billion-IPO-at-US135-a-share"]
+        ["Mitrade — Morgan Stanley 2027 space outlook, 18 Dec", "https://www.mitrade.com/cn-au/insights/news/live-news/article-8-2325185-20261218"],
+        ["Motley Fool — space stock year in review, 21 Dec", "https://www.fool.com/investing/2026/12/21/2026-year-of-space-stock-what-went-wrong-name-id-still-buy-rocket-lab/"],
+        ["Yahoo — SPCX vs RKLB, 18 Dec", "https://finance.yahoo.com/markets/stocks/articles/spcx-outruns-pl-rklb-t-061054711.html"]
       ]
     },
     {
@@ -322,14 +307,29 @@
       "name": "Gaztransport & Technigaz",
       "verdict": "Add",
       "lines": [
-        "Order book 299 units / €1.8bn plus new orders still coming (two more LNGCs from Samsung on 4 Nov); 9M revenue −4.9% but FY2026 guidance reaffirmed.",
-        "Interim dividend €4.30 (+7.5%), ex-date 8 Dec; ~80% payout; ~5% yield.",
-        "Watch: Korea's KC-2 demonstration is the first state-backed competition signal — still years from commercial use. Independent of Belgium and of rates."
+        "Order intake continues: nine LNG carriers in Q4 (the Thenamaris pair announced 21 Dec, seven more reported 15 Dec); backlog 299 units/~€1.8bn at 30 Sep with FY2026 guidance confirmed.",
+        "Interim €4.30 (+7.5%) went ex 8 Dec; ~5% yield; the stock is back above €200.",
+        "Watch: KOGAS's KC-2 tender closes before 31 Dec — the first state-backed competition signal. Independent of Belgium and of rates."
       ],
       "sources": [
-        ["GTT Q3 2026 activity update, 23 Oct", "https://live.euronext.com/nb/node/12918371"],
-        ["GTT — Samsung order, 4 Nov", "https://www.gtt.fr/news/gtt-energy-receives-order-samsung-heavy-industries-tank-design-two-new-lng-carriers"],
-        ["East Asia Brief — KC-2C progress, 2 Dec", "https://eastasiabrief.com/shipbuilding/samsung-heavy-logs-411-days-kc-2-tanks-challenge-1966"]
+        ["Zonebourse/Reuters — Thenamaris order, 21 Dec", "https://www.zonebourse.com/actualite-bourse/gtt-remporte-une-commande-de-cuves-pour-deux-nouveaux-methaniers-ce7850d3da8bf724"],
+        ["WorldPorts — seven Q4 orders, 15 Dec", "https://www.worldports.org/chinese-and-south-korean-shipbuilders-award-gtt-cargo-containment-system-design-contracts-for-seven-lng-carriers/"],
+        ["GTT — 9M 2026 revenue, 23 Oct", "https://www.gtt.fr/news/revenues-first-nine-months-2026-excellent-commercial-performance-objectives-confirmed-2026"]
+      ]
+    },
+    {
+      "tick": "INRG.MI",
+      "name": "iShares Clean Energy Transition ETF",
+      "verdict": "Keep",
+      "lines": [
+        "NAV bottomed at $8.245 (11 Dec) and rebounded to $8.565 (21 Dec), but the fund is still ~−9% YTD and the policy backdrop is mixed.",
+        "US: the BAAJA permitting-reform law (3 Dec) helps; Section 232 polysilicon tariffs (4 Dec) and IRA rollbacks hurt.",
+        "Small position, real diversification. Keep, and reinvest the distributions (yield ~0.7%)."
+      ],
+      "sources": [
+        ["iShares — INRG product page, 21 Dec", "https://www.ishares.com/uk/individual/en/products/251911/ishares-global-clean-energy-ucits-etf"],
+        ["US Senate Energy — BAAJA signed, Dec", "https://www.energy.senate.gov/press/dem/now-law-landmark-bipartisan-bill-that-will-lower-electricity-bills-hold-data-centers-accountable-create-over-one-hundred-thousand-jobs-reduce-carbon-emissions/"],
+        ["Windbranche — RENIXX week 51, 18 Dec", "https://www.windbranche.de/news/nachrichten/artikel-40267-boerse-kw-51-26-renixx-legt-zu-bloom-energy-solaredge-und-sunrun-vorn-vestas-klaert-ursache-fuer-rotorblattschaden-"]
       ]
     },
     {
@@ -337,14 +337,14 @@
       "name": "Didi Global",
       "verdict": "Sell",
       "lines": [
-        "Delisted from the NYSE since 2022; still OTC, ~0.37x sales, and there is no sign Beijing has approved a Hong Kong relisting.",
-        "Q3 revenue +12.2% but back to a small net loss; international losses (RMB 2.9bn) are consuming the domestic profit; ~$2bn of buybacks have not lifted the quote.",
+        "No Hong Kong relisting update and no sign of a green light; buybacks have slowed to ~$52m since August.",
+        "Q3: revenue +12.2% but a small net loss (RMB 789m); international losses (RMB 2.9bn) consume the domestic profit.",
         "Sell and remove the complexity — unless the HK-relisting lottery ticket is a deliberate choice."
       ],
       "sources": [
-        ["Investing.com — Didi Q3 2026, 27 Nov", "https://jp.investing.com/news/earnings/article-93CH-1772081"],
-        ["Breakingviews — no HK listing in sight, 30 Nov", "https://www.schwab.wallst.com/schwab/Prospect/research/stocks/news.asp?symbol=MSFT&doc=3200-nL6N47B0VS-4"],
-        ["Sina Finance — buyback disclosure, 27 Nov", "https://finance.sina.com.cn/roll/2026-11-27/doc-inkaenea7855734.shtml"]
+        ["Schwab/Breakingviews — no HK listing in sight, 1 Dec", "https://www.schwab.wallst.com/schwab/Prospect/research/stocks/news.asp?doc=3200-nL6N47C0EF-3&symbol=MSFT"],
+        ["UOB Kay Hian — Didi note, 30 Nov", "https://uobkh.com.sg/strapi-uploads/Di_Di_Global_Inc_DIDIY_US_0467ad3a01.pdf"],
+        ["Didi — Q3 2026 results, 27 Nov", "https://ir.didiglobal.com/static-files/c5b94840-3bdd-4fd1-bdde-f0a531493da0"]
       ]
     }
   ]
