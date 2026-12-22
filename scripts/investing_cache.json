@@ -289,12 +289,12 @@
     "s": ""
    }
   ],
-  "when": "22 Dec 2026, 21:00 UTC",
+  "when": "22 Dec 2026, 21:14 UTC",
   "stale": false,
-  "usdeur": 1.0705492,
-  "nokeur": 10.6268,
-  "hkdeur": 8.3837,
-  "wt": 2.2485521938388042
+  "usdeur": 1.0704346,
+  "nokeur": 10.62569,
+  "hkdeur": 8.38282,
+  "wt": 2.2484933201536608
  },
  "AKER.OL": {
   "price": 1014.0,
@@ -581,12 +581,12 @@
     "s": ""
    }
   ],
-  "when": "22 Dec 2026, 21:00 UTC",
+  "when": "22 Dec 2026, 21:14 UTC",
   "stale": false,
-  "usdeur": 1.0705492,
-  "nokeur": 10.6268,
-  "hkdeur": 8.3837,
-  "wt": 1.0957635790639355
+  "usdeur": 1.0704346,
+  "nokeur": 10.62569,
+  "hkdeur": 8.38282,
+  "wt": 1.095849353397539
  },
  "ARM": {
   "price": 187.13,
@@ -873,12 +873,12 @@
     "s": ""
    }
   ],
-  "when": "22 Dec 2026, 21:00 UTC",
+  "when": "22 Dec 2026, 21:14 UTC",
   "stale": false,
-  "usdeur": 1.0705492,
-  "nokeur": 10.6268,
-  "hkdeur": 8.3837,
-  "wt": 1.003663669796805
+  "usdeur": 1.0704346,
+  "nokeur": 10.62569,
+  "hkdeur": 8.38282,
+  "wt": 1.003744839677238
  },
  "ASCE.BR": {
   "price": 55.9,
@@ -1156,12 +1156,12 @@
     "s": ""
    }
   ],
-  "when": "22 Dec 2026, 21:00 UTC",
+  "when": "22 Dec 2026, 21:14 UTC",
   "stale": false,
-  "usdeur": 1.0705492,
-  "nokeur": 10.6268,
-  "hkdeur": 8.3837,
-  "wt": 1.283876403297064
+  "usdeur": 1.0704346,
+  "nokeur": 10.62569,
+  "hkdeur": 8.38282,
+  "wt": 1.2838427876508103
  },
  "BPOST.BR": {
   "price": 0.795,
@@ -1453,12 +1453,12 @@
     "s": ""
    }
   ],
-  "when": "22 Dec 2026, 21:00 UTC",
+  "when": "22 Dec 2026, 21:14 UTC",
   "stale": false,
-  "usdeur": 1.0705492,
-  "nokeur": 10.6268,
-  "hkdeur": 8.3837,
-  "wt": 0.912953256369558
+  "usdeur": 1.0704346,
+  "nokeur": 10.62569,
+  "hkdeur": 8.38282,
+  "wt": 0.9129293525781701
  },
  "BRK-B": {
   "price": 584.0,
@@ -1738,19 +1738,19 @@
     "s": "De Belegger"
    },
    {
-    "t": "Charlie Munger Once Said He and Warren Buffett Wouldn’t Build Berkshire if They Started at 30 Today. ‘You Don’t Have to Climb This Mountain Four Times.’",
-    "l": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONk5xUldhN2ZFREcwTVVVZE1hQzRDUlJaeXJyOUdRV0VwQ2dzSVV4c3dnNkVwd2NyRDMzRVNRZ0VUclhGY2plOHRMRnYzWU5vNW9FMWFrU1BYandGWFBnNnhQQXJlbGhhTkdhdUJhSUwxYzBYOWhLZ1ZwemdMaTNsU2o4V01LT2V2Zm5hUUVKdDBXMHUxSzVWdzhmRGo?oc=5",
-    "d": "21 Dec",
+    "t": "Elon Musk joins Trump's former AI czar in slamming Warren Buffett's will. His wife and kids got 0.1% of his $160B riches",
+    "l": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcXpIWHhVWHRRa0xmcjVHb2ZNdzFqSVp6S0UzbUtnUVNTUjBLeTM5SDRPeEZVR29NaW1EZUZWZ2ExS2JiZ1Z0VFkwSGI4OTh0YlhGamFvTVNPanVaSFg1Y0tmRjVBWlB0RmpwQ0N5cHd1SnNJT0FRWThfNlNMUmZtcENwT2hLN25MdVRiVlppTjV2R1dWV0ZYYw?oc=5",
+    "d": "20 Dec",
     "nl": false,
     "s": ""
    }
   ],
-  "when": "22 Dec 2026, 21:00 UTC",
+  "when": "22 Dec 2026, 21:14 UTC",
   "stale": false,
-  "usdeur": 1.0705492,
-  "nokeur": 10.6268,
-  "hkdeur": 8.3837,
-  "wt": 5.011614027991955
+  "usdeur": 1.0704346,
+  "nokeur": 10.62569,
+  "hkdeur": 8.38282,
+  "wt": 5.0120193351916384
  },
  "1211.HK": {
   "price": 56.15,
@@ -2025,27 +2025,27 @@
     "s": "De AandeelHouder"
    },
    {
-    "t": "BYD to enter F1 by acquiring Racing Bulls or teaming up with Williams",
-    "l": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcUEteEdGZnZzRUNjU0JxYk1PbThCdUtWUDBIVnR4QkJWSWpoX3U4U0dPNmlKeVk5aEdhMGNCVTRneDRvZkZGTExFaXh2QWRXWXhxeUhOZzF1UGFTTTNCQVlseWFYNzAxeDdmRHhtNWdySHhyWlVKWXg3M1pxQzN4LWtIV3UzY3NmX3ZCMEIzUFduQ1F5NktyZTJRLXNWckhTVVZfS3FOSW9Fdw?oc=5",
-    "d": "21 Dec",
+    "t": "BYD Sales Outside of China Up 84.7% in 2026",
+    "l": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRGhNbVV2a1FRS2U0M3hvNG5JdU9DQWtqdEsyMk1CNzN4YWZDVG5Vdk4waG53N3RNczlrOUlRajNvVWJIbGJyWWQ5a1VvV0ZmdWQ3bjBTMXVBcC1ual9kRFlyS19rakZkSmgtWHFxT2htMlR2OVQ4ME0xVGVvSFRhX3FoMmp3MW8?oc=5",
+    "d": "22 Dec",
     "nl": false,
     "s": ""
    }
   ],
-  "when": "22 Dec 2026, 21:00 UTC",
+  "when": "22 Dec 2026, 21:14 UTC",
   "stale": false,
-  "usdeur": 1.0705492,
-  "nokeur": 10.6268,
-  "hkdeur": 8.3837,
-  "wt": 5.768417797378008
+  "usdeur": 1.0704346,
+  "nokeur": 10.62569,
+  "hkdeur": 8.38282,
+  "wt": 5.7688722963700565
  },
  "AI": {
   "price": 4.85,
   "currency": "USD",
   "day": -1.8218623481781493,
-  "wk": 6.126908587607338,
-  "mo": -46.878424492445234,
-  "ma200": 9.652249987125396,
+  "wk": 6.345731968487023,
+  "mo": -46.76889296170606,
+  "ma200": 9.652299988269807,
   "closes": [
    14.020000457763672,
    14.039999961853027,
@@ -2297,7 +2297,7 @@
    4.849999904632568,
    4.809999942779541,
    4.940000057220459,
-   4.849999904632568
+   4.860000133514404
   ],
   "qtime": 1797973198,
   "state": "POST",
@@ -2324,12 +2324,12 @@
     "s": ""
    }
   ],
-  "when": "22 Dec 2026, 21:00 UTC",
+  "when": "22 Dec 2026, 21:14 UTC",
   "stale": false,
-  "usdeur": 1.0705492,
-  "nokeur": 10.6268,
-  "hkdeur": 8.3837,
-  "wt": 0.6243063707815321
+  "usdeur": 1.0704346,
+  "nokeur": 10.62569,
+  "hkdeur": 8.38282,
+  "wt": 0.6243568606766979
  },
  "CPINV.BR": {
   "price": 13.62,
@@ -2621,20 +2621,20 @@
     "s": ""
    }
   ],
-  "when": "22 Dec 2026, 21:00 UTC",
+  "when": "22 Dec 2026, 21:14 UTC",
   "stale": false,
-  "usdeur": 1.0705492,
-  "nokeur": 10.6268,
-  "hkdeur": 8.3837,
-  "wt": 5.474274431589539
+  "usdeur": 1.0704346,
+  "nokeur": 10.62569,
+  "hkdeur": 8.38282,
+  "wt": 5.474131099044198
  },
  "DIDIY": {
-  "price": 2.77,
+  "price": 2.79,
   "currency": "USD",
-  "day": -3.1468531468531458,
-  "wk": -8.580857852087787,
-  "mo": -8.580857852087787,
-  "ma200": 3.530069990158081,
+  "day": -2.447552447552437,
+  "wk": -7.920792468742577,
+  "mo": -7.920792468742577,
+  "ma200": 3.5301699900627135,
   "closes": [
    5.460000038146973,
    5.5,
@@ -2886,25 +2886,39 @@
    2.809999942779541,
    2.859999895095825,
    2.7799999713897705,
-   2.7699999809265137
+   2.7899999618530273
   ],
-  "qtime": 1797972294,
+  "qtime": 1797973168,
   "state": "POST",
   "news": [
    {
-    "t": "XR Glasses VITURE Partners with Didi & Phantom Blade Zero to Deliver 174-Inch Giant Screen for Ride-Hailing Back Seats | Frontline",
-    "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5qN0Y5SzhLX1BBN2NLQm1ua1UwUEVRR01NejhXeTAwM1FxT1lCZjF3YmpsbXgxd0ZwQTcyNkhmRHlneHN2QmRKeDlYUjlYLTVNaWJr?oc=5",
-    "d": "10 Dec",
+    "t": "DiDi Global: The 20% Sell-Off Makes Our Strong Buy Case More Interesting (OTCMKTS:DIDIY)",
+    "l": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWWxLR2xmUEtkd0I3SjdvWEJpb3pDTUd0dW5kUHdxcHBUaWxKT0RLOWlkdTF4QVptSVZVaFhkelE3WjlveTNpZVZfeWEya0E2dWdUMDU2dUtYbFdkbmdCNHRCa3BmWEI5NTZlNnF3X2J2b0d5SkoxYmdnVUpUMjFsVElfSTZOeW9IV0hadHdQbWt1N2p6cDc2YkY0dnBwYjZkcEZlSm0wd3FwQVJNbHdRVldNbDZFb3hsMjNJcVlR?oc=5",
+    "d": "01 Dec",
+    "nl": false,
+    "s": ""
+   },
+   {
+    "t": "DiDi Global (DIDIY US) — Earnings Calls, Decks & Events",
+    "l": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbE1CSTJNdVhLZl93T0Q4STgxMHJHRjJHbThadjkzZFJoT1JTN01nVm5ZNmEwNmhyZkVYTk9HYjB2dHJQbVp6Y09tT05jMFFtOGltUURMV1FjelJ2dkl5bjdWbDZpWTU2Si1IaWo1NUJYUUhjVDRsN0J4cVZZVE5SaDJaT2lKWTdQbGFGZXBpb2tWZ0VpX0V5NGZRVU4zRncxOUN5VEpGTjd0VlYyZ2c0?oc=5",
+    "d": "18 Dec",
+    "nl": false,
+    "s": ""
+   },
+   {
+    "t": "China’s Didi Posts 57% Jump in Revenue from Overseas Business",
+    "l": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNHdzQVdwdVBDaVBSZElhaVN6a281RG5xTHlBV2x6d0ZwSUZMdGNkbmplRmxWeUFWT2xGY0JQcG1QU3VwdmdwZEQ3akhTaV9paUh2X2JLNUt6YmRMZ2tOc3NDX2xqMm1LY20yS3I1cDNQbTJnbWZIWEltNnBhaEpDejk1dzU3UXEwbXkzLTZiR2l6bnRpeVJkc0s2TUk0ejl5ODVNWkxSTmJZR1BlSkJvag?oc=5",
+    "d": "27 Nov",
     "nl": false,
     "s": ""
    }
   ],
-  "when": "22 Dec 2026, 21:00 UTC",
+  "when": "22 Dec 2026, 21:14 UTC",
   "stale": false,
-  "usdeur": 1.0705492,
-  "nokeur": 10.6268,
-  "hkdeur": 8.3837,
-  "wt": 0.11885420254741197
+  "usdeur": 1.0704346,
+  "nokeur": 10.62569,
+  "hkdeur": 8.38282,
+  "wt": 0.11972203720192354
  },
  "FLXC.AS": {
   "price": 24.14,
@@ -3179,12 +3193,12 @@
     "s": ""
    }
   ],
-  "when": "22 Dec 2026, 21:00 UTC",
+  "when": "22 Dec 2026, 21:14 UTC",
   "stale": false,
-  "usdeur": 1.0705492,
-  "nokeur": 10.6268,
-  "hkdeur": 8.3837,
-  "wt": 2.772162466510834
+  "usdeur": 1.0704346,
+  "nokeur": 10.62569,
+  "hkdeur": 8.38282,
+  "wt": 2.772089883174469
  },
  "GTT.PA": {
   "price": 204.2,
@@ -3476,12 +3490,12 @@
     "s": ""
    }
   ],
-  "when": "22 Dec 2026, 21:00 UTC",
+  "when": "22 Dec 2026, 21:14 UTC",
   "stale": false,
-  "usdeur": 1.0705492,
-  "nokeur": 10.6268,
-  "hkdeur": 8.3837,
-  "wt": 0.7034907733987311
+  "usdeur": 1.0704346,
+  "nokeur": 10.62569,
+  "hkdeur": 8.38282,
+  "wt": 0.7034723539489145
  },
  "GBLB.BR": {
   "price": 83.5,
@@ -3773,12 +3787,12 @@
     "s": ""
    }
   ],
-  "when": "22 Dec 2026, 21:00 UTC",
+  "when": "22 Dec 2026, 21:14 UTC",
   "stale": false,
-  "usdeur": 1.0705492,
-  "nokeur": 10.6268,
-  "hkdeur": 8.3837,
-  "wt": 5.753328068442121
+  "usdeur": 1.0704346,
+  "nokeur": 10.62569,
+  "hkdeur": 8.38282,
+  "wt": 5.753177429454884
  },
  "INRG.MI": {
   "price": 7.914,
@@ -4065,12 +4079,12 @@
     "s": ""
    }
   ],
-  "when": "22 Dec 2026, 21:00 UTC",
+  "when": "22 Dec 2026, 21:14 UTC",
   "stale": false,
-  "usdeur": 1.0705492,
-  "nokeur": 10.6268,
-  "hkdeur": 8.3837,
-  "wt": 1.0905829540994236
+  "usdeur": 1.0704346,
+  "nokeur": 10.62569,
+  "hkdeur": 8.38282,
+  "wt": 1.0905543994420586
  },
  "JEDI.DE": {
   "price": 68.06,
@@ -4357,12 +4371,12 @@
     "s": ""
    }
   ],
-  "when": "22 Dec 2026, 21:00 UTC",
+  "when": "22 Dec 2026, 21:14 UTC",
   "stale": false,
-  "usdeur": 1.0705492,
-  "nokeur": 10.6268,
-  "hkdeur": 8.3837,
-  "wt": 0.7815798569624166
+  "usdeur": 1.0704346,
+  "nokeur": 10.62569,
+  "hkdeur": 8.38282,
+  "wt": 0.7815593929115756
  },
  "KBCA.BR": {
   "price": 85.6,
@@ -4633,33 +4647,33 @@
   "state": "POSTPOST",
   "news": [
    {
-    "t": "KBC hosting blood drive at Lexington Texas Roadhouse",
-    "l": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTnBHSWR5dUdrTmRRWFJ3SnNYdHFmR0tCclpubHcyeFBBdlk5WjJESkY5T1VhQ2ZOSDczbUF2X3R2NDJQSnhkLTc0RHRVY254Ym42WXl2VXBZNm1aYndjRnQ1SXd0c0ZLX2JyYUFON0gzSmtaZm9nUlRnMmdySDN5ZEx1VEVmWF9FMHc?oc=5",
+    "t": "Ex-Belfius-topper gaat KBC-aandeelhouders Cera en KBC Ancora leiden",
+    "l": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTmNlUFRWWHE2anhjXzJ0MXFYWTcycE9lUVB4R1RrWW8zRE9nUC1LUHFaQWkxNU5FeXV3YkxiRlFNRVVoYTY4Umw5alpiQWp3OG1UdVFZdkNBdXdES09jWFV3ZEstSzRiR1J4N0loTTJBY1l0Ym9oV3p1Zmdudlh2d1BiY3RIcjFScmVlV1owWEYwbVkySW5xcENmQWpBNmt5ejhXUGhpakliM2hWakhDRlBpSXU?oc=5",
+    "d": "12 Dec",
+    "nl": true,
+    "s": "De Tijd"
+   },
+   {
+    "t": "KBC Ancora SCA Market Cap – HAN:KB9",
+    "l": "https://news.google.com/rss/articles/CBMidEFVX3lxTE94YjhNSFYzWW5GZEZuWU53T2xnOEZuSFJET2ZwU1ZmaUF0SEZIZFE1Zm55ME01czRRQWpURGtfb2RqaG9WekJsUWQwTDRUbDJfM0IxdnJVM2JGTkZUZnZoYnNmX0MxMEE4dEQzcV9neTgzRVc1?oc=5",
     "d": "22 Dec",
     "nl": false,
     "s": ""
    },
    {
-    "t": "KBC Group: Results of the capital increase of KBC Group NV for the employees and effects on the transparency obligations",
-    "l": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNkVtODJIQnRzd3JpbXJObHFsUl80and0bFpJdDdHNHlkRjRyNnpQSHVLNGE1Y0lrc3h1Mm5wRkhJLUM1ZC1NcDBzcGdWWlU0ejFJVUZ2RGRKZkRoOERhb3pHOUs0TWc5a1kybEFnc1VVeW1aQzBpanZadDhqYmR4RTlyckNIVVhMbWlTemNEM3BMS2F3d1pyVmk0clJNYnRG?oc=5",
-    "d": "18 Dec",
-    "nl": false,
-    "s": ""
-   },
-   {
-    "t": "Colgate celebrates mothers through KBC Juniors Suraksha Week on KBC Season 18",
-    "l": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNEdJQXdUMFVma2tvQjlfaHh1MFUwT0Q2TDNJVExHZE9YZXJMM2JzbVNreUdwalBCa1d6M3dOYkZ2OV9vbS05STNKVkdsYVROanZZazVkLTFXR2lqa0VCeVdzaVFSWGZfOTFZTW9Wb0U5OWRUMEtmeDNvZlpXRlZpUlRGZm5IbDUyakw3Zi0zeThYdTEzdHllRk9EWTZ6N2xPeDBlNkJXUFd1UQ?oc=5",
-    "d": "22 Dec",
+    "t": "New managing director for Cera and KBC Ancora: Dirk Vanderschrick becomes new CEO of Cera Group",
+    "l": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUFhCRlJWZDc1REFhZWN2ZzdtbHBHN25VeUk5V1A3T3NRWGRPWEhZZEVMSmlnZlVUeWM1eHpvc3lYMzUtTnpSMEpMX1RsR1pwUVY5d29HSFd3RDd1M2s5WmpITlpSNzNZR0dyNTc0UGlxZ3ZIZmdlcmFxTkVLU0VlNDQ0OWtuQ1JnRWdsbjN0MDdBN3daNDBpQWFvazlaSms?oc=5",
+    "d": "11 Dec",
     "nl": false,
     "s": ""
    }
   ],
-  "when": "22 Dec 2026, 21:00 UTC",
+  "when": "22 Dec 2026, 21:14 UTC",
   "stale": false,
-  "usdeur": 1.0705492,
-  "nokeur": 10.6268,
-  "hkdeur": 8.3837,
-  "wt": 4.915018789008439
+  "usdeur": 1.0704346,
+  "nokeur": 10.62569,
+  "hkdeur": 8.38282,
+  "wt": 4.914890099414551
  },
  "NN.AS": {
   "price": 82.98,
@@ -4951,12 +4965,12 @@
     "s": ""
    }
   ],
-  "when": "22 Dec 2026, 21:00 UTC",
+  "when": "22 Dec 2026, 21:14 UTC",
   "stale": false,
-  "usdeur": 1.0705492,
-  "nokeur": 10.6268,
-  "hkdeur": 8.3837,
-  "wt": 16.14240539569142
+  "usdeur": 1.0704346,
+  "nokeur": 10.62569,
+  "hkdeur": 8.38282,
+  "wt": 16.141982740217674
  },
  "PNL.AS": {
   "price": 0.8085,
@@ -5248,12 +5262,12 @@
     "s": ""
    }
   ],
-  "when": "22 Dec 2026, 21:00 UTC",
+  "when": "22 Dec 2026, 21:14 UTC",
   "stale": false,
-  "usdeur": 1.0705492,
-  "nokeur": 10.6268,
-  "hkdeur": 8.3837,
-  "wt": 1.634082975702675
+  "usdeur": 1.0704346,
+  "nokeur": 10.62569,
+  "hkdeur": 8.38282,
+  "wt": 1.63404019062218
  },
  "SHELL.AS": {
   "price": 45.675,
@@ -5524,6 +5538,13 @@
   "state": "POSTPOST",
   "news": [
    {
+    "t": "shell plc",
+    "l": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tanBqN1oxVjRnOVM0NXRBUVhQdGg0RG8xMkVsZFBseWRXNVdfdDlMckZyeGp0Nm96ZGVXUms2aFF2M2ZTUHpxSHpsZGZ3WmJIX1ZQcEdKS2VFMGpxR21zOFlwWWd4SHo2YXc?oc=5",
+    "d": "20 Dec",
+    "nl": true,
+    "s": "De Tijd"
+   },
+   {
     "t": "Beursblik: Bank of America verhoogt koersdoel Shell",
     "l": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNUMzbkxnSEZnV3liUzJlXzFHak53RmFkZHVSQzlUYk5xeUJBelVsWXgwQzA1MmoxRTVraVBrMmVHRkpWVnFtR3lkVnFzSXl1b0dLQjlNTUNfTFpwaFpTQkZwU0lwS0Jsb1F5bmU1VjhxeDljZjhDY0hVWHFUdFZ4cGxSdlh5VHRoaEhNb3RudDBKSU8zaXNPa2xpSDMzckJVaWpmaQ?oc=5",
     "d": "08 Dec",
@@ -5531,19 +5552,19 @@
     "s": "De AandeelHouder"
    },
    {
-    "t": "Shell compenseert koersval chippers in groene AEX",
-    "l": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdXRJQlBJOThENHgwUnZwbFUwcmREZVYtcWx3NC1lNzNtR1JlODlVeHhSdU5HRW92SGtfS2JyQkhvU0FuN3k5YXEzRk9TaDBweXpnLVpLX3Z4cTVyZ1g0R3FUc2N3TGVreHgyRzRqR2tna19qODI5T2xkcklqOTVNeWs2c19FSkVlRlZIaHkwM0h5TVgwNUQxdHJ4RXRrWUlx?oc=5",
+    "t": "Shell reshapes power portfolio with two divestments",
+    "l": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdjYzcG5aNGlRdEhfNWZvNkJPQW1LRlhhU0ZsN0lwSFE4ZlJYeXVvR3E1TnhCWEtwTUlqbVp4WmRPVUFORzVkNjhWY3RTVjlubzk3cG82cVpKUFIwYUNGdkthSEhZZHZ1aGNsb1ZBblRveFBndkV2UVBPaGMyZGs4R1JoOXNLM2lyTC10X0VRY1draEJwYmlKZ1V3UW0teVhiYThFSU5B?oc=5",
     "d": "22 Dec",
-    "nl": true,
-    "s": "De AandeelHouder"
+    "nl": false,
+    "s": ""
    }
   ],
-  "when": "22 Dec 2026, 21:00 UTC",
+  "when": "22 Dec 2026, 21:14 UTC",
   "stale": false,
-  "usdeur": 1.0705492,
-  "nokeur": 10.6268,
-  "hkdeur": 8.3837,
-  "wt": 10.490349681680392
+  "usdeur": 1.0704346,
+  "nokeur": 10.62569,
+  "hkdeur": 8.38282,
+  "wt": 10.490075013586898
  },
  "SOF.BR": {
   "price": 286.2,
@@ -5835,12 +5856,12 @@
     "s": ""
    }
   ],
-  "when": "22 Dec 2026, 21:00 UTC",
+  "when": "22 Dec 2026, 21:14 UTC",
   "stale": false,
-  "usdeur": 1.0705492,
-  "nokeur": 10.6268,
-  "hkdeur": 8.3837,
-  "wt": 3.6152948952234496
+  "usdeur": 1.0704346,
+  "nokeur": 10.62569,
+  "hkdeur": 8.38282,
+  "wt": 3.615200236209554
  },
  "WEB.BR": {
   "price": 38.0,
@@ -6110,12 +6131,12 @@
   "qtime": 1797955701,
   "state": "POSTPOST",
   "news": [],
-  "when": "22 Dec 2026, 21:00 UTC",
+  "when": "22 Dec 2026, 21:14 UTC",
   "stale": false,
-  "usdeur": 1.0705492,
-  "nokeur": 10.6268,
-  "hkdeur": 8.3837,
-  "wt": 21.81900864279447
+  "usdeur": 1.0704346,
+  "nokeur": 10.62569,
+  "hkdeur": 8.38282,
+  "wt": 21.81843735721413
  },
  "1810.HK": {
   "price": 24.46,
@@ -6374,13 +6395,35 @@
   ],
   "qtime": 1797926885,
   "state": "PREPRE",
-  "news": [],
-  "when": "22 Dec 2026, 21:00 UTC",
+  "news": [
+   {
+    "t": "Xiaomi Redmi Note 18 Pro Max pictures, official photos",
+    "l": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQX0xwWVg2bVA3X0dfWGZFTEdsTW4xR0cwZTFRQi1adC1CUXJOTmpBaWFsdjdoR2l2b0dmTU1KalF2NGYybHNaLUNfMkN3T3RBUHhjTWY0SWNEejhJQ1BObjFpUndVeG5PcXRDS3JKeG8yS1N4TnRtSnFIc19tR0hUaA?oc=5",
+    "d": "22 Dec",
+    "nl": false,
+    "s": ""
+   },
+   {
+    "t": "Xiaomi 18 Pro Max vs Vivo X500 Pro Max: Same Storage, Different Prices in Indonesia",
+    "l": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNLWd2VHNJZEh5SFFsMlo4dlJ4eGFLN1BwSVQ4NUlXZzhncGFZWm9rTDJCLWpkV01aNS10ejZQdHgtRzVkWmxhTFZncC1aNXVWY296WEwzUWtndTRPdzRXdG1sZ0Q2TXVaQUl1a1RWc2JNcGYwb2dnVzFGVGhJTnlrM0g2Um15UzQ?oc=5",
+    "d": "21 Dec",
+    "nl": false,
+    "s": ""
+   },
+   {
+    "t": "Xiaomi Redmi Note 18 Pro to warn of falls before they happen with new gait detection system",
+    "l": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQUhEQ3A1bGYxRzZ5ZmNCZUluNjVQek93V2NLSjJBcGpYVGdKUjVxSjZ2bE1pVzFMUnVDejJ2b0hkLUdBRkVabzA5emZYU1BlVm5YZWFZS1BGZWFGN1FuOEFwaTM4MDVZN0E4dkdYcUo1aXhsc1VOTDM5SFlscmdpb05iMUt4WWQ5SjBNT0txRUFkeUpkOElFbHNlZE0tR1VmMU9KNGhyLUgyYmJIVi1YaGV0dzl4eGV1TjdHWTQwd0dVVzdxV3VUbEtINENPWUVBLVE?oc=5",
+    "d": "21 Dec",
+    "nl": false,
+    "s": ""
+   }
+  ],
+  "when": "22 Dec 2026, 21:14 UTC",
   "stale": false,
-  "usdeur": 1.0705492,
-  "nokeur": 10.6268,
-  "hkdeur": 8.3837,
-  "wt": 3.0153980265118308
+  "usdeur": 1.0704346,
+  "nokeur": 10.62569,
+  "hkdeur": 8.38282,
+  "wt": 3.0156356125209958
  },
  "XIOR.BR": {
   "price": 25.95,
@@ -6658,26 +6701,26 @@
     "s": "De Tijd"
    },
    {
+    "t": "Nieuws over het aandeel Xior",
+    "l": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lbFExRWJTUTFYUkttWVhRQ3NFS1Bpb1BvX0xSdEQ2cWhjWDZpSnQ1OXpMZlhwYXlsRUJIU3NLQzI0NGN4VzVlNDZKSjUwaGNKc3dWaHQwWV8zQWMyZk8zM25nSTNMeE9qSXZISlF3?oc=5",
+    "d": "12 Dec",
+    "nl": true,
+    "s": "De AandeelHouder"
+   },
+   {
     "t": "Xior Student Housing (ENXTBR:XIOR) Stock Looks Below Fair Value On Its 37% Five Year Fall",
     "l": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMnBOYkF6VGRSN1N1RldYbG4xWHpIU2dva3dnZGlwRk1iVlVIdnhUNlBuRWpOaVAwV1U4R09FRXNMSF9LTVhHOVNnRkZqZEJPV1BmTTIySm93bjlYMzd5c0Qxa0RoVzBLOF82MjhoM0FZRlozMGUwUjhPQ1ZwYVFsN3libWdQdzBsWmIzVkw4a1Q5TWxsS3R2UHVXcFVRZw?oc=5",
     "d": "05 Dec",
     "nl": false,
     "s": ""
-   },
-   {
-    "t": "Xior Student Housing: The Upside Is Getting Better, Despite Speculative Nature (XIORF)",
-    "l": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdlBlOXIwQ0wwZXRjRDE4T1AxX0hiRkpNSWlfUGhjNEdaLTJwYks0cktRYjZBOHZxSTRQWDVkVTEzNlVvUl9IeFAtRDZZeFNPV3FUcmFSS2Uyd0hJbkVrVHFwZ2czUElwMndvM0tQeXItTXBjaEpEYzZQbVQ0YnlfaTNZQTFRbWVoYk81QmlXR19iNS1WcWRPcmd3SWl5WW5lWmN5Tkd6MWs1cnMyT25hR2NFLUp0dTZK?oc=5",
-    "d": "01 Dec",
-    "nl": false,
-    "s": ""
    }
   ],
-  "when": "22 Dec 2026, 21:00 UTC",
+  "when": "22 Dec 2026, 21:14 UTC",
   "stale": false,
-  "usdeur": 1.0705492,
-  "nokeur": 10.6268,
-  "hkdeur": 8.3837,
-  "wt": 3.725021541319187
+  "usdeur": 1.0704346,
+  "nokeur": 10.62569,
+  "hkdeur": 8.38282,
+  "wt": 3.7249240093401754
  },
  "~buffett": {
   "daily": [
@@ -7741,7 +7784,7 @@
    ]
   ],
   "cur": 222.0316070481537,
-  "when": "22 Dec 2026, 21:01 UTC",
+  "when": "22 Dec 2026, 21:15 UTC",
   "stale": false
  }
 }
