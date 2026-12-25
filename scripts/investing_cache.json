@@ -289,7 +289,7 @@
     "s": ""
    }
   ],
-  "when": "25 Dec 2026, 09:30 UTC",
+  "when": "25 Dec 2026, 09:45 UTC",
   "stale": false,
   "usdeur": 1.0715816,
   "nokeur": 10.64443,
@@ -581,7 +581,7 @@
     "s": ""
    }
   ],
-  "when": "25 Dec 2026, 09:30 UTC",
+  "when": "25 Dec 2026, 09:45 UTC",
   "stale": false,
   "usdeur": 1.0715816,
   "nokeur": 10.64443,
@@ -851,7 +851,7 @@
   "qtime": 1798135201,
   "state": "CLOSED",
   "news": [],
-  "when": "25 Dec 2026, 09:30 UTC",
+  "when": "25 Dec 2026, 09:45 UTC",
   "stale": false,
   "usdeur": 1.0715816,
   "nokeur": 10.64443,
@@ -1134,7 +1134,7 @@
     "s": ""
    }
   ],
-  "when": "25 Dec 2026, 09:30 UTC",
+  "when": "25 Dec 2026, 09:45 UTC",
   "stale": false,
   "usdeur": 1.0715816,
   "nokeur": 10.64443,
@@ -1424,7 +1424,7 @@
     "s": "De Tijd"
    }
   ],
-  "when": "25 Dec 2026, 09:30 UTC",
+  "when": "25 Dec 2026, 09:45 UTC",
   "stale": false,
   "usdeur": 1.0715816,
   "nokeur": 10.64443,
@@ -1694,7 +1694,7 @@
   "qtime": 1798135288,
   "state": "CLOSED",
   "news": [],
-  "when": "25 Dec 2026, 09:30 UTC",
+  "when": "25 Dec 2026, 09:45 UTC",
   "stale": false,
   "usdeur": 1.0715816,
   "nokeur": 10.64443,
@@ -1982,7 +1982,7 @@
     "s": ""
    }
   ],
-  "when": "25 Dec 2026, 09:30 UTC",
+  "when": "25 Dec 2026, 09:45 UTC",
   "stale": false,
   "usdeur": 1.0715816,
   "nokeur": 10.64443,
@@ -2274,7 +2274,7 @@
     "s": ""
    }
   ],
-  "when": "25 Dec 2026, 09:30 UTC",
+  "when": "25 Dec 2026, 09:45 UTC",
   "stale": false,
   "usdeur": 1.0715816,
   "nokeur": 10.64443,
@@ -2549,7 +2549,7 @@
   "qtime": 1798117200,
   "state": "CLOSED",
   "news": [],
-  "when": "25 Dec 2026, 09:30 UTC",
+  "when": "25 Dec 2026, 09:45 UTC",
   "stale": false,
   "usdeur": 1.0715816,
   "nokeur": 10.64443,
@@ -2841,7 +2841,7 @@
     "s": ""
    }
   ],
-  "when": "25 Dec 2026, 09:30 UTC",
+  "when": "25 Dec 2026, 09:45 UTC",
   "stale": false,
   "usdeur": 1.0715816,
   "nokeur": 10.64443,
@@ -2852,9 +2852,9 @@
   "price": 24.49,
   "currency": "EUR",
   "day": 0.9480626545754101,
-  "wk": 0.961938702233911,
-  "mo": 5.047867147604057,
-  "ma200": 25.48224988937378,
+  "wk": 3.115788509971207,
+  "mo": 4.079893992597738,
+  "ma200": 25.46799988746643,
   "closes": [
    27.90999984741211,
    27.610000610351562,
@@ -3107,12 +3107,13 @@
    23.719999313354492,
    23.719999313354492,
    24.139999389648438,
-   24.139999389648438
+   24.139999389648438,
+   24.489999771118164
   ],
   "qtime": 1798099465,
   "state": "CLOSED",
   "news": [],
-  "when": "25 Dec 2026, 09:30 UTC",
+  "when": "25 Dec 2026, 09:45 UTC",
   "stale": false,
   "usdeur": 1.0715816,
   "nokeur": 10.64443,
@@ -3409,7 +3410,7 @@
     "s": ""
    }
   ],
-  "when": "25 Dec 2026, 09:30 UTC",
+  "when": "25 Dec 2026, 09:45 UTC",
   "stale": false,
   "usdeur": 1.0715816,
   "nokeur": 10.64443,
@@ -3706,7 +3707,7 @@
     "s": ""
    }
   ],
-  "when": "25 Dec 2026, 09:30 UTC",
+  "when": "25 Dec 2026, 09:45 UTC",
   "stale": false,
   "usdeur": 1.0715816,
   "nokeur": 10.64443,
@@ -3998,7 +3999,7 @@
     "s": ""
    }
   ],
-  "when": "25 Dec 2026, 09:30 UTC",
+  "when": "25 Dec 2026, 09:45 UTC",
   "stale": false,
   "usdeur": 1.0715816,
   "nokeur": 10.64443,
@@ -4283,7 +4284,7 @@
     "s": ""
    }
   ],
-  "when": "25 Dec 2026, 09:30 UTC",
+  "when": "25 Dec 2026, 09:45 UTC",
   "stale": false,
   "usdeur": 1.0715816,
   "nokeur": 10.64443,
@@ -4580,7 +4581,7 @@
     "s": ""
    }
   ],
-  "when": "25 Dec 2026, 09:30 UTC",
+  "when": "25 Dec 2026, 09:45 UTC",
   "stale": false,
   "usdeur": 1.0715816,
   "nokeur": 10.64443,
@@ -4855,7 +4856,7 @@
   "qtime": 1798117446,
   "state": "CLOSED",
   "news": [],
-  "when": "25 Dec 2026, 09:30 UTC",
+  "when": "25 Dec 2026, 09:45 UTC",
   "stale": false,
   "usdeur": 1.0715816,
   "nokeur": 10.64443,
@@ -5130,7 +5131,7 @@
   "qtime": 1798117203,
   "state": "CLOSED",
   "news": [],
-  "when": "25 Dec 2026, 09:30 UTC",
+  "when": "25 Dec 2026, 09:45 UTC",
   "stale": false,
   "usdeur": 1.0715816,
   "nokeur": 10.64443,
@@ -5427,7 +5428,7 @@
     "s": ""
    }
   ],
-  "when": "25 Dec 2026, 09:30 UTC",
+  "when": "25 Dec 2026, 09:45 UTC",
   "stale": false,
   "usdeur": 1.0715816,
   "nokeur": 10.64443,
@@ -5724,7 +5725,7 @@
     "s": ""
    }
   ],
-  "when": "25 Dec 2026, 09:30 UTC",
+  "when": "25 Dec 2026, 09:45 UTC",
   "stale": false,
   "usdeur": 1.0715816,
   "nokeur": 10.64443,
@@ -5999,7 +6000,7 @@
   "qtime": 1798114760,
   "state": "CLOSED",
   "news": [],
-  "when": "25 Dec 2026, 09:30 UTC",
+  "when": "25 Dec 2026, 09:45 UTC",
   "stale": false,
   "usdeur": 1.0715816,
   "nokeur": 10.64443,
@@ -6265,7 +6266,7 @@
   "qtime": 1798085328,
   "state": "CLOSED",
   "news": [],
-  "when": "25 Dec 2026, 09:30 UTC",
+  "when": "25 Dec 2026, 09:45 UTC",
   "stale": false,
   "usdeur": 1.0715816,
   "nokeur": 10.64443,
@@ -6555,7 +6556,7 @@
     "s": ""
    }
   ],
-  "when": "25 Dec 2026, 09:30 UTC",
+  "when": "25 Dec 2026, 09:45 UTC",
   "stale": false,
   "usdeur": 1.0715816,
   "nokeur": 10.64443,
