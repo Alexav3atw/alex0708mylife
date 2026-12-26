@@ -275,21 +275,21 @@
     "s": "De Tijd"
    },
    {
-    "t": "Aedifica investeert in drie zorglocaties in Duitsland en Finland",
-    "l": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNS1NUDVmMVVjOHFNdDVPbzA0a1JfMmlFVXFTU1QxMHF2NWtJZ1Vfdi1NRFJhc2tNUElURzRKSW8wdEphZE0ydFMzd0IxMUZINFhJTE9Da3BTWi03ZTRHR2JIbEpwR0VTMjR0Q0tVWThpekVRTmE0VC1JczJXQWV4aHpZRl9DYmh5YjlUZk14TjBMT3I2TDJFTDJpTUcyWTBUcUcxS3FWYmx3UmlfTmpodlc4YkQ?oc=5",
-    "d": "18 Dec",
-    "nl": true,
-    "s": "De AandeelHouder"
-   },
-   {
     "t": "Banque Degroof Petercam Sticks to Its Buy Rating for Aedifica (0DKX)",
     "l": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWGc2bzB5SGhHTnFWXzctVUctQ01EMEctai1NOXRpQnhnTjhpY2lvM1YzMXdIYUpUTlhNM29OblJJZXhGcC1zZlBaVDI1eF9nRTI4ckxId0kxdFNJMGUzYnBrQ2xwU282NkMzcllnSGFXZmFOUXpBZGdDNUduRFBtanU0MUNTSXZmQlFJN1VoWThCb2RMZnlLcHdoUTV0bm9NZU1aWkxpbWxfbVQ3MnRYR09mTmpHU25VamNMTHZ2NnVMay1jWlFNaE95UlR5UzZsNmtTXzYyN2FoUEs2ZjNpZA?oc=5",
     "d": "20 Dec",
     "nl": false,
     "s": ""
+   },
+   {
+    "t": "Aedifica completes Cancer Centre in Limerick and progresses on two other development projects",
+    "l": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZVpDWkx1SUk3dVBOS09iQS15SjFGWkNNZ0Z5Q0VsVGpOcVU5ZXIzS2JaS0VvQUhLSjVJdkNWa0xyems3dzJBVVNRRUdFT1lRSkFsOTJHaUQ2OVBuTmNod1hEV2pFcGhoWmtLeTZ6cjlscFBrZktFbnp1ZGd2NHJrV2hVTW9wV0NZbm5kU0ZZUGJzdmJRcjNiRUtmYnRTSEw5ZGw2UEpfOHpXcHZJOEVXV0p2bXlIWWVvNzRZZG90OGl0X0ZQRWh0Z0lEbnBBZ0QwbHk4MjZwd1ZvRWlDSzRvR1d6NnlxUk96dm9xVGdXRVpUR1RiaWs1Uw?oc=5",
+    "d": "08 Dec",
+    "nl": false,
+    "s": ""
    }
   ],
-  "when": "26 Dec 2026, 13:58 UTC",
+  "when": "26 Dec 2026, 16:00 UTC",
   "stale": false,
   "usdeur": 1.0704346,
   "nokeur": 10.63951,
@@ -560,13 +560,6 @@
   "state": "CLOSED",
   "news": [
    {
-    "t": "Aker Asa Stock Price Forecast. Should You Buy AKER.OL?",
-    "l": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE53XzZUNWgzQVBHbVFNdU5fM2YzdGw4eVFKdGM4ZWZaTmdQdmplcDRMQncxb1FNRG4zejhiSG42X3paeHpVNG1uTjNFbWo?oc=5",
-    "d": "23 Dec",
-    "nl": false,
-    "s": ""
-   },
-   {
     "t": "Aker ASA (AKER) Stock News Today",
     "l": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwWTNac1UxM3c3Vy1NeWVfbGxHaG9jalFadXdzWFNoVFhyRl9ONUVXbFlnMEhiOFVnOV96bXJma3BGVUlvU3FQV1QzUF90WGZ3b1ZiRHk0R3l0ZkgtUkk0?oc=5",
     "d": "23 Dec",
@@ -579,9 +572,16 @@
     "d": "25 Dec",
     "nl": false,
     "s": ""
+   },
+   {
+    "t": "Aker ASA: Mandatory Notification of Trade",
+    "l": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMXJzbUtodkdnR2lfMzBSeG5NcU01UUVfc3JPeFAyT3BnTWxvZ1MweUhiRTZ4TWEtWEhfaUZXV3lxZWwteWw0V0tkT3dMOGVkSW9hdE1tcUVFTjJTU3JYR0J3VDl0a3N5TkpxS2RLQXVnOVFqeXdzMnpOLVkyaHNiOTBDTFVFamNPMDZuaC1Tem9NOTd3RW1HNlVlZmZRUDFUcHJJWXpPZEhFUQ?oc=5",
+    "d": "01 Dec",
+    "nl": false,
+    "s": ""
    }
   ],
-  "when": "26 Dec 2026, 13:58 UTC",
+  "when": "26 Dec 2026, 16:00 UTC",
   "stale": false,
   "usdeur": 1.0704346,
   "nokeur": 10.63951,
@@ -859,9 +859,9 @@
     "s": ""
    },
    {
-    "t": "Arm Holdings Is Building Toward Its Next Big Stock Market Moment - 24/7 Wall St.",
-    "l": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOREtRNEt4Y1kyekN4bjJfSko1Wm1KMEdTQVZnR01VSEtvM0FWYzF5RFNLUkZlcW9SRkEyTHUyYUxYZ055Rjd2QnhSYzdkUlVkUUY4NDlPdmt1dXF0Y1ZYS0t4R2RrcXdDTnJjZ09MeUFLUFZvVWZrRWRuQkxEcGZzT3hrOExlZ1l1SDEwTmE4X0ZOczRoNWttYWgyQy12RkdkaS1oYkZiclpUMlZ0?oc=5",
-    "d": "22 Dec",
+    "t": "Linked to Nvidia’s Top Job, Arm’s CEO Is Now Up for a $273 Million Package - 24/7 Wall St.",
+    "l": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOajQtbEFjbXZRSHFvVDNLTHhjVXpZRV9nUDFXb3REZHlRVUM4Q2I4TDZOOVRKQlJaYWI0WDlPTjlHWm5oVWxleUNFSDItM0Y5VW9BUUVyeDZoajItc3g0ckZRSnFNaFcySHdVWTUzenBDaDZXQ3RtaThycGJEQllVcndHTG5NR3ptTXhFeExEVWhJb0dpZzZDVzd6NlQ1QUdfR2RrQ3FvdjJYTDNmMVBhZTZ0UlM?oc=5",
+    "d": "26 Dec",
     "nl": false,
     "s": ""
    },
@@ -873,7 +873,7 @@
     "s": ""
    }
   ],
-  "when": "26 Dec 2026, 13:58 UTC",
+  "when": "26 Dec 2026, 16:00 UTC",
   "stale": false,
   "usdeur": 1.0704346,
   "nokeur": 10.63951,
@@ -1156,7 +1156,7 @@
     "s": ""
    }
   ],
-  "when": "26 Dec 2026, 13:58 UTC",
+  "when": "26 Dec 2026, 16:00 UTC",
   "stale": false,
   "usdeur": 1.0704346,
   "nokeur": 10.63951,
@@ -1446,14 +1446,14 @@
     "s": "De Tijd"
    },
    {
-    "t": "bpost hacked: 29.4 million customer and delivery records claimed",
-    "l": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM1ljbzRUQlp6LTVtMEREcFpmLXM1QkxTdWJNTVpRakRlZlZDeXlvcWJrMFpQNi1ROGNkNjhMdjZlTVRrRExuY2wxa2hMVHd0TGZIQXFfd0w5MFNXeVczbm11R1AtVFd4RUVoa0xnQmJtRDRrazhvWGVRLVBTTVItZDdZUnl6Y2dT?oc=5",
-    "d": "20 Dec",
+    "t": "Bpost unable to create shipping labels after cyberattack",
+    "l": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYXp6T192OEF1VndPclZZZGI2MDhsamNaaXR5T294QTZ4S0dGcU1rNGM0ZC1MTmxmZUNGUDBwRjUtMjNwRVhyQkVxazBJS3JobDI5d3dWOXZvQ0dDRVVzXy1kakVyWTlIdnVON1FSbHNlQ2cyd3VsaHFrWFlxeGpjWDlNQWVqd3VjejRyeXZpZnJjclNwNVpndmpB?oc=5",
+    "d": "19 Dec",
     "nl": false,
     "s": ""
    }
   ],
-  "when": "26 Dec 2026, 13:58 UTC",
+  "when": "26 Dec 2026, 16:00 UTC",
   "stale": false,
   "usdeur": 1.0704346,
   "nokeur": 10.63951,
@@ -1738,14 +1738,14 @@
     "s": "De Belegger"
    },
    {
-    "t": "Does Greg Abel Know Something That Wall Street Doesn't? The Berkshire Hathaway CEO Is Piling Into a Classically Cycical Stock As Investors Begin to Worry About the Economy",
-    "l": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPNXdSR0xVaERTWmkzdmJNSWFtU3J4bEZBbkZ2MUVUclBzY3VRNDJsa0xXZDhtcHRIVW9tal91UDR4d2JMZnppZUhrcUxxV1hhajVNSlJfZ0FfYTVPMnl6RVBEZXM2OVJ5b1hnSmRoU3BpZk9wLUFaVWJYc0xpR0xYQmRydy1BbjdIWURoa2Z2Z1RRVnRydGZXSVVnTldPM0FKR1hGek9ZZXpoLXNnMTJnY3VULUo5cEtJbGhxSVRRNDJGeEJ6eFoyNXhMOHZmTk15dk1uSHJQRDI5VVV2akxsakpHeEkxRVFLM09zQ29najk4SF92QlNSNWFFcm9ZT0hSakNNcTNpN3VGOEpJUTBCSjBYTkRTMmdHZnQzMVh3dHpYdC1manR2czBLd19vSGVRMGVzV0h3dENVVlFYb3JV?oc=5",
-    "d": "25 Dec",
+    "t": "Warren Buffett’s Berkshire made an estimated $7 billion on BYD. Now Michael Burry owns the stock too",
+    "l": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS0ZITVQ0R1psYjNkVjFTQ2FVMmtVMmdRdTYyYnpzNWtjUHpzdXVtTUtjSXhjUUk3aUlSek8yRlhxZ29kQW1scS1NWFBlWmhJZ19abFFBS2ItSVI2dHNWTkQzM0c2TWRQYXhPazhiRXd2S2cwem5rVG1WRkFiSEY4OWFZTURQZkNEa20xaG9nbkp6WUV0RWUxd25pdWUtZFNpMEpUM2xBbw?oc=5",
+    "d": "24 Dec",
     "nl": false,
     "s": ""
    }
   ],
-  "when": "26 Dec 2026, 13:58 UTC",
+  "when": "26 Dec 2026, 16:00 UTC",
   "stale": false,
   "usdeur": 1.0704346,
   "nokeur": 10.63951,
@@ -2033,7 +2033,7 @@
     "s": ""
    }
   ],
-  "when": "26 Dec 2026, 13:58 UTC",
+  "when": "26 Dec 2026, 16:00 UTC",
   "stale": false,
   "usdeur": 1.0704346,
   "nokeur": 10.63951,
@@ -2325,7 +2325,7 @@
     "s": ""
    }
   ],
-  "when": "26 Dec 2026, 13:58 UTC",
+  "when": "26 Dec 2026, 16:00 UTC",
   "stale": false,
   "usdeur": 1.0704346,
   "nokeur": 10.63951,
@@ -2615,7 +2615,7 @@
     "s": ""
    }
   ],
-  "when": "26 Dec 2026, 13:58 UTC",
+  "when": "26 Dec 2026, 16:00 UTC",
   "stale": false,
   "usdeur": 1.0704346,
   "nokeur": 10.63951,
@@ -2907,7 +2907,7 @@
     "s": ""
    }
   ],
-  "when": "26 Dec 2026, 13:58 UTC",
+  "when": "26 Dec 2026, 16:00 UTC",
   "stale": false,
   "usdeur": 1.0704346,
   "nokeur": 10.63951,
@@ -3179,7 +3179,7 @@
   "qtime": 1798099465,
   "state": "CLOSED",
   "news": [],
-  "when": "26 Dec 2026, 13:58 UTC",
+  "when": "26 Dec 2026, 16:00 UTC",
   "stale": false,
   "usdeur": 1.0704346,
   "nokeur": 10.63951,
@@ -3476,7 +3476,7 @@
     "s": ""
    }
   ],
-  "when": "26 Dec 2026, 13:58 UTC",
+  "when": "26 Dec 2026, 16:00 UTC",
   "stale": false,
   "usdeur": 1.0704346,
   "nokeur": 10.63951,
@@ -3773,7 +3773,7 @@
     "s": ""
    }
   ],
-  "when": "26 Dec 2026, 13:58 UTC",
+  "when": "26 Dec 2026, 16:00 UTC",
   "stale": false,
   "usdeur": 1.0704346,
   "nokeur": 10.63951,
@@ -4065,7 +4065,7 @@
     "s": ""
    }
   ],
-  "when": "26 Dec 2026, 13:58 UTC",
+  "when": "26 Dec 2026, 16:00 UTC",
   "stale": false,
   "usdeur": 1.0704346,
   "nokeur": 10.63951,
@@ -4341,16 +4341,9 @@
     "d": "23 Dec",
     "nl": false,
     "s": ""
-   },
-   {
-    "t": "WisdomTree Space Economy ETF R (WSPC.MU) stock historical prices and data",
-    "l": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DT1BiUFpWaXFUTDVvcWtOdzNHQS1kVGxIOUZVM01iN3hHR1JpQTI4ZHFWM05qNlVuMjZRUmRnMGlnSFg1Vl8zanNhWVRBeU5qZ2tPdk5OTVZzSmYtbnpobg?oc=5",
-    "d": "21 Dec",
-    "nl": false,
-    "s": ""
    }
   ],
-  "when": "26 Dec 2026, 13:58 UTC",
+  "when": "26 Dec 2026, 16:00 UTC",
   "stale": false,
   "usdeur": 1.0704346,
   "nokeur": 10.63951,
@@ -4633,21 +4626,21 @@
     "s": "De Tijd"
    },
    {
-    "t": "Kbc Ancora NV (KBCA: EBR) Stock Price & News",
-    "l": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE94aldlYzB2b0xQM3lNZl93UEFIa3ViQzhvdWVkdFMwS3BKU3EzeTFaX3c1UVF4TFZkZmxyb3NGdkR4NVZDN25PNDQ2eDd0XzJUZlllWUFyeGc?oc=5",
-    "d": "24 Dec",
-    "nl": false,
-    "s": ""
-   },
-   {
     "t": "KBC Ancora SCA Market Cap – HAN:KB9",
     "l": "https://news.google.com/rss/articles/CBMidEFVX3lxTE94YjhNSFYzWW5GZEZuWU53T2xnOEZuSFJET2ZwU1ZmaUF0SEZIZFE1Zm55ME01czRRQWpURGtfb2RqaG9WekJsUWQwTDRUbDJfM0IxdnJVM2JGTkZUZnZoYnNmX0MxMEE4dEQzcV9neTgzRVc1?oc=5",
     "d": "22 Dec",
     "nl": false,
     "s": ""
+   },
+   {
+    "t": "KBC Ancora and Cera appoint Dirk Vanderschrick managing director and CEO in February 2027",
+    "l": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTE9qd1JSeHgxSUwzcUxiWlpLVUhXdVRPNWpKMWJoQjdvNFhjRl9BbVNZSzZqZWdNSml4SW9pUVpfRHh0bnV4NFpxV3lxMGl1MnlWSERYT25wYmpNUGcySmVNWmszNWNNU3hOY3JyVmVfaTYzcm14R2VrQWNLa1V0bDJxckRfOVZRV3dJVEJiWEhXb2JFQ1JUSTlKMDJVckI3NXRfV29mNEt6aWdHVUp6aHhHTDdSWG9kcTc4VHRQNmdBTXlJVU1WUnR6aTNYcWRrMHNEclNEVG5DQQ?oc=5",
+    "d": "11 Dec",
+    "nl": false,
+    "s": ""
    }
   ],
-  "when": "26 Dec 2026, 13:58 UTC",
+  "when": "26 Dec 2026, 16:00 UTC",
   "stale": false,
   "usdeur": 1.0704346,
   "nokeur": 10.63951,
@@ -4944,7 +4937,7 @@
     "s": ""
    }
   ],
-  "when": "26 Dec 2026, 13:58 UTC",
+  "when": "26 Dec 2026, 16:00 UTC",
   "stale": false,
   "usdeur": 1.0704346,
   "nokeur": 10.63951,
@@ -5241,7 +5234,7 @@
     "s": ""
    }
   ],
-  "when": "26 Dec 2026, 13:58 UTC",
+  "when": "26 Dec 2026, 16:00 UTC",
   "stale": false,
   "usdeur": 1.0704346,
   "nokeur": 10.63951,
@@ -5519,7 +5512,7 @@
    {
     "t": "shell plc",
     "l": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tanBqN1oxVjRnOVM0NXRBUVhQdGg0RG8xMkVsZFBseWRXNVdfdDlMckZyeGp0Nm96ZGVXUms2aFF2M2ZTUHpxSHpsZGZ3WmJIX1ZQcEdKS2VFMGpxR21zOFlwWWd4SHo2YXc?oc=5",
-    "d": "25 Dec",
+    "d": "26 Dec",
     "nl": true,
     "s": "De Tijd"
    },
@@ -5531,14 +5524,14 @@
     "s": "De AandeelHouder"
    },
    {
-    "t": "Shell wins 28,800 acres of US offshore oil and gas rights — but government documents classify all five blocks as economically nonviable",
-    "l": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPOUhTM2pWMzREVFViMDhlcHJIb0lZSkxEN2ZDNmU2ejZPY2kzaG9IZ1JFUlNDYnhzZ2k0VllIcHdVN0tiWFN1TnEwdFBlVGQ0Mi03azVPTEhXYmwzcXBBcDJFQ25fRWgxT3g4VVhTb2dsanVqanBaRWZGSW5yaDRoTnllR05kRUczXzdsQ09hUzVWRUpzc2lCSkhjTXdGZUpXSnQ0TkM4NXdZWGFEN1ZtamtBV2NPSjBPeWk0SkFxQVFUQ0UyZVdjcDZwTGljX2hScEZHbVdWVDhFYi1KRFI0X3FGdG5mekdxWlBoNjk5WWtteVUyaXVOUzZXSEMtMlVoem5zOEVB?oc=5",
+    "t": "Shell CEO Says Blockade May Mean Energy Shortages Last Into 2027",
+    "l": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUE5peTN1Q0FReVdyZWZzcWNOa3h4c1U3TkluZjliZDRaaEhHV2d3c09QX3hPZjFLUUdzRzRLdjkwR2RyWGdpd2dmTGxGQzlmUk8tOEFYTGNzSGJaMUZreVJtak5sU3BBbjUzekNhUS05ZjNEUTcxUzdFZGNETFNrd1pCTEhFRjZOSkt4ZDR2dzA1Tkd3S05CdkdIbw?oc=5",
     "d": "25 Dec",
     "nl": false,
     "s": ""
    }
   ],
-  "when": "26 Dec 2026, 13:58 UTC",
+  "when": "26 Dec 2026, 16:00 UTC",
   "stale": false,
   "usdeur": 1.0704346,
   "nokeur": 10.63951,
@@ -5835,7 +5828,7 @@
     "s": ""
    }
   ],
-  "when": "26 Dec 2026, 13:58 UTC",
+  "when": "26 Dec 2026, 16:00 UTC",
   "stale": false,
   "usdeur": 1.0704346,
   "nokeur": 10.63951,
@@ -6110,7 +6103,7 @@
   "qtime": 1798114760,
   "state": "CLOSED",
   "news": [],
-  "when": "26 Dec 2026, 13:58 UTC",
+  "when": "26 Dec 2026, 16:00 UTC",
   "stale": false,
   "usdeur": 1.0704346,
   "nokeur": 10.63951,
@@ -6398,7 +6391,7 @@
     "s": ""
    }
   ],
-  "when": "26 Dec 2026, 13:58 UTC",
+  "when": "26 Dec 2026, 16:00 UTC",
   "stale": false,
   "usdeur": 1.0704346,
   "nokeur": 10.63951,
@@ -6674,28 +6667,21 @@
   "state": "CLOSED",
   "news": [
    {
-    "t": "CEO Teunissen en oud-CFO splitsen belang in kotmadam Xior",
-    "l": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSHB3RFh2aUhoYjN4VnZtR2xEZkxNcTN5dEtKckRyVmdvb3UyVTdNZnhWbjI5U0t2Si1jRWo3MlVZc0Y4MTJGaVZkTFloYU1UU2NHekdyYUdwOFBlSWRlSnptV21GQ25DeV9aX3A3SGx0TEJ5OGZXdDFMMkVjMmpxeUZoY2ZIU3lGOU1wVjdpakg3bHpQRVhRd28zMk5od2xPQ0RjX0tDc2lsdw?oc=5",
-    "d": "23 Dec",
-    "nl": true,
-    "s": "De Tijd"
-   },
-   {
-    "t": "Nieuws over het aandeel Xior",
-    "l": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lbFExRWJTUTFYUkttWVhRQ3NFS1Bpb1BvX0xSdEQ2cWhjWDZpSnQ1OXpMZlhwYXlsRUJIU3NLQzI0NGN4VzVlNDZKSjUwaGNKc3dWaHQwWV8zQWMyZk8zM25nSTNMeE9qSXZISlF3?oc=5",
-    "d": "12 Dec",
-    "nl": true,
-    "s": "De AandeelHouder"
-   },
-   {
     "t": "Xior Student Housing (ENXTBR:XIOR) Stock Looks Below Fair Value On Its 37% Five Year Fall",
     "l": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMnBOYkF6VGRSN1N1RldYbG4xWHpIU2dva3dnZGlwRk1iVlVIdnhUNlBuRWpOaVAwV1U4R09FRXNMSF9LTVhHOVNnRkZqZEJPV1BmTTIySm93bjlYMzd5c0Qxa0RoVzBLOF82MjhoM0FZRlozMGUwUjhPQ1ZwYVFsN3libWdQdzBsWmIzVkw4a1Q5TWxsS3R2UHVXcFVRZw?oc=5",
     "d": "05 Dec",
     "nl": false,
     "s": ""
+   },
+   {
+    "t": "Xior Student Housing: The Upside Is Getting Better, Despite Speculative Nature (XIORF)",
+    "l": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdlBlOXIwQ0wwZXRjRDE4T1AxX0hiRkpNSWlfUGhjNEdaLTJwYks0cktRYjZBOHZxSTRQWDVkVTEzNlVvUl9IeFAtRDZZeFNPV3FUcmFSS2Uyd0hJbkVrVHFwZ2czUElwMndvM0tQeXItTXBjaEpEYzZQbVQ0YnlfaTNZQTFRbWVoYk81QmlXR19iNS1WcWRPcmd3SWl5WW5lWmN5Tkd6MWs1cnMyT25hR2NFLUp0dTZK?oc=5",
+    "d": "01 Dec",
+    "nl": false,
+    "s": ""
    }
   ],
-  "when": "26 Dec 2026, 13:58 UTC",
+  "when": "26 Dec 2026, 16:00 UTC",
   "stale": false,
   "usdeur": 1.0704346,
   "nokeur": 10.63951,
@@ -7764,7 +7750,7 @@
    ]
   ],
   "cur": 224.27863353710254,
-  "when": "26 Dec 2026, 13:58 UTC",
+  "when": "26 Dec 2026, 16:01 UTC",
   "stale": false
  }
 }
