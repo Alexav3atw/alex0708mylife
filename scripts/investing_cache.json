@@ -289,12 +289,12 @@
     "s": ""
    }
   ],
-  "when": "27 Dec 2026, 20:25 UTC",
+  "when": "27 Dec 2026, 21:00 UTC",
   "stale": false,
-  "usdeur": 1.0704346,
+  "usdeur": 1.0696331,
   "nokeur": 10.63951,
-  "hkdeur": 8.37801,
-  "wt": 2.259216134901743
+  "hkdeur": 8.37599,
+  "wt": 2.2590544632156404
  },
  "AKER.OL": {
   "price": 1016.0,
@@ -581,12 +581,12 @@
     "s": ""
    }
   ],
-  "when": "27 Dec 2026, 20:25 UTC",
+  "when": "27 Dec 2026, 21:00 UTC",
   "stale": false,
-  "usdeur": 1.0704346,
+  "usdeur": 1.0696331,
   "nokeur": 10.63951,
-  "hkdeur": 8.37801,
-  "wt": 1.0839115966702073
+  "hkdeur": 8.37599,
+  "wt": 1.083834030910689
  },
  "ARM": {
   "price": 184.79,
@@ -873,12 +873,12 @@
     "s": ""
    }
   ],
-  "when": "27 Dec 2026, 20:25 UTC",
+  "when": "27 Dec 2026, 21:00 UTC",
   "stale": false,
-  "usdeur": 1.0704346,
+  "usdeur": 1.0696331,
   "nokeur": 10.63951,
-  "hkdeur": 8.37801,
-  "wt": 0.9797383618003898
+  "hkdeur": 8.37599,
+  "wt": 0.980402338104821
  },
  "ASCE.BR": {
   "price": 56.3,
@@ -1163,12 +1163,12 @@
     "s": ""
    }
   ],
-  "when": "27 Dec 2026, 20:25 UTC",
+  "when": "27 Dec 2026, 21:00 UTC",
   "stale": false,
-  "usdeur": 1.0704346,
+  "usdeur": 1.0696331,
   "nokeur": 10.63951,
-  "hkdeur": 8.37801,
-  "wt": 1.2780862789514378
+  "hkdeur": 8.37599,
+  "wt": 1.2779948178643332
  },
  "BPOST.BR": {
   "price": 0.8,
@@ -1460,12 +1460,12 @@
     "s": ""
    }
   ],
-  "when": "27 Dec 2026, 20:25 UTC",
+  "when": "27 Dec 2026, 21:00 UTC",
   "stale": false,
-  "usdeur": 1.0704346,
+  "usdeur": 1.0696331,
   "nokeur": 10.63951,
-  "hkdeur": 8.37801,
-  "wt": 0.9080541946369006
+  "hkdeur": 8.37599,
+  "wt": 0.9079892134027233
  },
  "BRK-B": {
   "price": 587.84,
@@ -1752,12 +1752,12 @@
     "s": ""
    }
   ],
-  "when": "27 Dec 2026, 20:25 UTC",
+  "when": "27 Dec 2026, 21:00 UTC",
   "stale": false,
-  "usdeur": 1.0704346,
+  "usdeur": 1.0696331,
   "nokeur": 10.63951,
-  "hkdeur": 8.37801,
-  "wt": 4.986671561021623
+  "hkdeur": 8.37599,
+  "wt": 4.990051067105691
  },
  "1211.HK": {
   "price": 57.05,
@@ -2040,12 +2040,12 @@
     "s": ""
    }
   ],
-  "when": "27 Dec 2026, 20:25 UTC",
+  "when": "27 Dec 2026, 21:00 UTC",
   "stale": false,
-  "usdeur": 1.0704346,
+  "usdeur": 1.0696331,
   "nokeur": 10.63951,
-  "hkdeur": 8.37801,
-  "wt": 5.796926843759196
+  "hkdeur": 8.37599,
+  "wt": 5.797909928926166
  },
  "AI": {
   "price": 4.79,
@@ -2332,12 +2332,12 @@
     "s": ""
    }
   ],
-  "when": "27 Dec 2026, 20:25 UTC",
+  "when": "27 Dec 2026, 21:00 UTC",
   "stale": false,
-  "usdeur": 1.0704346,
+  "usdeur": 1.0696331,
   "nokeur": 10.63951,
-  "hkdeur": 8.37801,
-  "wt": 0.6095065862469441
+  "hkdeur": 8.37599,
+  "wt": 0.6099196535988431
  },
  "CPINV.BR": {
   "price": 13.82,
@@ -2622,12 +2622,12 @@
     "s": ""
    }
   ],
-  "when": "27 Dec 2026, 20:25 UTC",
+  "when": "27 Dec 2026, 21:00 UTC",
   "stale": false,
-  "usdeur": 1.0704346,
+  "usdeur": 1.0696331,
   "nokeur": 10.63951,
-  "hkdeur": 8.37801,
-  "wt": 5.490322674323361
+  "hkdeur": 8.37599,
+  "wt": 5.489929781536216
  },
  "DIDIY": {
   "price": 2.76,
@@ -2914,12 +2914,12 @@
     "s": ""
    }
   ],
-  "when": "27 Dec 2026, 20:25 UTC",
+  "when": "27 Dec 2026, 21:00 UTC",
   "stale": false,
-  "usdeur": 1.0704346,
+  "usdeur": 1.0696331,
   "nokeur": 10.63951,
-  "hkdeur": 8.37801,
-  "wt": 0.1170659831622523
+  "hkdeur": 8.37599,
+  "wt": 0.11714531968913063
  },
  "FLXC.AS": {
   "price": 24.54,
@@ -3186,12 +3186,12 @@
   "qtime": 1798099465,
   "state": "CLOSED",
   "news": [],
-  "when": "27 Dec 2026, 20:25 UTC",
+  "when": "27 Dec 2026, 21:00 UTC",
   "stale": false,
-  "usdeur": 1.0704346,
+  "usdeur": 1.0696331,
   "nokeur": 10.63951,
-  "hkdeur": 8.37801,
-  "wt": 2.785456242048693
+  "hkdeur": 8.37599,
+  "wt": 2.7852569121128536
  },
  "GTT.PA": {
   "price": 205.8,
@@ -3483,12 +3483,12 @@
     "s": ""
    }
   ],
-  "when": "27 Dec 2026, 20:25 UTC",
+  "when": "27 Dec 2026, 21:00 UTC",
   "stale": false,
-  "usdeur": 1.0704346,
+  "usdeur": 1.0696331,
   "nokeur": 10.63951,
-  "hkdeur": 8.37801,
-  "wt": 0.7007908247110282
+  "hkdeur": 8.37599,
+  "wt": 0.7007406754435518
  },
  "GBLB.BR": {
   "price": 84.3,
@@ -3759,13 +3759,6 @@
   "state": "CLOSED",
   "news": [
    {
-    "t": "Beursgenoteerde belangen wegen op intrinsieke waarde GBL",
-    "l": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPalJTTFpjTk16cDhaeWVJTy1oNG9BWElEbUZyQ2plc1lkbGdib1d0X1JLZE1ZUldoamhVZ3RLZVduXzA1OWlBVlM0T19qUW9KbnU3NU1vQ19MX3h4eGFBZEpfd3Z6Y1oyeVBMRjI2U0JzYzBSOW9mZHRDbXRxQTBjTVV3a2RmZFpIUFdGMGQyQm1WVkhSVzZieTBOTmdad1N6ZWZtQ0hTTnl3SlZQbm1aUVREMC1kcE5oNjNNSWFjYw?oc=5",
-    "d": "23 Dec",
-    "nl": true,
-    "s": "De Tijd"
-   },
-   {
     "t": "CVC and Groupe Bruxelles Lambert take control of Recordati in a €6.9bn tender offer",
     "l": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYzJzWU1aWEVMSUlHYXBtZEdsS1lzRndPOWdwLUViejNGZDhHWW43VE4yQ1NtM0JVME50NzBPQnMyWDdpYlJkZ19VcllmSUN0ZzhYSE9ZS2NFcVFvdHlKZmhXQ3RST2M5Q3QwT3JzVXNvbWVHcUZ0NElpMU1lNHlEelE5cTZ6UVBlOXpPSDBFSlJ4X2tjcFFKQU5weFNoZTFldVVaeGdIZzNMUkpjYjJvZHYyaUpEY09ldHU2dw?oc=5",
     "d": "21 Dec",
@@ -3778,14 +3771,21 @@
     "d": "23 Dec",
     "nl": false,
     "s": ""
+   },
+   {
+    "t": "Groupe Bruxelles Lambert : GBL – Transactions on GBL shares 21-12-2026",
+    "l": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMWI2dmJYd3ZadGZZNlpnYlU5UWdOOFh6UFdSMjZLUUN3cDVWVWhYUmU0TzVFbUpadnFhNHZHUnRrOFN1Um8wdEUxWWxaLWwySUFVb3NGNlpxNk1aMEdoN183SWItb0xrdFRHSlNHMzN5cFpBNzRsNFlUcXlHT0NvZGdTQWhCb1ZGeEFTTzVYeDhERlpHd2NBQ2VGYWtjdm13dTA1b0xZci1RNThhT2FmRV9NWGRSUXI2dmE1cnJR?oc=5",
+    "d": "21 Dec",
+    "nl": false,
+    "s": ""
    }
   ],
-  "when": "27 Dec 2026, 20:25 UTC",
+  "when": "27 Dec 2026, 21:00 UTC",
   "stale": false,
-  "usdeur": 1.0704346,
+  "usdeur": 1.0696331,
   "nokeur": 10.63951,
-  "hkdeur": 8.37801,
-  "wt": 5.741172645591805
+  "hkdeur": 8.37599,
+  "wt": 5.740761801738718
  },
  "INRG.MI": {
   "price": 7.91,
@@ -4072,12 +4072,12 @@
     "s": ""
    }
   ],
-  "when": "27 Dec 2026, 20:25 UTC",
+  "when": "27 Dec 2026, 21:00 UTC",
   "stale": false,
-  "usdeur": 1.0704346,
+  "usdeur": 1.0696331,
   "nokeur": 10.63951,
-  "hkdeur": 8.37801,
-  "wt": 1.0774063019366826
+  "hkdeur": 8.37599,
+  "wt": 1.0773292017023313
  },
  "JEDI.DE": {
   "price": 68.43,
@@ -4350,12 +4350,12 @@
     "s": ""
    }
   ],
-  "when": "27 Dec 2026, 20:25 UTC",
+  "when": "27 Dec 2026, 21:00 UTC",
   "stale": false,
-  "usdeur": 1.0704346,
+  "usdeur": 1.0696331,
   "nokeur": 10.63951,
-  "hkdeur": 8.37801,
-  "wt": 0.776726856737539
+  "hkdeur": 8.37599,
+  "wt": 0.7766712734143546
  },
  "KBCA.BR": {
   "price": 86.8,
@@ -4624,35 +4624,13 @@
   ],
   "qtime": 1798117201,
   "state": "CLOSED",
-  "news": [
-   {
-    "t": "Ex-Belfius-topper gaat KBC-aandeelhouders Cera en KBC Ancora leiden",
-    "l": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTmNlUFRWWHE2anhjXzJ0MXFYWTcycE9lUVB4R1RrWW8zRE9nUC1LUHFaQWkxNU5FeXV3YkxiRlFNRVVoYTY4Umw5alpiQWp3OG1UdVFZdkNBdXdES09jWFV3ZEstSzRiR1J4N0loTTJBY1l0Ym9oV3p1Zmdudlh2d1BiY3RIcjFScmVlV1owWEYwbVkySW5xcENmQWpBNmt5ejhXUGhpakliM2hWakhDRlBpSXU?oc=5",
-    "d": "24 Dec",
-    "nl": true,
-    "s": "De Tijd"
-   },
-   {
-    "t": "Kbc Ancora NV (KBCA: EBR) Stock Price & News",
-    "l": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE94aldlYzB2b0xQM3lNZl93UEFIa3ViQzhvdWVkdFMwS3BKU3EzeTFaX3c1UVF4TFZkZmxyb3NGdkR4NVZDN25PNDQ2eDd0XzJUZlllWUFyeGc?oc=5",
-    "d": "24 Dec",
-    "nl": false,
-    "s": ""
-   },
-   {
-    "t": "KBC Ancora C.V.A. Advanced Charts | KBCA",
-    "l": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNHNnWFo4d2JOOXBBbVZ5Wmx2WmZKTlpfbW12S0hWX2l4bXZyNGpDQmoyV0hpYlRUOThMS25jdHB6U3czWDg2RzVpQmdrT2QtQnhGY0k3NkVSNjV1QzJFWW82c2tyRnJMbzRRdzZ1SFhCaVk5VTR6cVg4YVFZbGNVQUlTb1Bka00?oc=5",
-    "d": "24 Dec",
-    "nl": false,
-    "s": ""
-   }
-  ],
-  "when": "27 Dec 2026, 20:25 UTC",
+  "news": [],
+  "when": "27 Dec 2026, 21:00 UTC",
   "stale": false,
-  "usdeur": 1.0704346,
+  "usdeur": 1.0696331,
   "nokeur": 10.63951,
-  "hkdeur": 8.37801,
-  "wt": 4.926194005905186
+  "hkdeur": 8.37599,
+  "wt": 4.9258414827097745
  },
  "NN.AS": {
   "price": 84.32,
@@ -4944,12 +4922,12 @@
     "s": ""
    }
   ],
-  "when": "27 Dec 2026, 20:25 UTC",
+  "when": "27 Dec 2026, 21:00 UTC",
   "stale": false,
-  "usdeur": 1.0704346,
+  "usdeur": 1.0696331,
   "nokeur": 10.63951,
-  "hkdeur": 8.37801,
-  "wt": 16.21308971223515
+  "hkdeur": 8.37599,
+  "wt": 16.21192948789441
  },
  "PNL.AS": {
   "price": 0.8125,
@@ -5241,12 +5219,12 @@
     "s": ""
    }
   ],
-  "when": "27 Dec 2026, 20:25 UTC",
+  "when": "27 Dec 2026, 21:00 UTC",
   "stale": false,
-  "usdeur": 1.0704346,
+  "usdeur": 1.0696331,
   "nokeur": 10.63951,
-  "hkdeur": 8.37801,
-  "wt": 1.62314687291346
+  "hkdeur": 8.37599,
+  "wt": 1.6230307189573678
  },
  "SHELL.AS": {
   "price": 45.805,
@@ -5538,12 +5516,12 @@
     "s": ""
    }
   ],
-  "when": "27 Dec 2026, 20:25 UTC",
+  "when": "27 Dec 2026, 21:00 UTC",
   "stale": false,
-  "usdeur": 1.0704346,
+  "usdeur": 1.0696331,
   "nokeur": 10.63951,
-  "hkdeur": 8.37801,
-  "wt": 10.39835559633581
+  "hkdeur": 8.37599,
+  "wt": 10.397611479977936
  },
  "SOF.BR": {
   "price": 291.6,
@@ -5814,13 +5792,6 @@
   "state": "CLOSED",
   "news": [
    {
-    "t": "Sofina stapt in Indiase specialist in elektrische scooters Bounce",
-    "l": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMTVyZEFuejJSN1NYVU51TTlHRnVsWFBab05MdjJqYnJLekZFSUVPRVVwWk51dDFFdGNVUTQwV3lDMmpnOFllb2ZZWThNOEEwTFFXWEpETnJsNTUzSXY0VEZWM2FBS1hLcDE0bWFpQTJuaHl5UnJMTjJMZjdFZGpId2t3RFJzMjR6b1hhX0V0SEg1N1JqcVRpUEVuNHI4dzJWbDNrb2JEY0ZiWExFcHc2ZFFfMFpEQjVPNk1rYUdXaEQ?oc=5",
-    "d": "24 Dec",
-    "nl": true,
-    "s": "De Tijd"
-   },
-   {
     "t": "Hocco secures Rs 460 crore investment from Sofina to expand its national footprint and strengthen manufactur..",
     "l": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOWmw3aVVPZkxyaW1HanE0akhxZUVwcHdaN3ZjVUtoSEpCdjExaUFrcHBfNTYyR1I5MlVKeEJDcW9lazgxQklrMm5Gbi1mdkh5MnNocmxDUW44TFE0c3ZnMWtHNTJDdVJUeFJ3MkEtb3poUGVJY09hM29qTTdyNS1kc3ZqSmRqMjUtZ0ZIdnRQUHRsQVVDLWthVzdueFEydlA1UXJWR29LdUFuMVRyTkRKUWY3NEN1NFAwVkUzV2NIbHd2YnJRemdDM0MxaHFCNnY2dmJ2bkhqLXJSbmw0SG5kX3V5Rkl1UVprbnlkcDY2eWVyc1ZKbWJiTVB6WUdjc2dISmpNRHgtMnFFNWlPVXpUWXFlX19FdTFlM3dHazBnM2p0RnZKbXpFRDJKalRRYW1TaU40T1Z3WGE4RG5laVJMYXpR0gHHAkFVX3lxTFBEcFV0bHNIV09NMTZUZlFNMXZydDVzWktaRDlWWUl3SXVjdi1KQlQzMU5Yczh2cThWbFN4T1FJekdZMi1xTXVxMTBRaHNYWTV3YklQTWc1MWJDd1F6UkxweF9ucXdBUGwyYlpIWV9GcW5PWl9rejhEMnJWeU96dlRlN0lQOHNUdXFOZ1dMeFo3am9EcGdVNVR2dmJGTmtiLXg4NkFiaWlRTGxQVlN1aUV4QWFRWm8xVnNfdXh1QzVfSlR1UUhlSGpPdmpfYjNNaTRId2h3bmdlZ3VWY21aNG1JUXdkdVhOM2ZxXzJ2R2UzYXR6VlhrbktGLS1mLXhUUWRyOTFFSFlBak03aGtaQ1ZETFFad2NlNk1yUVVBS0V2MlpFRzhXUUY5a1NaMF9xLVNHc1F6Q0Z0S2M4MVA3MmF3YnAwOEgwSQ?oc=5",
     "d": "24 Dec",
@@ -5833,14 +5804,21 @@
     "d": "23 Dec",
     "nl": false,
     "s": ""
+   },
+   {
+    "t": "Hocco raises ₹460 cr from Sofina in a mix of primary and secondary share sale",
+    "l": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTmt3aWxyQzZDNG1KN2M2dEl5bHNsdTN4cUpnZm1uOHo4YkhpbGF1MTc3NXUyNWVxSzdsRG5ZakZ2aG5PWHptZVRUdzZyLWUyWVk4OVlGeVFKX2dZaXlsZWlWWnlGTFQ1c2huOUYwdTg0UjFLbzZBTDMtRjNqYzc5VWQyTnQ4bEloWUNFUVdyNWZyeGJfdTBRWFF4TkEtQTVjYWpHUUNjQ2M4RkNMYUlWaUd6VjBsb3NKaUdnVXoxNVJvYTV0ZXdvQzZVVdIB0AFBVV95cUxOU0V5ODdVeFJuZUxCT1h2c05MN1Z3Ym8tM1huUk8wNC1NSzNkRFlzNG0xaVhfd3pkSTVPWmc1b214N3VXRFlXd084R3NZVjBKYmFTQ2twRm1LaE5JcGYtZlZlQmZWaktOMlJEa0w3cHhSWmdWb3BweUlZZG1YdlJ4a2M5WXBZLUphWjBlNTR3WlJaaERyenUtbjVCc0J0WXVmcWhDemVYUzdpTnJ5MllfQlNIWXNpRFNmbUVHcmF2cVNnWFhOazBja3FiTVlBbVYt?oc=5",
+    "d": "23 Dec",
+    "nl": false,
+    "s": ""
    }
   ],
-  "when": "27 Dec 2026, 20:25 UTC",
+  "when": "27 Dec 2026, 21:00 UTC",
   "stale": false,
-  "usdeur": 1.0704346,
+  "usdeur": 1.0696331,
   "nokeur": 10.63951,
-  "hkdeur": 8.37801,
-  "wt": 3.640843293396654
+  "hkdeur": 8.37599,
+  "wt": 3.6405827511382194
  },
  "WEB.BR": {
   "price": 38.4,
@@ -6110,12 +6088,12 @@
   "qtime": 1798114760,
   "state": "CLOSED",
   "news": [],
-  "when": "27 Dec 2026, 20:25 UTC",
+  "when": "27 Dec 2026, 21:00 UTC",
   "stale": false,
-  "usdeur": 1.0704346,
+  "usdeur": 1.0696331,
   "nokeur": 10.63951,
-  "hkdeur": 8.37801,
-  "wt": 21.793300671285618
+  "hkdeur": 8.37599,
+  "wt": 21.79174112166536
  },
  "1810.HK": {
   "price": 25.28,
@@ -6398,12 +6376,12 @@
     "s": ""
    }
   ],
-  "when": "27 Dec 2026, 20:25 UTC",
+  "when": "27 Dec 2026, 21:00 UTC",
   "stale": false,
-  "usdeur": 1.0704346,
+  "usdeur": 1.0696331,
   "nokeur": 10.63951,
-  "hkdeur": 8.37801,
-  "wt": 3.082481555342314
+  "hkdeur": 8.37599,
+  "wt": 3.083004305064053
  },
  "XIOR.BR": {
   "price": 26.3,
@@ -6674,13 +6652,6 @@
   "state": "CLOSED",
   "news": [
    {
-    "t": "CEO Teunissen en oud-CFO splitsen belang in kotmadam Xior",
-    "l": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSHB3RFh2aUhoYjN4VnZtR2xEZkxNcTN5dEtKckRyVmdvb3UyVTdNZnhWbjI5U0t2Si1jRWo3MlVZc0Y4MTJGaVZkTFloYU1UU2NHekdyYUdwOFBlSWRlSnptV21GQ25DeV9aX3A3SGx0TEJ5OGZXdDFMMkVjMmpxeUZoY2ZIU3lGOU1wVjdpakg3bHpQRVhRd28zMk5od2xPQ0RjX0tDc2lsdw?oc=5",
-    "d": "23 Dec",
-    "nl": true,
-    "s": "De Tijd"
-   },
-   {
     "t": "Nieuws over het aandeel Xior",
     "l": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CXzdTdDVLVjU1OUU2ZmZfWTNqS25IQnFRaHJEY3lEcjNFdUM3S1l3SDdnc0xuSEZuSDA2R3c3ZHo4b0hodFJYRzJ1VXk5VU8wblhncUtmUk14UlZkRGFDNWdYWEwycE1zb2xN?oc=5",
     "d": "25 Dec",
@@ -6693,14 +6664,21 @@
     "d": "05 Dec",
     "nl": false,
     "s": ""
+   },
+   {
+    "t": "Xior Student Housing: The Upside Is Getting Better, Despite Speculative Nature (XIORF)",
+    "l": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdlBlOXIwQ0wwZXRjRDE4T1AxX0hiRkpNSWlfUGhjNEdaLTJwYks0cktRYjZBOHZxSTRQWDVkVTEzNlVvUl9IeFAtRDZZeFNPV3FUcmFSS2Uyd0hJbkVrVHFwZ2czUElwMndvM0tQeXItTXBjaEpEYzZQbVQ0YnlfaTNZQTFRbWVoYk81QmlXR19iNS1WcWRPcmd3SWl5WW5lWmN5Tkd6MWs1cnMyT25hR2NFLUp0dTZK?oc=5",
+    "d": "01 Dec",
+    "nl": false,
+    "s": ""
    }
   ],
-  "when": "27 Dec 2026, 20:25 UTC",
+  "when": "27 Dec 2026, 21:00 UTC",
   "stale": false,
-  "usdeur": 1.0704346,
+  "usdeur": 1.0696331,
   "nokeur": 10.63951,
-  "hkdeur": 8.37801,
-  "wt": 3.731535206086014
+  "hkdeur": 8.37599,
+  "wt": 3.731268173826816
  },
  "~buffett": {
   "daily": [
@@ -7764,7 +7742,7 @@
    ]
   ],
   "cur": 224.27863353710254,
-  "when": "27 Dec 2026, 20:25 UTC",
+  "when": "27 Dec 2026, 21:01 UTC",
   "stale": false
  }
 }
