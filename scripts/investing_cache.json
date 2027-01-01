@@ -283,7 +283,7 @@
     "s": "De AandeelHouder"
    }
   ],
-  "when": "01 Jan 2027, 09:30 UTC",
+  "when": "01 Jan 2027, 09:45 UTC",
   "stale": false,
   "usdeur": 1.0551863,
   "nokeur": 10.585,
@@ -576,7 +576,7 @@
     "s": ""
    }
   ],
-  "when": "01 Jan 2027, 09:30 UTC",
+  "when": "01 Jan 2027, 09:45 UTC",
   "stale": false,
   "usdeur": 1.0551863,
   "nokeur": 10.585,
@@ -868,7 +868,7 @@
     "s": ""
    }
   ],
-  "when": "01 Jan 2027, 09:30 UTC",
+  "when": "01 Jan 2027, 09:45 UTC",
   "stale": false,
   "usdeur": 1.0551863,
   "nokeur": 10.585,
@@ -1144,7 +1144,7 @@
   "qtime": 1798722022,
   "state": "CLOSED",
   "news": [],
-  "when": "01 Jan 2027, 09:30 UTC",
+  "when": "01 Jan 2027, 09:45 UTC",
   "stale": false,
   "usdeur": 1.0551863,
   "nokeur": 10.585,
@@ -1442,7 +1442,7 @@
     "s": ""
    }
   ],
-  "when": "01 Jan 2027, 09:30 UTC",
+  "when": "01 Jan 2027, 09:45 UTC",
   "stale": false,
   "usdeur": 1.0551863,
   "nokeur": 10.585,
@@ -1734,7 +1734,7 @@
     "s": ""
    }
   ],
-  "when": "01 Jan 2027, 09:30 UTC",
+  "when": "01 Jan 2027, 09:45 UTC",
   "stale": false,
   "usdeur": 1.0551863,
   "nokeur": 10.585,
@@ -2023,7 +2023,7 @@
     "s": ""
    }
   ],
-  "when": "01 Jan 2027, 09:30 UTC",
+  "when": "01 Jan 2027, 09:45 UTC",
   "stale": false,
   "usdeur": 1.0551863,
   "nokeur": 10.585,
@@ -2315,7 +2315,7 @@
     "s": ""
    }
   ],
-  "when": "01 Jan 2027, 09:30 UTC",
+  "when": "01 Jan 2027, 09:45 UTC",
   "stale": false,
   "usdeur": 1.0551863,
   "nokeur": 10.585,
@@ -2591,7 +2591,7 @@
   "qtime": 1798722028,
   "state": "CLOSED",
   "news": [],
-  "when": "01 Jan 2027, 09:30 UTC",
+  "when": "01 Jan 2027, 09:45 UTC",
   "stale": false,
   "usdeur": 1.0551863,
   "nokeur": 10.585,
@@ -2883,7 +2883,7 @@
     "s": ""
    }
   ],
-  "when": "01 Jan 2027, 09:30 UTC",
+  "when": "01 Jan 2027, 09:45 UTC",
   "stale": false,
   "usdeur": 1.0551863,
   "nokeur": 10.585,
@@ -2894,9 +2894,9 @@
   "price": 24.74,
   "currency": "EUR",
   "day": 1.227495908346965,
-  "wk": 1.2427553935143276,
-  "mo": 2.6890811660215563,
-  "ma200": 25.40159990310669,
+  "wk": 2.48550288583278,
+  "mo": 3.428092358732404,
+  "ma200": 25.3918999004364,
   "closes": [
    27.649999618530273,
    28.459999084472656,
@@ -3151,12 +3151,13 @@
    24.489999771118164,
    24.190000534057617,
    24.190000534057617,
-   24.440000534057617
+   24.440000534057617,
+   24.739999771118164
   ],
   "qtime": 1798704644,
   "state": "CLOSED",
   "news": [],
-  "when": "01 Jan 2027, 09:30 UTC",
+  "when": "01 Jan 2027, 09:45 UTC",
   "stale": false,
   "usdeur": 1.0551863,
   "nokeur": 10.585,
@@ -3454,7 +3455,7 @@
     "s": ""
    }
   ],
-  "when": "01 Jan 2027, 09:30 UTC",
+  "when": "01 Jan 2027, 09:45 UTC",
   "stale": false,
   "usdeur": 1.0551863,
   "nokeur": 10.585,
@@ -3752,7 +3753,7 @@
     "s": ""
    }
   ],
-  "when": "01 Jan 2027, 09:30 UTC",
+  "when": "01 Jan 2027, 09:45 UTC",
   "stale": false,
   "usdeur": 1.0551863,
   "nokeur": 10.585,
@@ -4024,7 +4025,7 @@
   "qtime": 1798648514,
   "state": "CLOSED",
   "news": [],
-  "when": "01 Jan 2027, 09:30 UTC",
+  "when": "01 Jan 2027, 09:45 UTC",
   "stale": false,
   "usdeur": 1.0551863,
   "nokeur": 10.585,
@@ -4304,7 +4305,7 @@
     "s": ""
    }
   ],
-  "when": "01 Jan 2027, 09:30 UTC",
+  "when": "01 Jan 2027, 09:45 UTC",
   "stale": false,
   "usdeur": 1.0551863,
   "nokeur": 10.585,
@@ -4602,7 +4603,7 @@
     "s": ""
    }
   ],
-  "when": "01 Jan 2027, 09:30 UTC",
+  "when": "01 Jan 2027, 09:45 UTC",
   "stale": false,
   "usdeur": 1.0551863,
   "nokeur": 10.585,
@@ -4900,7 +4901,7 @@
     "s": ""
    }
   ],
-  "when": "01 Jan 2027, 09:30 UTC",
+  "when": "01 Jan 2027, 09:45 UTC",
   "stale": false,
   "usdeur": 1.0551863,
   "nokeur": 10.585,
@@ -5176,7 +5177,7 @@
   "qtime": 1798722022,
   "state": "CLOSED",
   "news": [],
-  "when": "01 Jan 2027, 09:30 UTC",
+  "when": "01 Jan 2027, 09:45 UTC",
   "stale": false,
   "usdeur": 1.0551863,
   "nokeur": 10.585,
@@ -5474,7 +5475,7 @@
     "s": ""
    }
   ],
-  "when": "01 Jan 2027, 09:30 UTC",
+  "when": "01 Jan 2027, 09:45 UTC",
   "stale": false,
   "usdeur": 1.0551863,
   "nokeur": 10.585,
@@ -5772,7 +5773,7 @@
     "s": ""
    }
   ],
-  "when": "01 Jan 2027, 09:30 UTC",
+  "when": "01 Jan 2027, 09:45 UTC",
   "stale": false,
   "usdeur": 1.0551863,
   "nokeur": 10.585,
@@ -6048,7 +6049,7 @@
   "qtime": 1798712832,
   "state": "CLOSED",
   "news": [],
-  "when": "01 Jan 2027, 09:30 UTC",
+  "when": "01 Jan 2027, 09:45 UTC",
   "stale": false,
   "usdeur": 1.0551863,
   "nokeur": 10.585,
@@ -6337,7 +6338,7 @@
     "s": ""
    }
   ],
-  "when": "01 Jan 2027, 09:30 UTC",
+  "when": "01 Jan 2027, 09:45 UTC",
   "stale": false,
   "usdeur": 1.0551863,
   "nokeur": 10.585,
@@ -6621,7 +6622,7 @@
     "s": ""
    }
   ],
-  "when": "01 Jan 2027, 09:30 UTC",
+  "when": "01 Jan 2027, 09:45 UTC",
   "stale": false,
   "usdeur": 1.0551863,
   "nokeur": 10.585,
