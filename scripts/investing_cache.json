@@ -290,7 +290,7 @@
     "s": ""
    }
   ],
-  "when": "01 Jan 2027, 12:45 UTC",
+  "when": "01 Jan 2027, 13:00 UTC",
   "stale": false,
   "usdeur": 1.0551863,
   "nokeur": 10.585,
@@ -583,7 +583,7 @@
     "s": ""
    }
   ],
-  "when": "01 Jan 2027, 12:45 UTC",
+  "when": "01 Jan 2027, 13:00 UTC",
   "stale": false,
   "usdeur": 1.0551863,
   "nokeur": 10.585,
@@ -854,13 +854,6 @@
   "state": "CLOSED",
   "news": [
    {
-    "t": "Arm Holdings vs. Ingram Micro: Which Tech Stock Offers Greater Upside?",
-    "l": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdUlZSlJIZ0tBS0FyV1dPMkhFalpHVTZLbHlRZG9jLWNURlV6dWVFeC0xeWc2VVo3Zm4yVUNaaC1GaU5NRzU4Y2VMdXpqaGNIZlFfZGJ2TDM3VTFyeHdUUURoTklJbHdKQUEyRFl5T0NXNjFsUnM5NWVvVzd0UjVjaXVkT2swYXhScHJFTmlqUjdxSzFQdlY1U3loRS1HZ2U4?oc=5",
-    "d": "29 Dec",
-    "nl": false,
-    "s": ""
-   },
-   {
     "t": "What's Going On With Arm Holdings Stock Tuesday?",
     "l": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNLUxJYUlRZVVkQ1FjaTRGblgyNXJLSGFBU3Y3cmJjLTBsN05rekZ4UEMtVS1HYnQ3Wmg4UmFsS3NadFpWVUd0V1ladmtWcDVla0wyLWNDdTUxN3lFRWI1T2ZSTEtBOGJHUzNOUDEwMEJ2RjIzU0o5cnBFYVFXWGFnQXJ0OHRqazRReGFmclVSTGFxY3ZpdzVZRURJaDNuMDAyQWt3?oc=5",
     "d": "29 Dec",
@@ -873,9 +866,16 @@
     "d": "29 Dec",
     "nl": false,
     "s": ""
+   },
+   {
+    "t": "Arm Holdings vs. Ingram Micro: Which Tech Stock Offers Greater Upside?",
+    "l": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbjFXc0RtdWliZHZIM1Q4R3VRZTI5TGw3RVdQOGUwU29jWnFkNFhybVZxN0F3OVZ1OFhOb2s0ZXJjNUxRdS1WX3VHdGVIc05uRzZyTGxRUGNOMVdGN0tlX2NtMzVpNEdUbmtFdkRyTGFCNTRmQjhRdUc3SVVIVkVsblpTUmtqWDFTZndfcVByWGRrZXE0dU40R0tqdUF6R1kyQkRkT3ZtZ2RvMVQ1?oc=5",
+    "d": "29 Dec",
+    "nl": false,
+    "s": ""
    }
   ],
-  "when": "01 Jan 2027, 12:45 UTC",
+  "when": "01 Jan 2027, 13:00 UTC",
   "stale": false,
   "usdeur": 1.0551863,
   "nokeur": 10.585,
@@ -1151,7 +1151,7 @@
   "qtime": 1798722022,
   "state": "CLOSED",
   "news": [],
-  "when": "01 Jan 2027, 12:45 UTC",
+  "when": "01 Jan 2027, 13:00 UTC",
   "stale": false,
   "usdeur": 1.0551863,
   "nokeur": 10.585,
@@ -1449,7 +1449,7 @@
     "s": ""
    }
   ],
-  "when": "01 Jan 2027, 12:45 UTC",
+  "when": "01 Jan 2027, 13:00 UTC",
   "stale": false,
   "usdeur": 1.0551863,
   "nokeur": 10.585,
@@ -1734,14 +1734,14 @@
     "s": "De Tijd"
    },
    {
-    "t": "How Warren Buffett Learned to Face Death in His Final Years",
-    "l": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYnFQMUNFTTZQWkx1cEhZaWJqZ1I5M3hkX05ZbDNaLTdLdlZsUWdRbmxZQklGaVg0SVBqQU5Vd2RRY0dlTTk1RGN2dWdoSThyZ2N1M3RHNWo3czAyVFZDS2ZMVXh4bS1WVzc1aVRqRHhOakhVaHAyVkxVM1hiMkdQc3hHS1ZRdWxHdDNOcEhveWExQmZtY1JiNkJQYkdUdw?oc=5",
+    "t": "Warren Buffett Wrote in 2013, \"The Risks of Being Out of the Game Are Huge.\" $10,000 Put Into Berkshire That Day Is Worth About $57,000.",
+    "l": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNU0RtUm9ua3d4Q3Zfb01KZjdLc0Y2UjRRTk85VWptbVI4dXFDcGhoV1E3ODN5cmZqM1N5TWFFd2d6UnZzN1QycjRoZUxpeFZfWnNLVzd3VGlJZDFRUlEtVHFBbXJtUjcxNzVpNlFWTzVsZVR2YkRLcGdQUWUtYmVSMUZuc1o0UVVhRWQzLXQ0UkgzZzBYb01DcXpCZ2wtWVhoZklpNS1CWm9TT2F1ZTNJOGV5SGE2OXI2NXhxbkRiQlhNT2hQTnY0VlEzbUZBXzVNOTlheVVJV1ZaVllxWGV6V0tTaGxsWjNwUWNweHEyaGowRDY2OWVXZTZHTFlfb0U?oc=5",
     "d": "01 Jan",
     "nl": false,
     "s": ""
    }
   ],
-  "when": "01 Jan 2027, 12:45 UTC",
+  "when": "01 Jan 2027, 13:00 UTC",
   "stale": false,
   "usdeur": 1.0551863,
   "nokeur": 10.585,
@@ -2023,14 +2023,14 @@
     "s": ""
    },
    {
-    "t": "BYD’s Europe Expansion Puts Its In-House EV Playbook to the Test",
-    "l": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVWpsTDIzaFJKLUhDS2g2Vl9vRjRZV293MGh1TUFETjA4Y19qNHROYUFKUVZhNE5Fa1R4YUJza3kyYk04VFBJOGRsMWU0aVFCdzcyeW9mVnlDbnRSZVItcUVFRFZkNGV6bVh3bFpGSjlUbVd4TVdkTFdENUp5VkRQNjZYbTdOWkp6SlRrbzA4b29UeDdjeVMxWFg4dk5LSDhReGtXSDRjSjNkWnB6NDFnWnljZVFrUQ?oc=5",
-    "d": "28 Dec",
+    "t": "Ford CEO makes $30,000 claim, and BYD should pay attention",
+    "l": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTk1DNzBvTG1ZMEhzcThJTmx3ZE1SSGVzVFJ3OE13ODVjdGJVWFh0b3hGbXNta0lPdkdsd2RRYzRCdlp4aFpGVjZzTGpqS3dWSnlrd1dRVzJmczVRbWdabXR0dVZrblhjcGZtd2dXbU9TTWpDTlZiZWdvQU5mcWU1THhJX01lYVpXRW9JMlNJYWFjS2hHNy1PMy0tWXE?oc=5",
+    "d": "29 Dec",
     "nl": false,
     "s": ""
    }
   ],
-  "when": "01 Jan 2027, 12:45 UTC",
+  "when": "01 Jan 2027, 13:00 UTC",
   "stale": false,
   "usdeur": 1.0551863,
   "nokeur": 10.585,
@@ -2322,7 +2322,7 @@
     "s": ""
    }
   ],
-  "when": "01 Jan 2027, 12:45 UTC",
+  "when": "01 Jan 2027, 13:00 UTC",
   "stale": false,
   "usdeur": 1.0551863,
   "nokeur": 10.585,
@@ -2620,7 +2620,7 @@
     "s": ""
    }
   ],
-  "when": "01 Jan 2027, 12:45 UTC",
+  "when": "01 Jan 2027, 13:00 UTC",
   "stale": false,
   "usdeur": 1.0551863,
   "nokeur": 10.585,
@@ -2891,21 +2891,21 @@
   "state": "CLOSED",
   "news": [
    {
-    "t": "DiDi Global (OTCPK:DIDI.Y) Stays Under Pressure On A Valuation Gap That Stands Out",
-    "l": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUUFqSnVfTkpXWnpEUDVhVmRjQmdPQXJIQ3V5c0Zrb1M0cU1ON3ZDbHZLNncxTVhxM0l0Szc4ZzFFUGVERzBPMmdsUFpYRnROSUVOMWxYdFY4SGp5aFNfZ0Z2OUFaN0dGdkFJTi1xUmJvalF4UmZPT1lHZDdZczE3aG5HOXJEN2ZiemV4S28xVjRXT28?oc=5",
-    "d": "25 Dec",
+    "t": "XR Glasses VITURE Partners with Didi & Phantom Blade Zero to Deliver 174-Inch Giant Screen for Ride-Hailing Back Seats | Frontline",
+    "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5qN0Y5SzhLX1BBN2NLQm1ua1UwUEVRR01NejhXeTAwM1FxT1lCZjF3YmpsbXgxd0ZwQTcyNkhmRHlneHN2QmRKeDlYUjlYLTVNaWJr?oc=5",
+    "d": "10 Dec",
     "nl": false,
     "s": ""
    },
    {
-    "t": "DiDi Global (OTCPK:DIDI.Y) Stock Looks Undervalued After a 49% Fall",
-    "l": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVEtqLW9DVFVoTVc4QzJ5WDk4M3dLOWVYZmJfVGl5T0lKcXlsa05jT3A4Y1FIZ2ZudUVYNlZlZndvTnU3SlJpV0JqSXcxUTdLcWFmck9JRUFXMUJ0c1ZOQ25NcE1aaFZXN3B5QUw1VTR0UDFKd1dyTHpzMTRnSTFiNVpXdDViZjRDOGdQSGlYZVRySHc?oc=5",
-    "d": "24 Dec",
+    "t": "25 apps linked to ride-sharing service 'Didi' banned",
+    "l": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOcFk5aENoa3ZPU01neW1nN2wwXzFYVTBOZ1pHTkF2MkVMYS1ueHVvNE5HdENiWGxuOUZ5cFNDYkVFQmtfVWlWRlJLM1BZanZIN1hWNkJ4WUxGU2RsbU1QcTlLUnR6R2I0VVAtSmY1Szc5clRLY01EZnB1SUZhMmF4eHVrajJhOXBqX2k3SHJkWEJXYmZjT3lNb2psclN4QzNsQkRGaG5valdWbzh2YnNkWlkxRHM2Ynd3eE9mZ2xialRoTEpfS0tyTGcxd196T3JWTGJRQ1FrV1JWdUR0eGkyWXA2OUJYYi1NRW9WSVRDNmI2SjZTUUlzM3VpaDlGV1hjX1FScTVjYWZrVUk2RUstQ0R2OFI3RHRvdjMzQUtiQ1pXSUNPRmZkMUR2VjVxVzZNaXAzQVU2TS0xamlJZmJz?oc=5",
+    "d": "23 Dec",
     "nl": false,
     "s": ""
    }
   ],
-  "when": "01 Jan 2027, 12:45 UTC",
+  "when": "01 Jan 2027, 13:00 UTC",
   "stale": false,
   "usdeur": 1.0551863,
   "nokeur": 10.585,
@@ -3187,7 +3187,7 @@
     "s": ""
    }
   ],
-  "when": "01 Jan 2027, 12:45 UTC",
+  "when": "01 Jan 2027, 13:00 UTC",
   "stale": false,
   "usdeur": 1.0551863,
   "nokeur": 10.585,
@@ -3464,28 +3464,14 @@
   "state": "CLOSED",
   "news": [
    {
-    "t": "GTT receives an order from Hudong-Zhonghua for five LNG carrier tanks",
-    "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSUUzc1F5OEhXaUVnOVFSblc0VWN6dXExeFJzbkJqYXROU2FwVGxBemcxV3E2UkRpVTlHMll2M0JCeldBYjlQQlZUMkhENk5kdUlndU84SFJUSEE0bENEQ21MSVNRTEc4ZFkzR1V2QWZNb2IzcGxwcVloS2h3eU5hbmliMWJwaFl4azh0QnhFT05vM3lnc3lz?oc=5",
-    "d": "28 Dec",
-    "nl": false,
-    "s": ""
-   },
-   {
-    "t": "HD Hyundai Enlists GTT For LNG Carrier Tank Designs",
-    "l": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMHJlRjc2bWNCTFhlTXczanZ5ZEdYX0NvY25KUDRsR0R4T0hCOEwwR1Q4d0xHVXBaOTlEdmkwNWVMLWlRam93cW9faEh5VTl2RlVDc2ZkSmNtVjZZZXNYQ1VXVzF4MTB6amhVNkNyN3cyRDNVNUM2dHpFYzdyTjNtTjRka04?oc=5",
-    "d": "22 Dec",
-    "nl": false,
-    "s": ""
-   },
-   {
-    "t": "GTT, Bloom Energy and Ponant develop an onboard energy system using LNG and CO₂",
-    "l": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNFRUX2dDTXBxNFpHMGtkeVdpZnFvZWxBTHBHbGc2SHExeXQxcnFHVzBCZGRvc0FObllESjFmRFNxU0p1b3RQUmtGN1dTMmZRWFhpS0h6OFRWWWxab256OV9oZ1BBTzRJcjA3a01OUUpHYmRWZlB1blZyVXJiRnNXN2pYd0VBOUtmbDZpNlJEZC1YVFRnZGVDaUY0YkNPS29zRzZpdWxVLXdVRWtKSmc?oc=5",
-    "d": "28 Dec",
+    "t": "Gaztransport & Technigaz (ENXTPA:GTT) Stock Forecast & Analyst Predictions",
+    "l": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbjJyc28xcEptSUtNWnA1Z2VqdjVjNU5YVGo0U3B2RlpaSmJ4ZnkwdHdEQmgzNjh1YjBUYmRGbHlYNjFrMHp1V3lUMW9qWTVCd0dXQUptb3BNaklzak1zZDVsTTZRSlVkSUI2clRhbkR0Z2cwenA1dlMwUVpCZzhlSnI4c0NBSnJnYWg4?oc=5",
+    "d": "16 Dec",
     "nl": false,
     "s": ""
    }
   ],
-  "when": "01 Jan 2027, 12:45 UTC",
+  "when": "01 Jan 2027, 13:00 UTC",
   "stale": false,
   "usdeur": 1.0551863,
   "nokeur": 10.585,
@@ -3762,6 +3748,13 @@
   "state": "CLOSED",
   "news": [
    {
+    "t": "Beursgenoteerde belangen wegen op intrinsieke waarde GBL",
+    "l": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPalJTTFpjTk16cDhaeWVJTy1oNG9BWElEbUZyQ2plc1lkbGdib1d0X1JLZE1ZUldoamhVZ3RLZVduXzA1OWlBVlM0T19qUW9KbnU3NU1vQ19MX3h4eGFBZEpfd3Z6Y1oyeVBMRjI2U0JzYzBSOW9mZHRDbXRxQTBjTVV3a2RmZFpIUFdGMGQyQm1WVkhSVzZieTBOTmdad1N6ZWZtQ0hTTnl3SlZQbm1aUVREMC1kcE5oNjNNSWFjYw?oc=5",
+    "d": "23 Dec",
+    "nl": true,
+    "s": "De Tijd"
+   },
+   {
     "t": "Groupe Bruxelles Lambert : GBL – Transactions on GBL shares 28-12-2026",
     "l": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTl8zdW85TTNCQ0xFZF9Gb3VUaXJSc1ZRTFZxWGdOR1lIQXBaMW5vYkNvRHJ5bW50OGYzcmtMVUpuM21lVHZZb0ZtUnlEQkFyZzZjWTQwTXhGbUMxQjZmUVpNd28zdHhCczJ5NGkzNXdyaTBlUHQ3VWxlRVRCeGEwRUlPbFN1TFY1YTBQR05KRURMRHlVZHdWdEcxa1NmSmJNNEkwWXljTjBLX3RybEQ2N1VSNHlQRTFqRDFla3lB?oc=5",
     "d": "28 Dec",
@@ -3774,16 +3767,9 @@
     "d": "21 Dec",
     "nl": false,
     "s": ""
-   },
-   {
-    "t": "GBL Round 12 (Regular Season): Panathinaikos beat PAOK by one after a very close game",
-    "l": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcGUzZGxoUmo4OVYwN01vQ1JDaHdmOUVGTWdGdUpUb1NIQ3lfS05yUDZpeUdocV9zWFZ2Qmlwb015cGZJbkVRVm1FQlJvYUVWU1pSOGpvcGNPOFQ2LXBUTkxRZnl3REtHX2ItRTRwQXJHbnZOYXNpdmJZVVFobTZweUNDbGhLcXhZaHJNQTJmcTB2X3d3UjdLMXpyanhYemtURURkTldwamJFYjlJLTdBelpYZ1pMZUdhSUN1VEdpTm5ad0dRLVJVaA?oc=5",
-    "d": "29 Dec",
-    "nl": false,
-    "s": ""
    }
   ],
-  "when": "01 Jan 2027, 12:45 UTC",
+  "when": "01 Jan 2027, 13:00 UTC",
   "stale": false,
   "usdeur": 1.0551863,
   "nokeur": 10.585,
@@ -4077,7 +4063,7 @@
     "s": ""
    }
   ],
-  "when": "01 Jan 2027, 12:45 UTC",
+  "when": "01 Jan 2027, 13:00 UTC",
   "stale": false,
   "usdeur": 1.0551863,
   "nokeur": 10.585,
@@ -4357,7 +4343,7 @@
     "s": ""
    }
   ],
-  "when": "01 Jan 2027, 12:45 UTC",
+  "when": "01 Jan 2027, 13:00 UTC",
   "stale": false,
   "usdeur": 1.0551863,
   "nokeur": 10.585,
@@ -4655,7 +4641,7 @@
     "s": ""
    }
   ],
-  "when": "01 Jan 2027, 12:45 UTC",
+  "when": "01 Jan 2027, 13:00 UTC",
   "stale": false,
   "usdeur": 1.0551863,
   "nokeur": 10.585,
@@ -4930,8 +4916,30 @@
   ],
   "qtime": 1798722001,
   "state": "CLOSED",
-  "news": [],
-  "when": "01 Jan 2027, 12:45 UTC",
+  "news": [
+   {
+    "t": "NN Group NV (NN: VIE) Stock price and news – Google Finance",
+    "l": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03NHVqcmNEeXZjekZacndCVDhXM3FLckNGVVY4XzViODNBR1NyQ3UydVdxSVhVZ0s1aW1SSjhYUGd4Sm01V0NRS0RQdGRlc3NHOEpyanBYekhoVlAwR0d4OE93?oc=5",
+    "d": "29 Dec",
+    "nl": false,
+    "s": ""
+   },
+   {
+    "t": "NN rolls out customer loyalty programme across international businesses",
+    "l": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObHhCQXdJQVVma3pzVmdRclB3VWVGeFEyb1VqLVk2QnJlXzlNNW0wSXE0TkpGT1pTOFdabVJraDZJb3RrQ3pzbWxiMFlwSnpNTFlBQ0sya29oUGZDbnZ4akdqeFR0b0MtVXNuRGVRWXJveFlqOFJfdFAzMjM3Z0VHcWM3QkFWOW1nY2lUMGNJQ3lJV0wxQm13TkRyd19tSTBYMzVUOA?oc=5",
+    "d": "15 Dec",
+    "nl": false,
+    "s": ""
+   },
+   {
+    "t": "NN Group NV (2NN: FRA) Stock Price & News - Google Finance",
+    "l": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Ya1FuTnd1cF9aSFYtQkVxRDhfdU9DeU85Ui1wby1MRjdmQmcwb3ExbTVXaENpeEtsV3B0YU5LYnl2RDlBMDBpd01UcU1pejBmTlpJZHZjaWlmT3kxZEVn?oc=5",
+    "d": "13 Dec",
+    "nl": false,
+    "s": ""
+   }
+  ],
+  "when": "01 Jan 2027, 13:00 UTC",
   "stale": false,
   "usdeur": 1.0551863,
   "nokeur": 10.585,
@@ -5207,7 +5215,7 @@
   "qtime": 1798722022,
   "state": "CLOSED",
   "news": [],
-  "when": "01 Jan 2027, 12:45 UTC",
+  "when": "01 Jan 2027, 13:00 UTC",
   "stale": false,
   "usdeur": 1.0551863,
   "nokeur": 10.585,
@@ -5484,6 +5492,13 @@
   "state": "CLOSED",
   "news": [
    {
+    "t": "shell plc",
+    "l": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tanBqN1oxVjRnOVM0NXRBUVhQdGg0RG8xMkVsZFBseWRXNVdfdDlMckZyeGp0Nm96ZGVXUms2aFF2M2ZTUHpxSHpsZGZ3WmJIX1ZQcEdKS2VFMGpxR21zOFlwWWd4SHo2YXc?oc=5",
+    "d": "31 Dec",
+    "nl": true,
+    "s": "De Tijd"
+   },
+   {
     "t": "Shell compenseert koersval chippers in groene AEX",
     "l": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdXRJQlBJOThENHgwUnZwbFUwcmREZVYtcWx3NC1lNzNtR1JlODlVeHhSdU5HRW92SGtfS2JyQkhvU0FuN3k5YXEzRk9TaDBweXpnLVpLX3Z4cTVyZ1g0R3FUc2N3TGVreHgyRzRqR2tna19qODI5T2xkcklqOTVNeWs2c19FSkVlRlZIaHkwM0h5TVgwNUQxdHJ4RXRrWUlx?oc=5",
     "d": "22 Dec",
@@ -5491,21 +5506,14 @@
     "s": "De AandeelHouder"
    },
    {
-    "t": "Beursupdate: Shell trekt de kar terwijl chippers wegzakken",
-    "l": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOa2d2dFlCdVhrQUV5T0I0X2tvNmI2TUJaT1dGYWJCSGt1NGpWMUJWMnhPRlVuX1hqU3U2NDhxbXhTTGlCV0VETlp2Y0RYZld5LXBzMDcyazBmTWpRVGdpTks3SDA0M3JPamhMYy1tOFg2bFNIRnVUTm5xUTVaTzQ3VTRmdE9oVkJVSTRSa2RyZzFEWFA4ZWE1Y2tsMmhiRGQ1RnR5cm1HbmNiTkk?oc=5",
-    "d": "22 Dec",
-    "nl": true,
-    "s": "De AandeelHouder"
-   },
-   {
-    "t": "Crucifix Made From 20,000 Russian Shell Shards Installed in Riga’s Historic Dome Cathedral",
-    "l": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQUFQdmxpa0dPYTYxdjBVVUhDYVliVUk5NUVEUjdmN0VfbmZoSmdDV1ZmSTcyemtDRlNObG0zcUpyb2VIeW5mbHc4azZLMHFZWEdCVFN3M3RSb3Ntam9sYjQ1X2U5N25aejB2LXdGSU1MSGg5cGc4d2lMUFdCMnVmcXkxU3h2YldDbWU5bzZrME1oSWkwZ1B6Q05JQXRzandRazBTTEhYM05nOHBGRFAxeDlzU0NVZ3lMNFRabFdLY0N4VVlrampYTHJzbmhlYk4y?oc=5",
-    "d": "30 Dec",
+    "t": "Shell plc Director/PDMR Shareholding",
+    "l": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4xRHZjTGZFb21zczJjOF9LX1lSTWZrV1JHeXZOOVJmWnJPbDNmZ0JpcVN4dklCNmpDc0w5R2VEZ1pEdW5fSFk2UFgxekVXQ1d4aWNndWhFZmRNUmo1RnJXc3drdmwza1ZYdU9vSzhBanE3Z0kxVm1v?oc=5",
+    "d": "28 Dec",
     "nl": false,
     "s": ""
    }
   ],
-  "when": "01 Jan 2027, 12:45 UTC",
+  "when": "01 Jan 2027, 13:00 UTC",
   "stale": false,
   "usdeur": 1.0551863,
   "nokeur": 10.585,
@@ -5782,6 +5790,13 @@
   "state": "CLOSED",
   "news": [
    {
+    "t": "Sofina stapt in Indiase specialist in elektrische scooters Bounce",
+    "l": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMTVyZEFuejJSN1NYVU51TTlHRnVsWFBab05MdjJqYnJLekZFSUVPRVVwWk51dDFFdGNVUTQwV3lDMmpnOFllb2ZZWThNOEEwTFFXWEpETnJsNTUzSXY0VEZWM2FBS1hLcDE0bWFpQTJuaHl5UnJMTjJMZjdFZGpId2t3RFJzMjR6b1hhX0V0SEg1N1JqcVRpUEVuNHI4dzJWbDNrb2JEY0ZiWExFcHc2ZFFfMFpEQjVPNk1rYUdXaEQ?oc=5",
+    "d": "24 Dec",
+    "nl": true,
+    "s": "De Tijd"
+   },
+   {
     "t": "Hocco secures Rs 460 crore investment from Sofina to expand its national footprint and strengthen manufactur..",
     "l": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOWmw3aVVPZkxyaW1HanE0akhxZUVwcHdaN3ZjVUtoSEpCdjExaUFrcHBfNTYyR1I5MlVKeEJDcW9lazgxQklrMm5Gbi1mdkh5MnNocmxDUW44TFE0c3ZnMWtHNTJDdVJUeFJ3MkEtb3poUGVJY09hM29qTTdyNS1kc3ZqSmRqMjUtZ0ZIdnRQUHRsQVVDLWthVzdueFEydlA1UXJWR29LdUFuMVRyTkRKUWY3NEN1NFAwVkUzV2NIbHd2YnJRemdDM0MxaHFCNnY2dmJ2bkhqLXJSbmw0SG5kX3V5Rkl1UVprbnlkcDY2eWVyc1ZKbWJiTVB6WUdjc2dISmpNRHgtMnFFNWlPVXpUWXFlX19FdTFlM3dHazBnM2p0RnZKbXpFRDJKalRRYW1TaU40T1Z3WGE4RG5laVJMYXpR0gHHAkFVX3lxTFBEcFV0bHNIV09NMTZUZlFNMXZydDVzWktaRDlWWUl3SXVjdi1KQlQzMU5Yczh2cThWbFN4T1FJekdZMi1xTXVxMTBRaHNYWTV3YklQTWc1MWJDd1F6UkxweF9ucXdBUGwyYlpIWV9GcW5PWl9rejhEMnJWeU96dlRlN0lQOHNUdXFOZ1dMeFo3am9EcGdVNVR2dmJGTmtiLXg4NkFiaWlRTGxQVlN1aUV4QWFRWm8xVnNfdXh1QzVfSlR1UUhlSGpPdmpfYjNNaTRId2h3bmdlZ3VWY21aNG1JUXdkdVhOM2ZxXzJ2R2UzYXR6VlhrbktGLS1mLXhUUWRyOTFFSFlBak03aGtaQ1ZETFFad2NlNk1yUVVBS0V2MlpFRzhXUUY5a1NaMF9xLVNHc1F6Q0Z0S2M4MVA3MmF3YnAwOEgwSQ?oc=5",
     "d": "24 Dec",
@@ -5794,16 +5809,9 @@
     "d": "23 Dec",
     "nl": false,
     "s": ""
-   },
-   {
-    "t": "Ice cream brand Hocco raises Rs 460 Cr from Belgian investment firm Sofina",
-    "l": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWi1vWnF5akJPSlQ3Q0FmVlV0ZDdUQ0YzbXQxMHBUeWMwVDZXcUFPZ0F2Q3Nvb0NOTHVtSGZEaFczN3dPSUFFeXpKOEZXaVVqclBfQUgteGpWb3cxSzlSTjJvVlJnQkljOTh6YXdIRmlFYUVJQ2kyOW1mbGt6dnp0VW0yMWRIZ01HaWN0U2p2RlI5TjJzVktKTGpFSUtKdGRB?oc=5",
-    "d": "23 Dec",
-    "nl": false,
-    "s": ""
    }
   ],
-  "when": "01 Jan 2027, 12:45 UTC",
+  "when": "01 Jan 2027, 13:00 UTC",
   "stale": false,
   "usdeur": 1.0551863,
   "nokeur": 10.585,
@@ -6079,7 +6087,7 @@
   "qtime": 1798712832,
   "state": "CLOSED",
   "news": [],
-  "when": "01 Jan 2027, 12:45 UTC",
+  "when": "01 Jan 2027, 13:00 UTC",
   "stale": false,
   "usdeur": 1.0551863,
   "nokeur": 10.585,
@@ -6354,9 +6362,9 @@
     "s": ""
    },
    {
-    "t": "Xiaomi sends influencer who staged SU7 collision to prison",
-    "l": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMFg3SG45d2dhbzUwZ3gyQ0sxVWFLYk9XdlhSRFlJdjlnUU1Cal9jWHJIZzlmYVUySThRc0xEUzBJQ3ZlckZsakx3NnlybUVHcmNkb3YzaXFienVPNGFmQndsRFBjSS03OV9RMlRIUEpnWHhEUXNKZ0FBc1Y3R2ROdUJobkJwcUJqeExBaHA4THM0cGVUc2tXM1dnYTFFaklHSHp0Nmh3?oc=5",
-    "d": "31 Dec",
+    "t": "The Xiaomi 19 Ultra may have been cancelled as well",
+    "l": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTkt2TS14b0p4TGR4cnVJYU5jLU9GQWdXakswcEJSU3pDRG5IRm1JcXpZOU0tRHpCQlUxalpUTFZsdkJOaWtMT3lqZFRmVTdqV2I5bFBDUmV6VGl2Wm9DaTJBaUdjZmtfc1BrX1UwR3ZwZ1RCblNTZVBQYjV3SjVmeUtwc2VjYWdLRHEyRml1cmxGZkFRYjI0a2pjTlM?oc=5",
+    "d": "01 Jan",
     "nl": false,
     "s": ""
    },
@@ -6368,7 +6376,7 @@
     "s": ""
    }
   ],
-  "when": "01 Jan 2027, 12:45 UTC",
+  "when": "01 Jan 2027, 13:00 UTC",
   "stale": false,
   "usdeur": 1.0551863,
   "nokeur": 10.585,
@@ -6652,7 +6660,7 @@
     "s": ""
    }
   ],
-  "when": "01 Jan 2027, 12:45 UTC",
+  "when": "01 Jan 2027, 13:00 UTC",
   "stale": false,
   "usdeur": 1.0551863,
   "nokeur": 10.585,
@@ -7721,7 +7729,7 @@
    ]
   ],
   "cur": 219.25774743719012,
-  "when": "01 Jan 2027, 10:01 UTC",
+  "when": "01 Jan 2027, 13:01 UTC",
   "stale": false
  }
 }
