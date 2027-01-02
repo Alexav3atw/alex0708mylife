@@ -290,7 +290,7 @@
     "s": ""
    }
   ],
-  "when": "02 Jan 2027, 13:00 UTC",
+  "when": "02 Jan 2027, 14:16 UTC",
   "stale": false,
   "usdeur": 1.0544074,
   "nokeur": 10.585,
@@ -583,7 +583,7 @@
     "s": ""
    }
   ],
-  "when": "02 Jan 2027, 13:00 UTC",
+  "when": "02 Jan 2027, 14:16 UTC",
   "stale": false,
   "usdeur": 1.0544074,
   "nokeur": 10.585,
@@ -875,7 +875,7 @@
     "s": ""
    }
   ],
-  "when": "02 Jan 2027, 13:00 UTC",
+  "when": "02 Jan 2027, 14:16 UTC",
   "stale": false,
   "usdeur": 1.0544074,
   "nokeur": 10.585,
@@ -1151,7 +1151,7 @@
   "qtime": 1798722022,
   "state": "CLOSED",
   "news": [],
-  "when": "02 Jan 2027, 13:00 UTC",
+  "when": "02 Jan 2027, 14:16 UTC",
   "stale": false,
   "usdeur": 1.0544074,
   "nokeur": 10.585,
@@ -1449,7 +1449,7 @@
     "s": ""
    }
   ],
-  "when": "02 Jan 2027, 13:00 UTC",
+  "when": "02 Jan 2027, 14:16 UTC",
   "stale": false,
   "usdeur": 1.0544074,
   "nokeur": 10.585,
@@ -1741,7 +1741,7 @@
     "s": ""
    }
   ],
-  "when": "02 Jan 2027, 13:00 UTC",
+  "when": "02 Jan 2027, 14:16 UTC",
   "stale": false,
   "usdeur": 1.0544074,
   "nokeur": 10.585,
@@ -2030,7 +2030,7 @@
     "s": ""
    }
   ],
-  "when": "02 Jan 2027, 13:00 UTC",
+  "when": "02 Jan 2027, 14:16 UTC",
   "stale": false,
   "usdeur": 1.0544074,
   "nokeur": 10.585,
@@ -2322,7 +2322,7 @@
     "s": ""
    }
   ],
-  "when": "02 Jan 2027, 13:00 UTC",
+  "when": "02 Jan 2027, 14:16 UTC",
   "stale": false,
   "usdeur": 1.0544074,
   "nokeur": 10.585,
@@ -2620,7 +2620,7 @@
     "s": ""
    }
   ],
-  "when": "02 Jan 2027, 13:00 UTC",
+  "when": "02 Jan 2027, 14:16 UTC",
   "stale": false,
   "usdeur": 1.0544074,
   "nokeur": 10.585,
@@ -2912,7 +2912,7 @@
     "s": ""
    }
   ],
-  "when": "02 Jan 2027, 13:00 UTC",
+  "when": "02 Jan 2027, 14:16 UTC",
   "stale": false,
   "usdeur": 1.0544074,
   "nokeur": 10.585,
@@ -3194,7 +3194,7 @@
     "s": ""
    }
   ],
-  "when": "02 Jan 2027, 13:00 UTC",
+  "when": "02 Jan 2027, 14:16 UTC",
   "stale": false,
   "usdeur": 1.0544074,
   "nokeur": 10.585,
@@ -3492,7 +3492,7 @@
     "s": ""
    }
   ],
-  "when": "02 Jan 2027, 13:00 UTC",
+  "when": "02 Jan 2027, 14:16 UTC",
   "stale": false,
   "usdeur": 1.0544074,
   "nokeur": 10.585,
@@ -3776,21 +3776,21 @@
     "s": "De Tijd"
    },
    {
-    "t": "Groupe Bruxelles Lambert : GBL – Transactions on GBL shares 28-12-2026",
-    "l": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTl8zdW85TTNCQ0xFZF9Gb3VUaXJSc1ZRTFZxWGdOR1lIQXBaMW5vYkNvRHJ5bW50OGYzcmtMVUpuM21lVHZZb0ZtUnlEQkFyZzZjWTQwTXhGbUMxQjZmUVpNd28zdHhCczJ5NGkzNXdyaTBlUHQ3VWxlRVRCeGEwRUlPbFN1TFY1YTBQR05KRURMRHlVZHdWdEcxa1NmSmJNNEkwWXljTjBLX3RybEQ2N1VSNHlQRTFqRDFla3lB?oc=5",
-    "d": "28 Dec",
-    "nl": false,
-    "s": ""
-   },
-   {
     "t": "CVC and Groupe Bruxelles Lambert take control of Recordati in a €6.9bn tender offer",
     "l": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYzJzWU1aWEVMSUlHYXBtZEdsS1lzRndPOWdwLUViejNGZDhHWW43VE4yQ1NtM0JVME50NzBPQnMyWDdpYlJkZ19VcllmSUN0ZzhYSE9ZS2NFcVFvdHlKZmhXQ3RST2M5Q3QwT3JzVXNvbWVHcUZ0NElpMU1lNHlEelE5cTZ6UVBlOXpPSDBFSlJ4X2tjcFFKQU5weFNoZTFldVVaeGdIZzNMUkpjYjJvZHYyaUpEY09ldHU2dw?oc=5",
     "d": "21 Dec",
     "nl": false,
     "s": ""
+   },
+   {
+    "t": "Groupe Bruxelles Lambert : GBL – Transactions on GBL shares 28-12-2026",
+    "l": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTl8zdW85TTNCQ0xFZF9Gb3VUaXJSc1ZRTFZxWGdOR1lIQXBaMW5vYkNvRHJ5bW50OGYzcmtMVUpuM21lVHZZb0ZtUnlEQkFyZzZjWTQwTXhGbUMxQjZmUVpNd28zdHhCczJ5NGkzNXdyaTBlUHQ3VWxlRVRCeGEwRUlPbFN1TFY1YTBQR05KRURMRHlVZHdWdEcxa1NmSmJNNEkwWXljTjBLX3RybEQ2N1VSNHlQRTFqRDFla3lB?oc=5",
+    "d": "28 Dec",
+    "nl": false,
+    "s": ""
    }
   ],
-  "when": "02 Jan 2027, 13:00 UTC",
+  "when": "02 Jan 2027, 14:16 UTC",
   "stale": false,
   "usdeur": 1.0544074,
   "nokeur": 10.585,
@@ -4070,21 +4070,21 @@
     "s": ""
    },
    {
-    "t": "INRG ETF | iShares Global Clean Energy Transition UCITS ETD (USD)",
-    "l": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xdUU4RTFiN1dtX3YtYmRaelBNX2hzdmFHVVJlTUJfYlRiZVdyMXJDWjZCXy10YmNCV2dnc1dpOVloX0Q4OGhleVAwS0xrMXlrclJuS2VoWmRiUQ?oc=5",
-    "d": "01 Jan",
-    "nl": false,
-    "s": ""
-   },
-   {
     "t": "iShares Global Clean Energy Transition UCITS ETF (Dist) | IE00B1XNHC34 | A0MW0M",
     "l": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1udV81VDNBVldwTmNkQlJUYWxOMUxEWlk0WXgwVm1ia191WjBMemwyRUh3YUo0bkd2akx0LTVURVJWMUI4MFVFb3NFek0tZ0tScVNxVTFnR0JObWIt?oc=5",
     "d": "17 Dec",
     "nl": false,
     "s": ""
+   },
+   {
+    "t": "iShares Global Clean Energy ETF ICLN Stock Forecast & Price Target",
+    "l": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZGVUM2xhdzNKYXc5TmhMb1NjeXBPcU9QT2lRdGJqdWp3VGVSZDNwTnhRQ2E0bm9tVzdqREFIWjI5aFFNbHlzendnb2pVeU1Cbk1VUnQ3WE5aQXpMYnk0Q1VGRU1yOGV0MGNyS1lYelNPZTMwQm9YV3pVZFZXNFZXRDR2V2JIbHVKSUE?oc=5",
+    "d": "29 Dec",
+    "nl": false,
+    "s": ""
    }
   ],
-  "when": "02 Jan 2027, 13:00 UTC",
+  "when": "02 Jan 2027, 14:16 UTC",
   "stale": false,
   "usdeur": 1.0544074,
   "nokeur": 10.585,
@@ -4355,16 +4355,8 @@
   ],
   "qtime": 1798635970,
   "state": "CLOSED",
-  "news": [
-   {
-    "t": "VanEck Space Innovators UCITS ETF A USD Acc (JEDI.MI) holdings",
-    "l": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUX1NUb2xpTGozdUNzeGIteHdobm0ya1hYdE1YXzh1eFRfS2VKMHBKR190X1NKb3F4MU9WejFXQW5XUHFfazZlX3FXa0t1TXVDSVFWeV84dXgwZjZNS0dCc1FR?oc=5",
-    "d": "30 Dec",
-    "nl": false,
-    "s": ""
-   }
-  ],
-  "when": "02 Jan 2027, 13:00 UTC",
+  "news": [],
+  "when": "02 Jan 2027, 14:16 UTC",
   "stale": false,
   "usdeur": 1.0544074,
   "nokeur": 10.585,
@@ -4641,28 +4633,28 @@
   "state": "CLOSED",
   "news": [
    {
-    "t": "New managing director for Cera and KBC Ancora: Dirk Vanderschrick becomes new CEO of Cera Group",
-    "l": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUFhCRlJWZDc1REFhZWN2ZzdtbHBHN25VeUk5V1A3T3NRWGRPWEhZZEVMSmlnZlVUeWM1eHpvc3lYMzUtTnpSMEpMX1RsR1pwUVY5d29HSFd3RDd1M2s5WmpITlpSNzNZR0dyNTc0UGlxZ3ZIZmdlcmFxTkVLU0VlNDQ0OWtuQ1JnRWdsbjN0MDdBN3daNDBpQWFvazlaSms?oc=5",
-    "d": "11 Dec",
+    "t": "Fuchs Marks Jumping Mechelen Return With Victory In KBC Prize",
+    "l": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZFdVV00taDhYaGFsM3pDUDdZaUs3aGY4blF2NDJwOFFUTHBiTFpsTWxUM24zRmR4OHFzSmwyUlc3TWJVRzdsX3pfWlNhaC0wc01CWmc0ZG9rd1JHT2x6c2VLQ3FNN1BNN0xfY1Q4TXJudWZ3cFd6TVFhX2VJVmhzWUVyLUJ2SVBEaWRWaWJhWWtUQWFxSEtCSTBjOTg0eFk?oc=5",
+    "d": "29 Dec",
     "nl": false,
     "s": ""
    },
    {
-    "t": "KBC Ancora C.V.A. Advanced Charts | KBCA",
-    "l": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNHNnWFo4d2JOOXBBbVZ5Wmx2WmZKTlpfbW12S0hWX2l4bXZyNGpDQmoyV0hpYlRUOThMS25jdHB6U3czWDg2RzVpQmdrT2QtQnhGY0k3NkVSNjV1QzJFWW82c2tyRnJMbzRRdzZ1SFhCaVk5VTR6cVg4YVFZbGNVQUlTb1Bka00?oc=5",
-    "d": "24 Dec",
+    "t": "KBC Tokenized Stock (xStock): Funding, Investors, Team and Key Events",
+    "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YVjF4Y1FZV3JKVXY1NUhOa2pLcmNGYVJ0R3NrSTNNQndkN3VZaGRCdm5VS1pQb0VtNkxueGlmRGN4U1BIRDRHY3dnODZweHN1YTg5d20zMnZGcldxYnIxdFJGTWo?oc=5",
+    "d": "31 Dec",
     "nl": false,
     "s": ""
    },
    {
-    "t": "KBC Ancora Appoints Dirk Vanderschrick CEO Of Cera Group",
-    "l": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQX0hMVms0Xy1mN2hwMTlMQ2lyZGZ3RUdfNWdwTjhPMUo2U2FsVVpuYmJpLTNKZG9CYjgzYW5NOUNobzFJLUQ5NkFaR0dSWDhTdThWWFo2VVotMUVNTDlJNF9LV0VjU01TUWhZa256bWVhVUV4N1E4cWNYb3BwNk5HNmVvTGtDLWt3SWFSMF9GYVVHWmRPaU5SeTFJcWZIemloT1hERTJMTFRpZ3lMWjZhRFluVkJRbGh2Sk5TR25STWJkMG9J?oc=5",
-    "d": "11 Dec",
+    "t": "KBC hosting blood drive at Lexington Texas Roadhouse",
+    "l": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa0ZHZHowNDYtOUIzYWctdzRhMVM3Q3VrSkJRQjdyTzNLLVNudDZtRnZlOEFGemRTZURjTXRqUkEzUGhfUGp5SFZxMWxVbzVtUGp2SXZFdTk1aUxUNHhwamc2VmpWQVRwVjFNY2tBeHhBVmR3MXJtdjJEUl9JRFBUenltaF92VTE3NVRGMDFzWkMzQQ?oc=5",
+    "d": "22 Dec",
     "nl": false,
     "s": ""
    }
   ],
-  "when": "02 Jan 2027, 13:00 UTC",
+  "when": "02 Jan 2027, 14:16 UTC",
   "stale": false,
   "usdeur": 1.0544074,
   "nokeur": 10.585,
@@ -4937,8 +4929,30 @@
   ],
   "qtime": 1798722001,
   "state": "CLOSED",
-  "news": [],
-  "when": "02 Jan 2027, 13:00 UTC",
+  "news": [
+   {
+    "t": "NN GROUP NV UNSP/ADR (NNGRY) Stock Price and Data",
+    "l": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13SUtNYmM0eERDLXllbkpxQTM0SUF2Qm1ENU1Yb3dqeWZDNm5sYWtMdm54akl2XzZCeEdOUThueW9SbzRsRVo4OXlQNDlfSzE5MGtCZm96ZnhndWxPSVFQNEgwN0V4a0lPaVE?oc=5",
+    "d": "01 Jan",
+    "nl": false,
+    "s": ""
+   },
+   {
+    "t": "NN Group NV (NN: VIE) Stock price and news – Google Finance",
+    "l": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03NHVqcmNEeXZjekZacndCVDhXM3FLckNGVVY4XzViODNBR1NyQ3UydVdxSVhVZ0s1aW1SSjhYUGd4Sm01V0NRS0RQdGRlc3NHOEpyanBYekhoVlAwR0d4OE93?oc=5",
+    "d": "29 Dec",
+    "nl": false,
+    "s": ""
+   },
+   {
+    "t": "NN Group N.V. Stock | Price | Dividend | News (A115DY, NL0010773842)",
+    "l": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wTkFxaU13Y3JJMkJXampGM2VUa3N1anV4U1VrSGw2dkpNWTNPSzU5NjNIeGRIbU9sdG5qMjZONWRSX0lEN0F4R3k3TGFGbVpfUEljMU8wNFI1SWl1VURZ?oc=5",
+    "d": "30 Dec",
+    "nl": false,
+    "s": ""
+   }
+  ],
+  "when": "02 Jan 2027, 14:16 UTC",
   "stale": false,
   "usdeur": 1.0544074,
   "nokeur": 10.585,
@@ -5236,7 +5250,7 @@
     "s": ""
    }
   ],
-  "when": "02 Jan 2027, 13:00 UTC",
+  "when": "02 Jan 2027, 14:16 UTC",
   "stale": false,
   "usdeur": 1.0544074,
   "nokeur": 10.585,
@@ -5513,6 +5527,13 @@
   "state": "CLOSED",
   "news": [
    {
+    "t": "shell plc",
+    "l": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tanBqN1oxVjRnOVM0NXRBUVhQdGg0RG8xMkVsZFBseWRXNVdfdDlMckZyeGp0Nm96ZGVXUms2aFF2M2ZTUHpxSHpsZGZ3WmJIX1ZQcEdKS2VFMGpxR21zOFlwWWd4SHo2YXc?oc=5",
+    "d": "02 Jan",
+    "nl": true,
+    "s": "De Tijd"
+   },
+   {
     "t": "Shell PLC-ADR (NYSE:SHEL): Strong Stage 2 Uptrend and Accelerating Momentum, but Setup Quality Argues for Patience",
     "l": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQb1dXQTV1Qk1yaVVqWnAtVUFIWXdFTEFMRG1jN2UwQWk3VERQeFhlYlhOSVYtZ2hLTmpodHNrRGFQemtwLU1UYVdaNlYwY3BHT1lBSGgzNWlIQUV3LXdCcmVjMDQ1emtKOG9uc1NELUFZTjFDMTBRTlN2XzVGNHlQQmtKc2REV3d3SHpzalFUOXBieWxXNF9fLVBtdmFFc05ZTy1SYXRRdmlsek9NOC03ZEFOOUw0bjAzTnlFUzVNUmJ6V3A4bzlIazRjcjFMUlZ3LVp6bmpRdEM2T2NxLUxhWkJYRWpmVnFocVd1TXJwV0YzTHM?oc=5",
     "d": "02 Jan",
@@ -5525,16 +5546,9 @@
     "d": "01 Jan",
     "nl": false,
     "s": ""
-   },
-   {
-    "t": "Pennsylvania Regulator Reversed Decision to Grant Shell Confidentiality Over Gas Composition Data — Court Disputes Remain as Plastics Plant Faces Public Hearing",
-    "l": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOeHNpbmRtX01QWGRDNTNERDh2Vk9pY0lCdUdWR2FQRXROd2ZRYjk3amxWMUxDbUd2dmVBRE0tRC1ZT2d5ZFRycnNSZy1xeDlKVHpUczFKZ29kaGE5azN0UllIRUFfbHdERGhxSEFtWjVPMHJSbmszdDVXLXd6TUVXcktFZ0l0NjhBRm9PNUE2NHgxb1E5WGJiLTBhY1laQmpOQUVfdmtEVDRIX3pIRVUtcFFpWnRhNDVqZEI1amRHYS1iUlNFVWxSdk9UX2RuUlY3VUhmakNCZ1JoQU13WngwSjZ4cHBmdFplYTV5bDBZby1RcEVRWU1zQzR6Sy03dXJ5Q2dmcEFlVFhCbFZ2QzBfT2NIeFh1alNQMjBCNXFCZVZyNDlQeS1IWg?oc=5",
-    "d": "01 Jan",
-    "nl": false,
-    "s": ""
    }
   ],
-  "when": "02 Jan 2027, 13:00 UTC",
+  "when": "02 Jan 2027, 14:16 UTC",
   "stale": false,
   "usdeur": 1.0544074,
   "nokeur": 10.585,
@@ -5832,7 +5846,7 @@
     "s": ""
    }
   ],
-  "when": "02 Jan 2027, 13:00 UTC",
+  "when": "02 Jan 2027, 14:16 UTC",
   "stale": false,
   "usdeur": 1.0544074,
   "nokeur": 10.585,
@@ -6107,8 +6121,16 @@
   ],
   "qtime": 1798712832,
   "state": "CLOSED",
-  "news": [],
-  "when": "02 Jan 2027, 13:00 UTC",
+  "news": [
+   {
+    "t": "Saudi tycoon Wafic Said loses battle over mega-warehouses near his Oxfordshire estate",
+    "l": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMFgtT0VyQ2xQMlVaOGJ5M2k0ZmJ0OWRBMGV3ZFRHYjZVY0djaTIydGVhUjYxb2dvbTNCNmw3TmF3Smh4Wm9xS3B1ZmhNanRjejlpMGx0UnFJLUpzWlI2TkpSdzlzWjJKU1o1Z1dUbnluSmE0bEZDbXhtY3dOdmMwUzJUN2VKOUg0RUItOHFsVVJxdTd5cUZjalJVdDlrclRENlp2ckUxMGtTUEdqRWZWQ2YyX0ZYNTNLdlhDSWlLOTd1QQ?oc=5",
+    "d": "02 Jan",
+    "nl": false,
+    "s": ""
+   }
+  ],
+  "when": "02 Jan 2027, 14:16 UTC",
   "stale": false,
   "usdeur": 1.0544074,
   "nokeur": 10.585,
@@ -6397,7 +6419,7 @@
     "s": ""
    }
   ],
-  "when": "02 Jan 2027, 13:00 UTC",
+  "when": "02 Jan 2027, 14:16 UTC",
   "stale": false,
   "usdeur": 1.0544074,
   "nokeur": 10.585,
@@ -6674,6 +6696,13 @@
   "state": "CLOSED",
   "news": [
    {
+    "t": "CEO Teunissen en oud-CFO splitsen belang in kotmadam Xior",
+    "l": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSHB3RFh2aUhoYjN4VnZtR2xEZkxNcTN5dEtKckRyVmdvb3UyVTdNZnhWbjI5U0t2Si1jRWo3MlVZc0Y4MTJGaVZkTFloYU1UU2NHekdyYUdwOFBlSWRlSnptV21GQ25DeV9aX3A3SGx0TEJ5OGZXdDFMMkVjMmpxeUZoY2ZIU3lGOU1wVjdpakg3bHpQRVhRd28zMk5od2xPQ0RjX0tDc2lsdw?oc=5",
+    "d": "23 Dec",
+    "nl": true,
+    "s": "De Tijd"
+   },
+   {
     "t": "Nieuws over het aandeel Xior",
     "l": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CXzdTdDVLVjU1OUU2ZmZfWTNqS25IQnFRaHJEY3lEcjNFdUM3S1l3SDdnc0xuSEZuSDA2R3c3ZHo4b0hodFJYRzJ1VXk5VU8wblhncUtmUk14UlZkRGFDNWdYWEwycE1zb2xN?oc=5",
     "d": "25 Dec",
@@ -6688,7 +6717,7 @@
     "s": ""
    }
   ],
-  "when": "02 Jan 2027, 13:00 UTC",
+  "when": "02 Jan 2027, 14:16 UTC",
   "stale": false,
   "usdeur": 1.0544074,
   "nokeur": 10.585,
@@ -7757,7 +7786,7 @@
    ]
   ],
   "cur": 219.25774743719012,
-  "when": "02 Jan 2027, 13:01 UTC",
+  "when": "02 Jan 2027, 14:16 UTC",
   "stale": false
  }
 }
