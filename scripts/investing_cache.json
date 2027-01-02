@@ -290,7 +290,7 @@
     "s": ""
    }
   ],
-  "when": "02 Jan 2027, 10:00 UTC",
+  "when": "02 Jan 2027, 13:00 UTC",
   "stale": false,
   "usdeur": 1.0544074,
   "nokeur": 10.585,
@@ -583,7 +583,7 @@
     "s": ""
    }
   ],
-  "when": "02 Jan 2027, 10:00 UTC",
+  "when": "02 Jan 2027, 13:00 UTC",
   "stale": false,
   "usdeur": 1.0544074,
   "nokeur": 10.585,
@@ -854,9 +854,9 @@
   "state": "CLOSED",
   "news": [
    {
-    "t": "Text 100 to Represent ARM Holdings",
-    "l": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5JeVBPLWN2aUx6MFVhUGRyRVI4dGEzYlRLS09hZ2hUMjBSLUVpWGxrczRoenNydzlDaURwb3dJYnN0QU1oV2NtVV9hejVqYS1ZUHZvQTBPMlhWODhpclA2TDNoVkJsVm5oWkZuOXRQZlNQNWdfVkRZemdQQjM?oc=5",
-    "d": "01 Jan",
+    "t": "Arm Holdings (NASDAQ:ARM) Is a High-Growth Quality Stock, but Valuation Leaves Little Room for Error",
+    "l": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNallHZFlEMHR0NlRoR1p1cnZoM2NuN0s2UDlQNnBqNGJPcTFHc1BTVlV2Q21STnZSTjgwcXJkazhQN2pxLWhCMXU4QnppZno3TXB2Rm0xTnBfUkQwNjh3NkoybGtnbVdlV0o3U1V0R3U4TTlyVmhwd2t4SU4wam5nTUVKNWt5TGV3QzN3bVdsdGdGSEUzVVQ0aGdWNi1MQTZFQ1hNMmRTZmNYVVF5ckZMbmdKbmhoWEVWa1NnT0RDSDVnbVUxMkN1aExMcTFGNU1BcTJSaTZtbDNPWjl5R3QzeQ?oc=5",
+    "d": "02 Jan",
     "nl": false,
     "s": ""
    },
@@ -868,14 +868,14 @@
     "s": ""
    },
    {
-    "t": "Arm Stock Jumps 16% on Meta Muse, CPU Link Unproven",
-    "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTGN1eENhYnB1TGlkOVNaVXdjMGVET1dkaHdmaDJ1a3ZqZWwyX0JJOEtURjJVNE1kNWo0QlpZR0lFR2RicmFEUjJYczJwak4xVkw0NUxjdXA1S2ZXVjd2TnQ2ak11TjNlSXluWHdnYkJlcWl1NF9qMG9Fc0ZnZFNrR0daSFFfUE5xZnBEYVRBY1VGN2NGd280?oc=5",
-    "d": "02 Jan",
+    "t": "Text 100 to Represent ARM Holdings",
+    "l": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5JeVBPLWN2aUx6MFVhUGRyRVI4dGEzYlRLS09hZ2hUMjBSLUVpWGxrczRoenNydzlDaURwb3dJYnN0QU1oV2NtVV9hejVqYS1ZUHZvQTBPMlhWODhpclA2TDNoVkJsVm5oWkZuOXRQZlNQNWdfVkRZemdQQjM?oc=5",
+    "d": "01 Jan",
     "nl": false,
     "s": ""
    }
   ],
-  "when": "02 Jan 2027, 10:00 UTC",
+  "when": "02 Jan 2027, 13:00 UTC",
   "stale": false,
   "usdeur": 1.0544074,
   "nokeur": 10.585,
@@ -1151,7 +1151,7 @@
   "qtime": 1798722022,
   "state": "CLOSED",
   "news": [],
-  "when": "02 Jan 2027, 10:00 UTC",
+  "when": "02 Jan 2027, 13:00 UTC",
   "stale": false,
   "usdeur": 1.0544074,
   "nokeur": 10.585,
@@ -1449,7 +1449,7 @@
     "s": ""
    }
   ],
-  "when": "02 Jan 2027, 10:00 UTC",
+  "when": "02 Jan 2027, 13:00 UTC",
   "stale": false,
   "usdeur": 1.0544074,
   "nokeur": 10.585,
@@ -1741,7 +1741,7 @@
     "s": ""
    }
   ],
-  "when": "02 Jan 2027, 10:00 UTC",
+  "when": "02 Jan 2027, 13:00 UTC",
   "stale": false,
   "usdeur": 1.0544074,
   "nokeur": 10.585,
@@ -2030,7 +2030,7 @@
     "s": ""
    }
   ],
-  "when": "02 Jan 2027, 10:00 UTC",
+  "when": "02 Jan 2027, 13:00 UTC",
   "stale": false,
   "usdeur": 1.0544074,
   "nokeur": 10.585,
@@ -2322,7 +2322,7 @@
     "s": ""
    }
   ],
-  "when": "02 Jan 2027, 10:00 UTC",
+  "when": "02 Jan 2027, 13:00 UTC",
   "stale": false,
   "usdeur": 1.0544074,
   "nokeur": 10.585,
@@ -2620,7 +2620,7 @@
     "s": ""
    }
   ],
-  "when": "02 Jan 2027, 10:00 UTC",
+  "when": "02 Jan 2027, 13:00 UTC",
   "stale": false,
   "usdeur": 1.0544074,
   "nokeur": 10.585,
@@ -2903,9 +2903,16 @@
     "d": "24 Dec",
     "nl": false,
     "s": ""
+   },
+   {
+    "t": "XR Glasses VITURE Partners with Didi & Phantom Blade Zero to Deliver 174-Inch Giant Screen for Ride-Hailing Back Seats | Frontline",
+    "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5qN0Y5SzhLX1BBN2NLQm1ua1UwUEVRR01NejhXeTAwM1FxT1lCZjF3YmpsbXgxd0ZwQTcyNkhmRHlneHN2QmRKeDlYUjlYLTVNaWJr?oc=5",
+    "d": "10 Dec",
+    "nl": false,
+    "s": ""
    }
   ],
-  "when": "02 Jan 2027, 10:00 UTC",
+  "when": "02 Jan 2027, 13:00 UTC",
   "stale": false,
   "usdeur": 1.0544074,
   "nokeur": 10.585,
@@ -3178,8 +3185,16 @@
   ],
   "qtime": 1798704644,
   "state": "CLOSED",
-  "news": [],
-  "when": "02 Jan 2027, 10:00 UTC",
+  "news": [
+   {
+    "t": "Franklin FTSE China ETF (FLCH) ETF Price and Holdings",
+    "l": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ySkxLSWJTSnZGck1xTmxOSHhGTko0UEl0U2ZCeE5oejVWRGVnRFE1TUJVV3dzZ3U2RDdaNDl1OTVORWJudlMxcWs5cDVlTHA3dHI1cGlLQ01URlFDOUE?oc=5",
+    "d": "01 Jan",
+    "nl": false,
+    "s": ""
+   }
+  ],
+  "when": "02 Jan 2027, 13:00 UTC",
   "stale": false,
   "usdeur": 1.0544074,
   "nokeur": 10.585,
@@ -3454,8 +3469,30 @@
   ],
   "qtime": 1798722020,
   "state": "CLOSED",
-  "news": [],
-  "when": "02 Jan 2027, 10:00 UTC",
+  "news": [
+   {
+    "t": "Gaztransport & Technigaz (ENXTPA:GTT) Stock Forecast & Analyst Predictions",
+    "l": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbjJyc28xcEptSUtNWnA1Z2VqdjVjNU5YVGo0U3B2RlpaSmJ4ZnkwdHdEQmgzNjh1YjBUYmRGbHlYNjFrMHp1V3lUMW9qWTVCd0dXQUptb3BNaklzak1zZDVsTTZRSlVkSUI2clRhbkR0Z2cwenA1dlMwUVpCZzhlSnI4c0NBSnJnYWg4?oc=5",
+    "d": "16 Dec",
+    "nl": false,
+    "s": ""
+   },
+   {
+    "t": "HD Hyundai Enlists GTT For LNG Carrier Tank Designs",
+    "l": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMHJlRjc2bWNCTFhlTXczanZ5ZEdYX0NvY25KUDRsR0R4T0hCOEwwR1Q4d0xHVXBaOTlEdmkwNWVMLWlRam93cW9faEh5VTl2RlVDc2ZkSmNtVjZZZXNYQ1VXVzF4MTB6amhVNkNyN3cyRDNVNUM2dHpFYzdyTjNtTjRka04?oc=5",
+    "d": "22 Dec",
+    "nl": false,
+    "s": ""
+   },
+   {
+    "t": "GTT receives an order from Hudong-Zhonghua for five LNG carrier tanks",
+    "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSUUzc1F5OEhXaUVnOVFSblc0VWN6dXExeFJzbkJqYXROU2FwVGxBemcxV3E2UkRpVTlHMll2M0JCeldBYjlQQlZUMkhENk5kdUlndU84SFJUSEE0bENEQ21MSVNRTEc4ZFkzR1V2QWZNb2IzcGxwcVloS2h3eU5hbmliMWJwaFl4azh0QnhFT05vM3lnc3lz?oc=5",
+    "d": "28 Dec",
+    "nl": false,
+    "s": ""
+   }
+  ],
+  "when": "02 Jan 2027, 13:00 UTC",
   "stale": false,
   "usdeur": 1.0544074,
   "nokeur": 10.585,
@@ -3730,8 +3767,30 @@
   ],
   "qtime": 1798722002,
   "state": "CLOSED",
-  "news": [],
-  "when": "02 Jan 2027, 10:00 UTC",
+  "news": [
+   {
+    "t": "Beursgenoteerde belangen wegen op intrinsieke waarde GBL",
+    "l": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPalJTTFpjTk16cDhaeWVJTy1oNG9BWElEbUZyQ2plc1lkbGdib1d0X1JLZE1ZUldoamhVZ3RLZVduXzA1OWlBVlM0T19qUW9KbnU3NU1vQ19MX3h4eGFBZEpfd3Z6Y1oyeVBMRjI2U0JzYzBSOW9mZHRDbXRxQTBjTVV3a2RmZFpIUFdGMGQyQm1WVkhSVzZieTBOTmdad1N6ZWZtQ0hTTnl3SlZQbm1aUVREMC1kcE5oNjNNSWFjYw?oc=5",
+    "d": "23 Dec",
+    "nl": true,
+    "s": "De Tijd"
+   },
+   {
+    "t": "Groupe Bruxelles Lambert : GBL – Transactions on GBL shares 28-12-2026",
+    "l": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTl8zdW85TTNCQ0xFZF9Gb3VUaXJSc1ZRTFZxWGdOR1lIQXBaMW5vYkNvRHJ5bW50OGYzcmtMVUpuM21lVHZZb0ZtUnlEQkFyZzZjWTQwTXhGbUMxQjZmUVpNd28zdHhCczJ5NGkzNXdyaTBlUHQ3VWxlRVRCeGEwRUlPbFN1TFY1YTBQR05KRURMRHlVZHdWdEcxa1NmSmJNNEkwWXljTjBLX3RybEQ2N1VSNHlQRTFqRDFla3lB?oc=5",
+    "d": "28 Dec",
+    "nl": false,
+    "s": ""
+   },
+   {
+    "t": "CVC and Groupe Bruxelles Lambert take control of Recordati in a €6.9bn tender offer",
+    "l": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYzJzWU1aWEVMSUlHYXBtZEdsS1lzRndPOWdwLUViejNGZDhHWW43VE4yQ1NtM0JVME50NzBPQnMyWDdpYlJkZ19VcllmSUN0ZzhYSE9ZS2NFcVFvdHlKZmhXQ3RST2M5Q3QwT3JzVXNvbWVHcUZ0NElpMU1lNHlEelE5cTZ6UVBlOXpPSDBFSlJ4X2tjcFFKQU5weFNoZTFldVVaeGdIZzNMUkpjYjJvZHYyaUpEY09ldHU2dw?oc=5",
+    "d": "21 Dec",
+    "nl": false,
+    "s": ""
+   }
+  ],
+  "when": "02 Jan 2027, 13:00 UTC",
   "stale": false,
   "usdeur": 1.0544074,
   "nokeur": 10.585,
@@ -4025,7 +4084,7 @@
     "s": ""
    }
   ],
-  "when": "02 Jan 2027, 10:00 UTC",
+  "when": "02 Jan 2027, 13:00 UTC",
   "stale": false,
   "usdeur": 1.0544074,
   "nokeur": 10.585,
@@ -4303,16 +4362,9 @@
     "d": "30 Dec",
     "nl": false,
     "s": ""
-   },
-   {
-    "t": "FSPC Dividend: Does First Trust Bloomberg Space Economy ETF Pay a Dividend?",
-    "l": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqV3JPZUlaNDNQeDBIR3NkcEV5OURtc2g3S0RRS0U1MlZFZTN2MXhyY2t2cnhfMWZCWFJGNmNxcjJ0THEzN2FQMDRRY0JoelNzU05CV0dn?oc=5",
-    "d": "30 Dec",
-    "nl": false,
-    "s": ""
    }
   ],
-  "when": "02 Jan 2027, 10:00 UTC",
+  "when": "02 Jan 2027, 13:00 UTC",
   "stale": false,
   "usdeur": 1.0544074,
   "nokeur": 10.585,
@@ -4610,7 +4662,7 @@
     "s": ""
    }
   ],
-  "when": "02 Jan 2027, 10:00 UTC",
+  "when": "02 Jan 2027, 13:00 UTC",
   "stale": false,
   "usdeur": 1.0544074,
   "nokeur": 10.585,
@@ -4885,30 +4937,8 @@
   ],
   "qtime": 1798722001,
   "state": "CLOSED",
-  "news": [
-   {
-    "t": "NN GROUP NV UNSP/ADR (NNGRY) Stock Price and Data",
-    "l": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13SUtNYmM0eERDLXllbkpxQTM0SUF2Qm1ENU1Yb3dqeWZDNm5sYWtMdm54akl2XzZCeEdOUThueW9SbzRsRVo4OXlQNDlfSzE5MGtCZm96ZnhndWxPSVFQNEgwN0V4a0lPaVE?oc=5",
-    "d": "01 Jan",
-    "nl": false,
-    "s": ""
-   },
-   {
-    "t": "NN Group NV (NN: VIE) Stock price and news – Google Finance",
-    "l": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03NHVqcmNEeXZjekZacndCVDhXM3FLckNGVVY4XzViODNBR1NyQ3UydVdxSVhVZ0s1aW1SSjhYUGd4Sm01V0NRS0RQdGRlc3NHOEpyanBYekhoVlAwR0d4OE93?oc=5",
-    "d": "29 Dec",
-    "nl": false,
-    "s": ""
-   },
-   {
-    "t": "NN Group N.V. Stock | Price | Dividend | News (A115DY, NL0010773842)",
-    "l": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wTkFxaU13Y3JJMkJXampGM2VUa3N1anV4U1VrSGw2dkpNWTNPSzU5NjNIeGRIbU9sdG5qMjZONWRSX0lEN0F4R3k3TGFGbVpfUEljMU8wNFI1SWl1VURZ?oc=5",
-    "d": "30 Dec",
-    "nl": false,
-    "s": ""
-   }
-  ],
-  "when": "02 Jan 2027, 10:00 UTC",
+  "news": [],
+  "when": "02 Jan 2027, 13:00 UTC",
   "stale": false,
   "usdeur": 1.0544074,
   "nokeur": 10.585,
@@ -5206,7 +5236,7 @@
     "s": ""
    }
   ],
-  "when": "02 Jan 2027, 10:00 UTC",
+  "when": "02 Jan 2027, 13:00 UTC",
   "stale": false,
   "usdeur": 1.0544074,
   "nokeur": 10.585,
@@ -5483,28 +5513,28 @@
   "state": "CLOSED",
   "news": [
    {
-    "t": "shell plc",
-    "l": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tanBqN1oxVjRnOVM0NXRBUVhQdGg0RG8xMkVsZFBseWRXNVdfdDlMckZyeGp0Nm96ZGVXUms2aFF2M2ZTUHpxSHpsZGZ3WmJIX1ZQcEdKS2VFMGpxR21zOFlwWWd4SHo2YXc?oc=5",
+    "t": "Shell PLC-ADR (NYSE:SHEL): Strong Stage 2 Uptrend and Accelerating Momentum, but Setup Quality Argues for Patience",
+    "l": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQb1dXQTV1Qk1yaVVqWnAtVUFIWXdFTEFMRG1jN2UwQWk3VERQeFhlYlhOSVYtZ2hLTmpodHNrRGFQemtwLU1UYVdaNlYwY3BHT1lBSGgzNWlIQUV3LXdCcmVjMDQ1emtKOG9uc1NELUFZTjFDMTBRTlN2XzVGNHlQQmtKc2REV3d3SHpzalFUOXBieWxXNF9fLVBtdmFFc05ZTy1SYXRRdmlsek9NOC03ZEFOOUw0bjAzTnlFUzVNUmJ6V3A4bzlIazRjcjFMUlZ3LVp6bmpRdEM2T2NxLUxhWkJYRWpmVnFocVd1TXJwV0YzTHM?oc=5",
     "d": "02 Jan",
-    "nl": true,
-    "s": "De Tijd"
+    "nl": false,
+    "s": ""
    },
    {
-    "t": "Shell compenseert koersval chippers in groene AEX",
-    "l": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdXRJQlBJOThENHgwUnZwbFUwcmREZVYtcWx3NC1lNzNtR1JlODlVeHhSdU5HRW92SGtfS2JyQkhvU0FuN3k5YXEzRk9TaDBweXpnLVpLX3Z4cTVyZ1g0R3FUc2N3TGVreHgyRzRqR2tna19qODI5T2xkcklqOTVNeWs2c19FSkVlRlZIaHkwM0h5TVgwNUQxdHJ4RXRrWUlx?oc=5",
-    "d": "22 Dec",
-    "nl": true,
-    "s": "De AandeelHouder"
+    "t": "Shell plc American Depositary Shares (Each represents two Ordinary shares) (SHEL) Stock Price and Data",
+    "l": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBreXVaUzVMckEwMUJ6RlBJdGVNbWtsQmx4dy1rX0ZMN0gzZEJGZWR1eWUwQVlQRkNvRy1HOU1sU3N4TG1LS05TWnRmcG1oS2dwM19pNFo0Mjl2bThveHhONDZFRFFEd3py?oc=5",
+    "d": "01 Jan",
+    "nl": false,
+    "s": ""
    },
    {
-    "t": "Public testimony on Shell Chemical Appalachia's operating permit begins Jan. 7 in Monaca - Pittsburgh Business Times",
-    "l": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZjhFREkyZzJQZERrYWRvaC1RRGZjdXY3ems5Ri1vZllMRjVBeEtpZi0zaUlIckVKYm0xZlJ5cFBxcktNcW4wVFh5bXQ3YXU0ckVTMWVNRFpPSjRJalh3bG1XOHJvS1J4WkYteEJKdzZuck5xbDRicFlZSlI2NXBoSDZKZVp2UFpOcldNYXN4MV95ZWExN0lFbDR5X0I?oc=5",
-    "d": "31 Dec",
+    "t": "Pennsylvania Regulator Reversed Decision to Grant Shell Confidentiality Over Gas Composition Data — Court Disputes Remain as Plastics Plant Faces Public Hearing",
+    "l": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOeHNpbmRtX01QWGRDNTNERDh2Vk9pY0lCdUdWR2FQRXROd2ZRYjk3amxWMUxDbUd2dmVBRE0tRC1ZT2d5ZFRycnNSZy1xeDlKVHpUczFKZ29kaGE5azN0UllIRUFfbHdERGhxSEFtWjVPMHJSbmszdDVXLXd6TUVXcktFZ0l0NjhBRm9PNUE2NHgxb1E5WGJiLTBhY1laQmpOQUVfdmtEVDRIX3pIRVUtcFFpWnRhNDVqZEI1amRHYS1iUlNFVWxSdk9UX2RuUlY3VUhmakNCZ1JoQU13WngwSjZ4cHBmdFplYTV5bDBZby1RcEVRWU1zQzR6Sy03dXJ5Q2dmcEFlVFhCbFZ2QzBfT2NIeFh1alNQMjBCNXFCZVZyNDlQeS1IWg?oc=5",
+    "d": "01 Jan",
     "nl": false,
     "s": ""
    }
   ],
-  "when": "02 Jan 2027, 10:00 UTC",
+  "when": "02 Jan 2027, 13:00 UTC",
   "stale": false,
   "usdeur": 1.0544074,
   "nokeur": 10.585,
@@ -5781,28 +5811,28 @@
   "state": "CLOSED",
   "news": [
    {
-    "t": "Chona family-backed ice cream brand HOCCO seals Rs 460 crore investment by Sofina",
-    "l": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYVRoZGEwZ0NfYUF6UE9LWklIbnlfUXhwcGVqRGljMWxEeU1wbXFzVm1LdkNoZnJKYUNGYkQ0VllGNlBQb2tyS1l5U0VNV3Y3UHRwNHJsNy16d3hoc3RXamNSZFpoU0xRZ1phcGxxbjVqUkRPeW15ME8yclRtZUFXTEtVVGMwSTFCdkctY0MzVm14MkdXWHJQLVVwMEJPS2VNV2FLdWE0cWc1N3BrYWdLajA1VWFFbXVtOFVoVV9QazJHS1c4NEtHb2RQSDBxbkpzLTJVWNIB2gFBVV95cUxPSGZtVWk4cEtUd2Y1QzRqX1ZFZkxqVTY1emQtcERxalR0VTBkZHZ4SjUwcnotOEFQenVMWUs5c3dIS0l5dnh2RG1TV1dDNGVwbEdYbDZwa0czeVRMRTdIdHVZeWtZZ1Y2NzBRbkZLSjR3TkppX1RLd0dEckUwNTFZYUV3QmZEZnE0N1RvS2stTVo0bmk4bE9nYkhLeTMtaUJPX1pUa2doQjV4OFFqSjZXMExNeklFZFR5d1hrMlhvSndtdFJJRzdZbHAtY2VlZTl1ejVmTDhBdGNadw?oc=5",
-    "d": "23 Dec",
+    "t": "Sofina stapt in Indiase specialist in elektrische scooters Bounce",
+    "l": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSi1YT09tdUtEaGZvVmxSd2tsWnJLU1NhbVBDUDJYN1J0Sl94U3pWZExjVUpnZDlIYzVfUGQ1eDBTemJ3QlBiSE1NTlZmVlFrNnJFTTFlYVZPNVowd1FkczkwUGVCMEpDXzRhSVVBWWV2UkIyVjVSS3FYTWtVR1VmSXFvV01KTjhURXdSQlJLbUgyek9FdTcxTkxTRFl4R1RaSGY0QWN2V1F1UDRDSUZEX2YzWUozWmQ0Q3c?oc=5",
+    "d": "24 Dec",
+    "nl": true,
+    "s": "De Tijd"
+   },
+   {
+    "t": "Hocco secures Rs 460 crore investment from Sofina to expand its national footprint and strengthen manufactur..",
+    "l": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOWmw3aVVPZkxyaW1HanE0akhxZUVwcHdaN3ZjVUtoSEpCdjExaUFrcHBfNTYyR1I5MlVKeEJDcW9lazgxQklrMm5Gbi1mdkh5MnNocmxDUW44TFE0c3ZnMWtHNTJDdVJUeFJ3MkEtb3poUGVJY09hM29qTTdyNS1kc3ZqSmRqMjUtZ0ZIdnRQUHRsQVVDLWthVzdueFEydlA1UXJWR29LdUFuMVRyTkRKUWY3NEN1NFAwVkUzV2NIbHd2YnJRemdDM0MxaHFCNnY2dmJ2bkhqLXJSbmw0SG5kX3V5Rkl1UVprbnlkcDY2eWVyc1ZKbWJiTVB6WUdjc2dISmpNRHgtMnFFNWlPVXpUWXFlX19FdTFlM3dHazBnM2p0RnZKbXpFRDJKalRRYW1TaU40T1Z3WGE4RG5laVJMYXpR0gHHAkFVX3lxTFBEcFV0bHNIV09NMTZUZlFNMXZydDVzWktaRDlWWUl3SXVjdi1KQlQzMU5Yczh2cThWbFN4T1FJekdZMi1xTXVxMTBRaHNYWTV3YklQTWc1MWJDd1F6UkxweF9ucXdBUGwyYlpIWV9GcW5PWl9rejhEMnJWeU96dlRlN0lQOHNUdXFOZ1dMeFo3am9EcGdVNVR2dmJGTmtiLXg4NkFiaWlRTGxQVlN1aUV4QWFRWm8xVnNfdXh1QzVfSlR1UUhlSGpPdmpfYjNNaTRId2h3bmdlZ3VWY21aNG1JUXdkdVhOM2ZxXzJ2R2UzYXR6VlhrbktGLS1mLXhUUWRyOTFFSFlBak03aGtaQ1ZETFFad2NlNk1yUVVBS0V2MlpFRzhXUUY5a1NaMF9xLVNHc1F6Q0Z0S2M4MVA3MmF3YnAwOEgwSQ?oc=5",
+    "d": "24 Dec",
     "nl": false,
     "s": ""
    },
    {
-    "t": "Sofina Foods Europe CEO highlights scale of challenge facing pig sector",
-    "l": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc1BSTmdGRzBxQXk1eF9laS10ZnZJdzZDYUpxd3otaDZHdTk2Z1M5dFJ4NUFYTTloa3N1VFB0cVVMUXJxWENZNW9MRUd2cFFRb0VRRjRpeGlEdkRlWVVhdmY3WWN2U2ZVYmE3dlBSSThmWXVuRjFsSzFQMGJ3a1djSjNUNkNleFdpTWY5eVNqb1RSdnFZVXM5V1lrUmc5S0M0QW0zdXJlbC1nYXFEc2c1cGU0b1p3aW8?oc=5",
-    "d": "07 Dec",
-    "nl": false,
-    "s": ""
-   },
-   {
-    "t": "Bounce raises $27 mn from Sofina, Eicher",
-    "l": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcTVKbHNjZm50aDdWSTJsREVwVUh2Ukx6UXRVVF83ZjAtd2lESzdlQTBzVmtxTEQyYnBhazBxa2VySXRPMi1XYUl0dm9rRTB2dW9sNllwb2h5MlhGc2F1NVdDUHUzbHJ1MU45aXVXR1lyenpGNUJKdnRjZnhaZnZGNXZOa3JhMWpjUjQ3QzhKVHFrcTdRZUp4VlhUQl9BY1hIb0NNSU1RQVNON2lwU0wzdkRkcl80Z0lUQUJzOXFXVzRYd9IBxwFBVV95cUxPYUhGTmVRbGN4blJQSVIyYWp4YVk1OWdYVTAwMktXMFAyR01zdmNLcmp4Y2IxRjd4eFh0a0VJaE5Bam53NWRrbFk3dno0dDFUbkVLZXFRekVRZW5CVFk1RG0tbUY2WjcxR01nX010SFdyNEpyWFBMcUNsY2VncE9xSm9taEQ1aFpQRVJlQlhqNkk1MEs3dzNTTlJyalJXcTVYRldzQnFHUWtOVU1JUDJUTGl5a09wbTRhVWlFb2dnS1NpU3F3STRN?oc=5",
+    "t": "Hocco raises ₹460 crore from Sofina, targets pan-India presence by 2028",
+    "l": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbWRpcVdpOFhOR3U3eGZsT1l0Z1NhekZxUDhvOERfR0xYWGVSVHY3Nm1hLTl3cVhYdVJfT0hGZ0lWckcxV0RGZmZXXzEtbUtmZzNfYTM5aUNWWkIxN25zZ3lnbjVlTzhGa1BMc0NMMTQ1cDVPVTVtTXBpRk5nWHpHV1RYUE9qa3FCQlI4d1QtWFZyZnltQm5YUkJnMVg3RjNEbkl3S3hxSFc0bVhrWTFiMGtwb3B3OURGeGtzUHFDaU1GVUpJbTNHRnVwUmFHX2VSZk5ad9IB2gFBVV95cUxOVE8wLVhoSTlEYnhvU3lnM2pnU3dpVmhHUzI4cG5DdkstTExkZnRMeXhQX2NzRnRKVmE3UlByYnMxU0tuelJzd2ZHTlhJUERxVUtzNFJvQ2FXVDZqZExlM2txbl92ZVpuVEl6dm1ablVxMzdqZDB4eXZpdnBncEo0SndWNFhGREtlb1RXc1NwZzZEMWpicGlSVVIyRmtoYnRaa2tndVJHbjgzaHZDWUR3bEZNZjdoMUtZRWw1V0lvdWpGUUZKYXVFVDRRSXF4bGlvdzN6RVpxMGxLdw?oc=5",
     "d": "23 Dec",
     "nl": false,
     "s": ""
    }
   ],
-  "when": "02 Jan 2027, 10:00 UTC",
+  "when": "02 Jan 2027, 13:00 UTC",
   "stale": false,
   "usdeur": 1.0544074,
   "nokeur": 10.585,
@@ -6077,16 +6107,8 @@
   ],
   "qtime": 1798712832,
   "state": "CLOSED",
-  "news": [
-   {
-    "t": "Saudi tycoon Wafic Said loses battle over mega-warehouses near his Oxfordshire estate",
-    "l": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMFgtT0VyQ2xQMlVaOGJ5M2k0ZmJ0OWRBMGV3ZFRHYjZVY0djaTIydGVhUjYxb2dvbTNCNmw3TmF3Smh4Wm9xS3B1ZmhNanRjejlpMGx0UnFJLUpzWlI2TkpSdzlzWjJKU1o1Z1dUbnluSmE0bEZDbXhtY3dOdmMwUzJUN2VKOUg0RUItOHFsVVJxdTd5cUZjalJVdDlrclRENlp2ckUxMGtTUEdqRWZWQ2YyX0ZYNTNLdlhDSWlLOTd1QQ?oc=5",
-    "d": "02 Jan",
-    "nl": false,
-    "s": ""
-   }
-  ],
-  "when": "02 Jan 2027, 10:00 UTC",
+  "news": [],
+  "when": "02 Jan 2027, 13:00 UTC",
   "stale": false,
   "usdeur": 1.0544074,
   "nokeur": 10.585,
@@ -6361,8 +6383,8 @@
     "s": ""
    },
    {
-    "t": "Deal: the Xiaomi 18 Pro and 18 Pro Max are up to £150 off - GSMArena.com news",
-    "l": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTG04N1NnRlJvTExzd01WYTNxNTVxa0E0OElwRTdmdnJpREJFV0hhZnVNQXpFaGx1M3ZWZmVGZW1LSmxKVm51OE9Fc1U0S05LbmVtZy1nX19EbTlxSk1Ic2lmOFd6Q0lSYlhnLS1IaTdhQnZuOTE4NlNIREFPWnVqUE8yeEV2Yk9RVjZCbENBdUJGY3p5bk9pR0ZmUdIBlwFBVV95cUxNY0ZSYkhLYWtXX01FX1pFUEVBU1RKM1dKMFNoSHlQOHBRM09OUmhZYkFKN2hpb2V0VlRuN0ZlZmo3ajRjRUQ1LWJIX1pkSy1MUzZzWmNEeTRneDJOQzF5azZRRmJDUGo3cmt5THVrcU1vV0l5dkQ0cEtpbk05Y251UnpEd2M4ZExZMEhVbmxNdl9SNmpUbmRV?oc=5",
+    "t": "2026 Winners and losers: Xiaomi - GSMArena.com news",
+    "l": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBtOHhZSWdpN3VYOTZxM2Q4TXFDRm5Ga3BuVEp1V1VBZENYR1R3REVsR2ZZT2I5VGROVEt3U0JYZXpneWtLRGtjb1UyRFF2aGtONGloSHJrcE1xVWFiVnRHVFlqNTZoWEUtQ0hBMXNVTjVScENFbUZoZWFn0gF2QVVfeXFMTmlicXV5WFZhSm1obkhxMFJxTzdYTGRoenZod0VES09VZmdoeHY4Q1l0ek80VlpGbFB4cU5jNHUwNmh3bU9Pb2NoTFMxNDJHWV9LeWxlQVBNdHUxWTF6UTZHOHlLX0VBRFBqQTcyekNiUG54SDJXUQ?oc=5",
     "d": "02 Jan",
     "nl": false,
     "s": ""
@@ -6375,7 +6397,7 @@
     "s": ""
    }
   ],
-  "when": "02 Jan 2027, 10:00 UTC",
+  "when": "02 Jan 2027, 13:00 UTC",
   "stale": false,
   "usdeur": 1.0544074,
   "nokeur": 10.585,
@@ -6652,6 +6674,13 @@
   "state": "CLOSED",
   "news": [
    {
+    "t": "Nieuws over het aandeel Xior",
+    "l": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CXzdTdDVLVjU1OUU2ZmZfWTNqS25IQnFRaHJEY3lEcjNFdUM3S1l3SDdnc0xuSEZuSDA2R3c3ZHo4b0hodFJYRzJ1VXk5VU8wblhncUtmUk14UlZkRGFDNWdYWEwycE1zb2xN?oc=5",
+    "d": "25 Dec",
+    "nl": true,
+    "s": "De AandeelHouder"
+   },
+   {
     "t": "Xior Student Housing (ENXTBR:XIOR) Stock Looks Below Fair Value On Its 37% Five Year Fall",
     "l": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMnBOYkF6VGRSN1N1RldYbG4xWHpIU2dva3dnZGlwRk1iVlVIdnhUNlBuRWpOaVAwV1U4R09FRXNMSF9LTVhHOVNnRkZqZEJPV1BmTTIySm93bjlYMzd5c0Qxa0RoVzBLOF82MjhoM0FZRlozMGUwUjhPQ1ZwYVFsN3libWdQdzBsWmIzVkw4a1Q5TWxsS3R2UHVXcFVRZw?oc=5",
     "d": "06 Dec",
@@ -6659,7 +6688,7 @@
     "s": ""
    }
   ],
-  "when": "02 Jan 2027, 10:00 UTC",
+  "when": "02 Jan 2027, 13:00 UTC",
   "stale": false,
   "usdeur": 1.0544074,
   "nokeur": 10.585,
@@ -7728,7 +7757,7 @@
    ]
   ],
   "cur": 219.25774743719012,
-  "when": "02 Jan 2027, 10:01 UTC",
+  "when": "02 Jan 2027, 13:01 UTC",
   "stale": false
  }
 }
